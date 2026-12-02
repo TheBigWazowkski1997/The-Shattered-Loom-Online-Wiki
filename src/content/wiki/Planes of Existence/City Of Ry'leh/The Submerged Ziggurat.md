@@ -197,6 +197,26 @@ graph LR
 * **Environmental Mechanics**: Stepping into the brine requires an immediate **DC 14 Intelligence save** to adjust to psychic breathing. On a failure, the character takes 2d6 psychic damage and coughs up glowing starlight fluid, losing **1d6 Lucidity**.
 * **Navigation Vector**: Descending the spiral stair takes 10 minutes, leading 200 feet downward into Area 2.1.
 
+#### **Tier 1 Dungeon Map: The Sleeper's Nexus (20 × 12 Squares • 1 Sq = 10 ft)**
+```
+      01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20
+   ┌────────────────────────────────────────────────────────────┐
+01 │  ~  ~  ~  ~  ~  ~  ■  *  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■ │  ■ = Basalt Wall / Pillar
+02 │  ~  S  #  #  #  #  ■  +  .  Z  .  =  .  $  ■  ■  .  .  .  ■ │  ~ = Starlight Harbor / Brine
+03 │  ~  .  # [P] #  .  +  .  .  .  = [B] Z  Z  .  .  .  ~  ~  ■ │  # = Breakwater / Monolith
+04 │  ~  .  # [P] # [Z] ■  .  Z  Z  .  .  Z  .  ■  ■  ~  ~  ~  ■ │  S = Derelict Skiff
+05 │  ~  S  #  .  # [A] ■  ■  ■  +  ■  ■  ■  +  ■  .  ~ (W) ~  ■ │  + = Glyph Arch / Secret Seam (*)
+06 │  ~  ~  # [Z][Z] #  ■  .  .  .  .  #  .  .  ■  .  ~  ~  ~  ■ │  = = Coral Font
+07 │  ~  ~  #  #  #  #  ■  #  .  #  . [G] #  .  .  .  .  ~  ~  ■ │  $ = Secret Vestry Alcove
+08 │  ~  S  ~  ~  ~  ~  ■  .  A  .  .  .  .  A  ■  ■  .  .  .  ■ │  Z/B/G/A = Zealots / Preacher / Gatekeeper / Spawn
+09 │  ■  ■  ■  ■  ■  ■  ■  #  .  #  .  #  .  #  ■  ■  ■  ■  ■  ■ │  (W) = Cataract Well Descent (-200 ft)
+   └────────────────────────────────────────────────────────────┘
+```
+
+#### **Tier 1 Encounter Summary & Loot Table**
+* **Encounters**: Breakwater Watch (4× Dreambound Zealots CR 2, 1× Astral Spawn CR 3), Vestry Guard (6× Zealots CR 2, 1× Brine-Chanter Preacher CR 5), Hall Guard (1× Nexus Gatekeeper CR 8, 2× Astral Spawn CR 3).
+* **Tier 1 Loot**: 420 gp netherese platinum, *Vestry Ledger*, 3× *Dream-Lotus Cones*, 2× *Vials of Liquid Lucidity*, *Thought-Halberd (+1)*, *Amulet of the Starlight Ward*, 2× *Eldritch Silk Ropes (50 ft)*, salvageable *Starlight Engine* (350 gp intact).
+
 ---
 
 ### **Tier 2: The Chamber of Eyes (-300 to -750 ft)**
@@ -249,6 +269,25 @@ graph TD
   * *Bypass Alternative*: A character possessing the *Key of the Sleeper* (from Tier 3) or casting *Knock* at 7th level combined with a DC 22 Arcana check can bypass the mechanism.
   * *Failure Consequence*: Forcing the door triggers a *Static Arc Shock*: 36 (8d8) lightning and psychic damage to all creatures within 20 feet (DC 17 Dex save for half) and advances the **Wakefulness Dial by +1**.
 * **Key Treasure**: Embedded in the lintel above the gate is an intact **Golden Filament Shard** (worth 2,500 gp; restores 30 Lucidity upon touch; functions as a +2 Arcane Focus).
+
+#### **Tier 2 Dungeon Map: The Chamber of Eyes (20 × 10 Squares • 1 Sq = 15 ft)**
+```
+      01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20
+   ┌────────────────────────────────────────────────────────────┐
+01 │  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■ │  ■ = Basalt Wall / Cover Pillar
+02 │  ■  &  &  .  T  .  &  ■  V  V  [W] .  V  ■  .  #  .  .  ■ │  & = Blinking Eye-Wall / Alcove
+03 │  ■ (^) .  .  .  .  +  .  W  .  S  S  W  +  .  . [C] .  ■ │  (^) = Arrival from Cataract Well
+04 │  ■  &  .  T  .  T  &  ■  ■  ■  +  ■  ■  ■  # [H][H] #  ■ │  V = Distillation Vat (4 Luc. Oils)
+05 │  ■  &  .  .  T  .  &  ■  &  *  &  *  &  ■  . [H][H] = [I]│  * = Memory-Trap Glyphs (#7/19/42)
+06 │  ■  &  &  .  .  .  +  .  .  .  $  .  *  +  .  # [C] #  ■ │  $ = Alcove #29 (Gem of Seeing / Ring)
+07 │  ■  ■  ■  ■  ■  ■  ■  ■  &  &  &  &  &  ■  ■  .  .  $  ■ │  H/C/W/S/T = Watcher / Chuul / Weavers / Thralls
+08 │  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■ │  [I] = Iris Gate (4 Sockets) + Filament Shard
+   └────────────────────────────────────────────────────────────┘
+```
+
+#### **Tier 2 Encounter Summary & Loot Table**
+* **Encounters**: Grand Rotunda (4× Ocular Thralls CR 4), Brine Lab (3× Brine-Weavers CR 7, 2× Chitin Servitors CR 5), Submerged Throne (**The Watcher in the Deep** CR 18, 2× Chuuls of the Deep CR 6 — *negotiation possible for Corrupt Weaver's ganglion*).
+* **Tier 2 Loot**: 4× *Flasks of Concentrated Lucidity Oil*, 1× *Iris Core of Ry'leh* (800 gp), *Papyrus of the Slumber-Tether*, *Gem of Seeing* (3 charges, Alcove #29), *Ring of the Third Lid*, 2× *Loom-Cores*, *Golden Filament Shard* (2,500 gp).
 
 ---
 
@@ -305,6 +344,24 @@ graph TD
   * The coral cyst has AC 15, 80 HP, and immunity to psychic and poison damage. Damaging it causes it to discharge a 30-foot burst of bio-electric static (DC 16 Dex save or take 4d8 lightning damage).
 * **Key Treasure**: Inside the cyst is the **Key of the Sleeper**, an essential relic required to unlock the descent into Tier 5 and bypass all spatial loops in Ry'leh.
 
+#### **Tier 3 Dungeon Map: Labyrinth of Inverted Logic (20 × 10 Squares • 1 Sq = 10 ft)**
+```
+      01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20
+   ┌────────────────────────────────────────────────────────────┐
+01 │  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■ │  ■ = Basalt Wall / Illusion Wall (+)
+02 │  ■  !  ! (^) *  ■  =  =  . [C] .  =  =  ■  # [S] .  #  $  ■ │  ! / ^ / * / = = Chromatic Vectors (C/E/V/A)
+03 │  ■  !  .  .  *  +  .  C  .  =  .  .  C  +  .  .  . [S] .  ■ │  M = Phantasmal Silver Mirrors
+04 │  ■  =  .  .  *  ■  ■  ■  +  ■  ■  *  ■  ■  ■  ■  +  ■  ■  ■ │  * = Secret Geometric Seam / Shortcut
+05 │  ■  =  =  .  ^  ■  M  . [E] . [E] .  M  ■  ~  ~  .  ~  ~  ■ │  (O) = Brain-Coral Cyst (80 HP, Key)
+06 │  ■  ■  ■  ■  ■  ■  M  . [E] . [E] .  M  ■  ~ [K][K](O) ~  ■ │  C/E/S/K = Chuuls / Echoes / Specters / Trench-Stalker
+07 │  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  +  ■  ~  ~  .  ~  ~  ■ │  $ = Tome of Inverted Geometry + 3 Scrolls
+   └────────────────────────────────────────────────────────────┘
+```
+
+#### **Tier 3 Encounter Summary & Loot Table**
+* **Encounters**: Escher Loops (3× Chuuls of the Deep CR 6 ambush from wall seams), Phantasmal Reflections (1× Party Dream-Echo Shadow Assassin per PC — *DC 16 Cha dispels*), Scriptorium (2× Mindwhisper Specters CR 7), Helical Well (**Non-Euclidean Trench-Stalker** CR 12).
+* **Tier 3 Loot**: *Tome of Inverted Geometry* (+2 Int, −10 Max Lucidity), 3 rare scrolls (*Dimension Door, Synaptic Static, Telekinesis*), **Key of the Sleeper** (Very Rare, unlocks Tier 5), Trench-Stalker materials (worth 2,500 gp).
+
 ---
 
 ### **Tier 4: The Hall of Drowned Filaments (-1,400 to -2,000 ft)**
@@ -359,6 +416,24 @@ graph TD
 * **Descent Vector**: The party must descend 500 feet into the caldera of Tier 5. Swimming down requires a **DC 16 Athletics check** or subjective flying control; non-swimmers require magical flight or an *Eldritch Silk Rope*.
 * **Apex Guardian Encounter**: Patrolling the precipice is 1 **Somnolent Mind-Leviathan** (CR 14; see *The Drowned Lantern Lodge* apex bestiary). It ambushes descending parties from the dark void, attempting to swallow an adventurer whole.
 
+#### **Tier 4 Dungeon Map: Hall of Drowned Filaments (20 × 10 Squares • 1 Sq = 15 ft)**
+```
+      01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20
+   ┌────────────────────────────────────────────────────────────┐
+01 │  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■ │  ■ = Basalt Arch / Adamantite Wall
+02 │  ■  *  .  L  .  *  ■  @  @ [W] @  .  $  ■  +  .  .  $  .  ■ │  * = Arcing Loom-Filament
+03 │  ■ (^) *  .  L  .  +  @  L  .  L  @  .  +  .  .  Safe Haven■ │  @ = Corrupted Silk Cocoon Web
+04 │  ■  .  *  L  .  L  ■  ■  ■  +  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■ │  1–5 = Concept Basins (Mem/Geo/Mort/Lang/Desp)
+05 │  ■  .  *  .  *  .  ■  (1)  (2)  (3)  .  ■  ~  ~  ~  ~  ~  ~ │  + = Triple-Rune Vault Lock (DC 18 Arcana)
+06 │  ■  ■  ■  ■  ■  ■  ■   .  (4)  (5)  .  +  ~ [M][M] ~  ~  ~ │  L/W/M = Dread Larvae / Corrupt Weaver / Mind-Leviathan
+07 │  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ■  ~ [M][M] (v) ~  ~ │  (v) = 500-ft Abyssal Drop to Tier 5
+   └────────────────────────────────────────────────────────────┘
+```
+
+#### **Tier 4 Encounter Summary & Loot Table**
+* **Encounters**: Grand Nave (4× Dread Larvae CR 4), Spindle Chamber (**The Corrupt Weaver** CR 12, 3× Dread Larvae CR 4), Abyssal Precipice (**Somnolent Mind-Leviathan** CR 14).
+* **Tier 4 Loot**: **Chitin Dagger of the Deep (+2)**, *Spool of Un-Woven Gold* (Artifact crafting relic; safe long rest sanctuary +20 Lucidity), 2× *Corrupted Loom-Thread Spools* (1,200 gp), 3× *Static Venom Vials*, Weaver Heart (1,200 gp), Somnolent Mind-Leviathan organs (up to 5,550 gp).
+
 ---
 
 ### **Tier 5: The Sanctum of the Sleeper (-2,000 to -2,500+ ft)**
@@ -411,6 +486,23 @@ graph TD
   1. **Stabilize the Great Torpor**: Pouring 3 spools of *Un-Woven Gold* into the basin permanently lulls the Dreamer into deep comatose sleep for another millennium, permanently resetting the Wakefulness Dial to 0 and stabilizing the City of Ry'leh.
   2. **Sever the Reality Anchor**: Dispelling the capillary connections with *Dispel Magic* (9th level) or physical disruption allows Ry'leh to drift free into the Far Realm, severing the Dreamer's siphon on mortal souls across the multiverse.
   3. **Harvest the Cosmic Dream**: Siphoning the pure starlight essence into an arcane battery creates 1 *Seed of Creation*, capable of forging a brand-new prime material plane, but immediately advances the Wakefulness Dial to 9.
+
+#### **Tier 5 Dungeon Map: Sanctum of the Sleeper (20 × 10 Squares • 1 Sq = 25 ft)**
+```
+      01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20
+   ┌────────────────────────────────────────────────────────────┐
+01 │  ~  ~  ~  ~  =  =  =  =  =  =  =  =  =  =  =  =  ~  ~  ~  ~ │  ~ = Infinite Nebula Void-Sea
+02 │  ~ (^) #  ~  = [B][B] .  .  .  . (E) .  . [B][B] =  ~  ~  ~ │  # = Rim Obsidian Platforms
+03 │  ~  #  #  ~  = [B][B] .  # [G][G][G][G] # [B][B] =  ~  ~  ~ │  = = Revolving Basalt Drift-Rings
+04 │  ~  #  .  =  =  .  D  # [G][G][G][G] #  D  .  =  *  * [A]~ │  [G] = The Great Dreamer (120-ft Titan)
+05 │  ~  #  .  ~  =  .  .  # [G][G][G][G] #  .  .  =  *  .  *  ~ │  (E) = Crown of Dendrites & Eye of the Dreamer
+06 │  ~  ~  #  ~  =  =  =  =  =  =  =  =  =  =  =  =  ~ [A] = Climax Altar │  B/D = Astral Behemoths / Sentry Drones
+   └────────────────────────────────────────────────────────────┘
+```
+
+#### **Tier 5 Climax Encounters & Mythic Rewards**
+* **Encounters**: Drift-Ring Patrol (2× Astral Behemoths CR 11, 2× Deep Watcher Sentry Drones CR 9), Caldera Lair (**The Great Dreamer** CR 26/30 — Initiative 20 Lair Actions; Wakefulness Dial mechanics).
+* **Tier 5 Mythic Loot & Harvests**: **The Eye of the Dreamer (Artifact)**, **Seed of Creation** (Altar ending #3), 2× *Behemoth Void-Bladders* (1,200 gp ea), and Apex Colossus Harvests from the Great Dreamer (up to 24,600 gp if slain).
 
 ---
 
@@ -526,6 +618,18 @@ Check for wandering encounters every **2 in-game hours** or whenever the party m
 | **10** | **The Severed Eye Strike Team** | 3 Githzerai and 1 Human rogue from Scribe Elidyr’s cell. Initial reaction is wary; will trade information, *Liquid Lucidity*, or maps for *Anchor-Spikes* or Loom-shards. |
 | **11** | **Static Flash Surge** | A discharge of corrupted Loom-energy arcs through the water: all creatures must make a DC 16 Con save or be blinded and deafened for 1 minute. |
 | **12** | **Somnolent Mind-Leviathan Shadow** | The colossal silhouette of a Mind-Leviathan swims across the ceiling overhead. Everyone must succeed on a DC 17 Stealth check or the apex predator dives to attack. |
+
+---
+
+## 🎒 DM Operational Checklist & Diving Kit
+
+When running an expedition into the Submerged Ziggurat, ensure the players have access to proper expeditionary equipment (obtainable from **The Flickering Bazaar** or **The Drowned Lantern Lodge**):
+
+1. **Starlight Diving Helmets**: Glass globes reinforced with cold iron, filtering out mental noise (+2 bonus to Lucidity saving throws). Cost: 350 gp.
+2. **Anchor-Spikes of True Geometry (Pack of 3)**: Essential for securing camps and resting safely in non-Euclidean corridors. Cost: 150 gp each.
+3. **Umbilical Thought-Tether**: A 100-foot cable of woven astral silk that keeps party members within the same gravitational vector. Prevents party separation during gravity inversions. Cost: 80 gp.
+4. **Lucidity Supplies**: Every party descending past Tier 2 should carry at least two *Iron-Salt Grounding Draughts* and one *Vial of Liquid Lucidity* per character.
+5. **Resting Inside the Ziggurat**: Short rests are possible inside cleared chambers anchored with *Anchor-Spikes*. Long rests without magical sanctuary wards (such as *Leomund’s Tiny Hut* or *Mordenkainen’s Private Sanctum*) force an automatic DC 16 Wisdom save against nightmare-induced exhaustion and 3d6 Lucidity loss.
 
 ---
 

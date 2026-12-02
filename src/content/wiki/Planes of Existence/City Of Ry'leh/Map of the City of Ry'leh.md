@@ -65,6 +65,25 @@ graph LR
 
 ***
 
+## **Vertical Stratification & District Sightlines**
+
+Ry'leh does not sit on a flat coastline—it descends in concentric cyclopean terraces toward the Submerged Ziggurat:
+
+* **Upper Basin (+150 to +600 ft):** **The Dreaming Spires** overhang the city like curved obsidian ribs. *Starbind Observatory* (+600 ft) has unobstructed line-of-sight across the Veil of Ripples, allowing Chief Astrologer Varis to spot incoming planar vessels hours before they strike harbor reefs.
+* **Harbor Rim (0 to +100 ft):** **The Starlight Harbor** floats directly above the shallower shelf of the Ziggurat, linked via basalt causeways to **The Waking Plaza (+50 ft)** and the shifting ruins of **The Fractured District (-50 to +100 ft)**. Beneath the harbor piers sits the submerged vault of **[[The Drowned Lantern Lodge]]**.
+* **Sub-Surface Trench (-100 to -5,000 ft):** **The Submerged Ziggurat** spears 2,500 ft straight down through the Central Basin, flanked to the south by the sheer drop-off of **The Sunder-Trench** and its four manned diving wells (*Sunder-Wells I–IV*).
+
+### **City Transit & Safe Harbors**
+
+| Transit Mode | Availability & Fee | Navigation Benefits & Risks |
+| :--- | :--- | :--- |
+| **Blind Canal Gondolas** | Districts 1, 3 & 4 • 10 gp or 1 secret | Silent bone skiffs steered by hooded *Gondoliers of Silence*; bypasses *Tides of Thought* brine damage and ignores District 4's 90° rotation once per trip. |
+| **Githzerai Astral Skiffs** | Harbor Piers • 75 gp / hour | Levitating cedar-and-iron skiffs equipped with compass gimbals; immune to surface canal hazards, but vulnerable to *Spatial Inversion Surges* above +150 ft. |
+| **Iron Spoor Bathysphere** | Sunder-Trench Winch Docks • 300 gp / day | Pressure-sealed cold-iron diving bell hoisted by winches down Sunder-Wells or Tier 1–2 slopes; grants +2 vs. environmental pressure DCs. |
+| **Pedestrian Anchor-Walk** | District 4 -> 5 Causeways | Requires chalking Euclidean sigils or carrying a *Sextant*; every 30 minutes unguided in the Fractured District risks a *Non-Euclidean Loop*. |
+
+***
+
 ## **Related Links & Planar Codex**
 
 * **City Overview**: [[City Of Ry'leh|City Of Ry'leh (The Extradimensional City)]]
