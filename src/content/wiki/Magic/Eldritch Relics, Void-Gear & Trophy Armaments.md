@@ -104,6 +104,22 @@ dg-publish: true
 *Weapon (arrows or bolts), uncommon • Recipe: 8 Far Realm Static Spines (1 day, 120 gp)*  
 Carved from static spines. Hits deal +1d4 psychic damage and force a **DC 13 Wisdom save** or deafen the target for 1 minute.
 
+### Dagger of Impossible Trajectories (+2)
+*Weapon (dagger), very rare (requires attunement) • Source: The Drowned Lantern Lodge Trophy Forge*  
+Strikes cleanly around corners and ignores half-cover penalties, dealing an extra **2d6 psychic damage** on a hit.
+
+### Tentacle Whip of Starlight (+2)
+*Weapon (whip), very rare (requires attunement) • Source: The Drowned Lantern Lodge Trophy Forge*  
+Reach 15 ft. Deals 1d4 slashing + **2d6 psychic damage**. Targets hit must pass a **DC 16 Intelligence save** or lose **1d6 Lucidity** (or be stunned for 1 round).
+
+### Warp-Tether Flail (+2)
+*Weapon (flail), rare (requires attunement) • Source: Sanctorum of the Blind Needle*  
+Deals +1d8 force damage; on a hit, target must pass a **DC 16 Strength save** or be pulled 15 feet in any direction of your choice.
+
+### Master Skinning Blade
+*Weapon / Surgical Tool (dagger), uncommon • Source: The Drowned Lantern Lodge Bounty #3*  
+Razor-balanced cold-iron blade granting a **+2 bonus on all Eldritch Harvest Checks** (does not consume attunement).
+
 ---
 
 ## 🛡️ Part II: Sanity Armor, Shields & Protective Garb
@@ -111,6 +127,10 @@ Carved from static spines. Hits deal +1d4 psychic damage and force a **DC 13 Wis
 ### Armor of the Slumbering Sovereign (+3)
 *Armor (plate), legendary (requires attunement) • Recipe: 4 Titan Plates + Slumbering Star Heart (10 days, 5,000 gp)*  
 AC 21 plate forged from a Primordial Sleeper Scion. Grants **immunity to psychic damage, critical hits, and Dream-Fracture Afflictions**; hostile casters within 15 ft have disadvantage on Concentration checks.
+
+### Plate of the Euclidean Sovereign (+3)
+*Armor (plate), legendary (requires attunement) • Source: Sanctorum of the Blind Needle Trophy Forge*  
+Grants **immunity to psychic and force damage**, cannot be banished or magically aged, and deals **14 (4d6) psychic backlash damage** to attackers who hit you.
 
 ### Chitinous Trench Plate (+2)
 *Armor (half plate or plate), very rare (requires attunement) • Recipe: Trench Carapace + 2 Tendrils + 2 Eye-Lenses (7 days, 1,800 gp)*  
@@ -164,6 +184,7 @@ Grants resistance to necrotic damage and advantage on Concentration checks again
 * **Tome of Inverted Geometry (Very Rare)**: 40h study (**DC 18 Int**) grants permanent +2 Int (max 22) & maze immunity, permanently reducing Max Lucidity by 10.
 * **Tome of Dreamless Mind (Very Rare, Attune)**: Grants +1 Wisdom saves, immunity to sleep/nightmares, and advantage deciphering Deep Speech.
 * **Mantle of the Severed Gaze (Very Rare, Attune)**: Truesight 30 ft, psychic resistance, charm/fright/sleep immunity; casts *Synaptic Static* (**DC 17**, 2/long rest).
+* **Cloak of the Dream-Fracture (Very Rare, Attune)**: +1 AC, psychic resistance, cannot be surprised; reaction forces **DC 16 Wis save** or attacker suffers disadvantage on all attacks for 1 round.
 * **Mantle of the Many-Eyed (Very Rare, Attune)**: Blindsight 30 ft, blind/charm immunity, casts *See Invisibility*, reaction 3/day imposes attack disadvantage.
 * **Mantle of the Void-Walker (Rare, Attune)**: Resistance to psychic/force; bonus action (3/day) 30-ft teleport.
 * **Boots of the Void-Stalker (Rare, Attune)**: +10 ft speed, ignore nonmagical difficult terrain, leave no spoor, 1/long rest *Invisibility*.
@@ -175,6 +196,7 @@ Grants resistance to necrotic damage and advantage on Concentration checks again
 * **Torc of Axiomatic Sanity (Rare, Attune)**: +3 to Wis/Int saves vs. Lucidity drain/madness; grants **10 Temporary Lucidity** after a long rest.
 * **Ring of the Third Lid (Rare, Attune)**: Darkvision 60 ft, bonus action Truesight 30 ft (1/day, 1 min), illusion save advantage.
 * **Ring of Dream-Warding (Rare, Attune)**: Immune to *Dream* spell, night hags, and Dream-Leech draining; +2 vs. exhaustion.
+* **Ring of Non-Euclidean Evasion (Rare, Attune)**: When hit by an attack, use a reaction (2/day) to fold space and force the attack to miss completely.
 * **Pincer Gauntlet of Telekinesis (Rare, Attune)**: 1d10 bludgeoning unarmed strikes; 4 charges for *Telekinesis* (DC 16, 1 chg) or *Hold Monster* (2 chg).
 * **Siphon-Grip Binding (Uncommon)**: +2 to grapple Athletics checks and advantage holding phasing/incorporeal foes.
 * **Blindfold of White Iron (Very Rare, Attune)**: Rank 4 Grand Inquisitor insignia granting Blindsight 30 ft and total immunity to gaze Sanity Tolls.
@@ -215,6 +237,8 @@ Grants resistance to necrotic damage and advantage on Concentration checks again
 | **Elixir / Drug** | **Ichor Tonic**, **Abyssal Pearl Dust**, **Liquid Thought** | *Ichor:* +2d8 Lucidity + 10-ft tremorsense; *Pearl Dust:* +20 Lucidity; *Thought:* Int adv. 8h. |
 | **Guild Gear** | **Starlight Brine Gills** (300 gp) & **Thought-Tethers** (80 gp) | Breathe Thought-Brine cleanly; 100-ft silk tether prevents drift during gravity flips. |
 | **Guild Gear** | **Starlight Lantern** (220 gp) & **Starlight Diving Helm** (350 gp) | Reveals trespasser psychic trails; reinforced helmet grants +2 sub-Lucidity saves. |
+| **Lodge Store** | **Phials of Lucid Brine** & **Compass of Inverted Angles** (150 gp) | Restores **2d10 Lucidity**; compass navigates non-Euclidean Escher loops cleanly. |
+| **Lodge Provision** | **Lodge Salting Barrel** (25 gp), **Planar Tracking Kit** (50 gp), **Spoor Snuff** (15 gp) | Preserves quarry trophies in brine; grants tracking & spoor-masking utility. |
 | **Ry'leh Curio** | **Astral Compass-Orb** & **Memory Crystal** (Scribed Nautilus) | Points unerringly to nearest Color Pool/exit; records/replays 10-min sensory memories. |
 
 *(For the full **22 Void-Surgical Apparatus** table—including Resonant Ultrasonic Scalpels, Cold-Light Focusing Spectacles, Chirality Forceps, Planar Viscosity Salve, Temporal Stasis Needles, Cold-Iron Salting Kegs, and the Master Void-Surgeon Case—see [[Custom Rules/The Eldritch Horror Hunting & Sanity-Harvesting Ruleset|The Eldritch Horror Hunting & Sanity-Harvesting Ruleset]]. For Ry'leh shop inventories, see [[Planes of Existence/City Of Ry'leh/City Of Ry'leh|City Of Ry'leh]].)*
