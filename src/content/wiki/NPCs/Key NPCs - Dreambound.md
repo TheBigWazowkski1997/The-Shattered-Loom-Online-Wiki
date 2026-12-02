@@ -10,6 +10,8 @@ The following figures are key members or associates of the Dreambound Cult — t
 
 ## Dreambound Cult Leadership
 
+* [[NPCs/The Watcher in the Deep|The Watcher in the Deep]] — High Oracle of the Ziggurat (CR 18)
+* [[NPCs/High Overseer Dagon|High Overseer Dagon]] — Magistrate & Enforcer of Quiet Law (CR 13)
 * [[Maerith the Whisperer|Maerith the Whisperer]] — High Priestess and Ritual Architect
 
 * * *

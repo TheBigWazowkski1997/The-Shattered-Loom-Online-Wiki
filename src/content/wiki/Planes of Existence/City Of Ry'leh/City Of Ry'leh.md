@@ -56,7 +56,7 @@ graph TD
 * **Environmental Trait**: Breathing in the harbor vapor fills the lungs with cold, lavender-scented air; creatures without psychic shielding experience mild auditory hallucinations (+1d4 Lucidity Drain on arrival, DC 13 Wis save negates).
 * **Notable Landmarks**:
   * **The Amber Fleet & Wreck of *The Pale Sovereign***: An upside-down Netherese galleon fused in crystallized brine; its sealed bridge still holds a half-cracked *Spelljammer Helm* and celestial navigational charts (guarded by 2 *Astral Spawn*).
-  * **The Veil Customs Pier**: Supervised by blindfolded **Harbormaster Vaelen**, whose lighthouse sweeps violet detection cones across smuggling skiffs (toll: 25 gp or 1 Thought-Pearl per hull).
+  * **The Veil Customs Pier**: Supervised by blindfolded **Harbormaster Vaelen Marrow**, whose lighthouse sweeps violet detection cones across smuggling skiffs (toll: 25 gp or 1 Thought-Pearl per hull).
   * **[[Planes of Existence/City Of Ry'leh/The Drowned Lantern Lodge|The Drowned Lantern Lodge]]**: Sunken air-pocket guildhouse bolted beneath Pier 7, run by **Harpooner Kael** (CR 12) for trophy-salting, monster contracts, and cold-iron Void-crafting.
 
 ### **2. The Dreaming Spires & Echo Chambers**
