@@ -1,0 +1,19 @@
+<svg viewBox="0 0 680 135" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;background:#090a0f;border:1px solid rgba(184,152,98,0.42);display:block;margin:6px 0;">
+  <g font-family="Cinzel, serif" font-size="8.5">
+    <rect x="20" y="10" width="640" height="23" fill="#122126" stroke="#54afa3" stroke-width="1"/>
+    <text x="32" y="25" fill="#54afa3" font-weight="700">SECTOR 1: THE MUFFLED CANAL LOCKS (Surface Reef, 0 ft)</text>
+    <text x="648" y="25" text-anchor="end" fill="#dbd7cf" font-family="Spectral, serif">Coinbound Patrols • Chain Boom &amp; Tariff Weigh-House</text>
+
+    <rect x="46" y="40" width="588" height="23" fill="#231c15" stroke="#b89862" stroke-width="1"/>
+    <text x="58" y="55" fill="#d9c398" font-weight="700">SECTOR 2: MOLTEN AURUM SPILLWAYS (-120 ft Below Reef)</text>
+    <text x="622" y="55" text-anchor="end" fill="#dbd7cf" font-family="Spectral, serif">Superheated Brine Locks • Smuggler Skiff Mooring Caves</text>
+
+    <rect x="74" y="70" width="532" height="23" fill="#231820" stroke="#a83c4c" stroke-width="1"/>
+    <text x="86" y="85" fill="#e68290" font-weight="700">SECTOR 3: COUNCIL AUDIT &amp; ESCROW ROTUNDA (-280 ft)</text>
+    <text x="594" y="85" text-anchor="end" fill="#dbd7cf" font-family="Spectral, serif">Hell Hound Kennels • Kolyarut Weigh-Scales • Ledgers</text>
+
+    <rect x="104" y="100" width="472" height="23" fill="#2a1419" stroke="#d9c398" stroke-width="1.2"/>
+    <text x="116" y="115" fill="#efeae0" font-weight="700">SECTOR 4: THE UNMINTED BULLION VAULT (-450 ft)</text>
+    <text x="564" y="115" text-anchor="end" fill="#dbd7cf" font-family="Spectral, serif">Dao Inquisitor &amp; Vault Golem • 40,000 gp Vault Prize</text>
+  </g>
+</svg>
