@@ -1,6 +1,6 @@
 ---
 title: "The Interplanar Black Market & Smuggling Ruleset"
-description: "Complete D&D 5e (2014 & 2024) master compendium for The Ledger of the Shadow Weft: contraband classification, 20 manifests, five-phase smuggling runs, blockade chases, serial-scrubbing, 3 subclasses, 6 spells, multi-planar heat, 7 expanded Shadow Bazaars with shops and taverns, Reef-Lock Vault delve, and drop-in heists."
+description: "Complete D&D 5e (2014 & 2024) master compendium for The Ledger of the Shadow Weft: contraband classification, 60 manifests including hunting pelts & hides, Custom Party Manifest Builder, five-phase smuggling runs with Preparation Edges & Operational Compromises, blockade chases, serial-scrubbing, 3 subclasses, 6 spells, multi-planar heat, 7 expanded Shadow Bazaars with shops and taverns, Reef-Lock Vault delve, and drop-in heists."
 category: Custom Rules
 tags:
   - rules
@@ -15,7 +15,7 @@ dg-publish: true
 ---
 
 # The Interplanar Black Market & Smuggling Ruleset
-### *The Ledger of the Shadow Weft: Seven Shadow Bazaars, Blockade Navigation, Serial-Scrubbing & Illicit Trade*
+### *The Ledger of the Shadow Weft: Seven Shadow Bazaars, Custom Manifests, Blockade Navigation & Illicit Trade*
 
 ![[smuggler_ch1_shadow_weft.jpg]]
 
@@ -24,11 +24,11 @@ dg-publish: true
 
 ---
 
-## 1. Cosmology, Hazard Classes & Planar Economics
+## 1. Cosmology, Hazard Classes & 60 Contraband Manifests
 
 When **Telara’s Loom** fractured, sovereign authorities (**[[The Consortium of the Gilded Caliper]]**, the **Council of Chains** in [[Plane of Avarice The Gilded Eternity]], **Threadbearer Justiciars**, and Mammon’s bailiffs in [[The Nine Hells]]) locked down formal golden portals with tariffs and patent orthodoxy. Beneath those patrolled boulevards thrives **The Shadow Weft** (*The Under-Lattice*): seven clandestine bazaars exploiting **Three Axioms**:
 
-1. **Scarcity Is Dimensional:** Glacier water worth copper on the Material Plane triggers bidding wars in Cinderhold.
+1. **Scarcity Is Dimensional:** Glacier water or an ordinary winter-wolf pelt worth coppers on the Material Plane triggers bidding wars in Cinderhold or Dis.
 2. **Every Plane Has an Anathema:** Foreign atmospheres shatter, bleach, boil, or unknit unshielded cargo unless stabilized inside *Null-Aura Specimen Casks*.
 3. **The Loom Humming Never Lies:** Illicit rifts and un-masked magic warp the baseline **Harmonic Residual**, alerting Riftborn patrols and listening towers unless masked with lead-silk.
 
@@ -36,85 +36,127 @@ When **Telara’s Loom** fractured, sovereign authorities (**[[The Consortium of
 
 | Class | Classification | Characteristic Cargo | Customs Penalty on Capture | Profit Multiplier | Base Conceal DC |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| **I** | **Restricted / Tariff Evasion** | Untaxed astral ore, glacier water, unlicensed rigging, bulk weapons | Confiscation + 2&times; Fine + 1 Heat | **1.5&times;–2&times;** | **DC 13** |
-| **II** | **Prohibited Goods** | Unlicensed portal keys, Fey euphoria, Caliper blueprints, memory vials | Confiscation + Hard Labor + 2 Heat | **3&times;–5&times;** | **DC 16** |
-| **III** | **High Contraband** | Unbound soul bullion, Blood War munitions, necromancy, forged treaties | Execution / Soul-Binding + 3 Heat | **6&times;–10&times;** | **DC 19** |
+| **I** | **Restricted / Tariff Evasion** | Untaxed astral ore, raw pelts, pure water, unlicensed rigging, bulk weapons | Confiscation + 2&times; Fine + 1 Heat | **1.5&times;–2&times;** | **DC 13** |
+| **II** | **Prohibited Goods** | Portal keys, Fey euphoria, Caliper blueprints, apex hides, memory vials | Confiscation + Hard Labor + 2 Heat | **3&times;–5&times;** | **DC 16** |
+| **III** | **High Contraband** | Soul bullion, Blood War shells, eldritch hides, forged treaties, drake pelts | Execution / Soul-Binding + 3 Heat | **6&times;–10&times;** | **DC 19** |
 | **IV** | **Cosmic Anathema** | Vorzath null-matter, raw Loom scraps, Far Realm parasites, Elder True Names | Multi-Planar Bounty + Eradication + 5 Heat | **15&times;–50&times;+** | **DC 22** |
 
-### Master Contraband Manifests (d20 Cargo Table)
+### Master Contraband Manifests (60 Items Across Classes I–IV)
+*Each entry occupies **1 Cargo Slot** (~250 lbs / 1 crate or compressed pelt bale unless noted otherwise) and pairs seamlessly with hunting pelts, hides, and organs harvested under Modules III & IV.*
 
-| d20 | Cargo | Class | Origin → Buyer | Base Value | Special Hazard |
+| # | Contraband Manifest (1 Slot) | Class | Origin → Buyer | Base Cost | Special Operational Hazard |
 | :---: | :--- | :---: | :--- | :---: | :--- |
-| 1 | Glacier-Cask Spring Water | I | Material → Everblaze | 50 gp | Boils violently in Fire ambient air (DC 12 Tinker). |
-| 2 | Untaxed Astral Silver Ore | I | Astral → Metallos | 200 gp | Heavy; &minus;5 ft ship speed per ton. |
-| 3 | Sunless Hemp & Rigging | I | Shadowfell → Sunless Dock | 150 gp | Oil-soaked; fire vulnerability. |
-| 4 | Untaxed Fey Truffle-Brine | I | Feywild → Ry’leh Inns | 300 gp | Hypnotic scent (&minus;2 Stealth near hounds). |
-| 5 | Salvaged Dwarven Smokepowder | I | Metallos → Astral Skiffs | 250 gp | Detonates 6d6 fire (20 ft) if struck by flame/lightning. |
-| 6 | Unlicensed Abstract Portal Keys | II | Undercroft → Calimport | 400 gp | Hum near gates (+4 Inspector Arcane Ping). |
-| 7 | Bottled Fey Euphoria Mist | II | Feywild → Dis Nobles | 500 gp | Leaks inflict DC 14 Wis or Charmed 1 hr. |
-| 8 | Patented Caliper Blueprints | II | Metallos → Aurous Grasp | 600 gp | Blank outside *Lead-Silk Weft Bags*. |
-| 9 | Extracted Military Battle Plans | II | Amnesia Vaults → Azzagrat | 750 gp | Glass cracks from thunder/force shockwaves. |
-| 10 | Raw Elemental Fire Ember-Core | II | City of Brass → Crystalis | 900 gp | Ignites crates unless casked in *Null-Aura*. |
-| 11 | Unminted Soul Bullion Ingots | III | Cold Wake → Siphon Sump | 1,500 gp | Chimes with Greed-Pitch to Coinbound Wardens. |
-| 12 | Diverted Blood War Munitions | III | Minauros → Gray Wastes | 2,000 gp | Strong evocation glow + sulfur stench. |
-| 13 | Unregistered Warforged Soulcores | III | Timberforge → Sunless Dock | 2,200 gp | Telepathic distress whispers within 30 ft. |
-| 14 | Stygian Memory-Wipe Carboys (6) | III | River Styx → Void-Side | 1,800 gp | Splashes erase memory (DC 15 Wis save). |
-| 15 | Counterfeited Sovereign Treaties | III | Lock & Shroud → Spire Ward | 1,600 gp | Marut Truesight triggers immediate Execution Order. |
-| 16 | Enslaved Riftborn Shards | III | Shards → Slag-Gutter | 3,000 gp | Distress pulse tracked by Riftborn within 1 mile. |
-| 17 | Distilled Void-Bile Venom Casks | IV | Ry’leh Spire → Apothecary | 3,500 gp | Leaks drain &minus;1d4 Lucidity/hr without Euclidean seals. |
-| 18 | Far Realm Reality-Parasite | IV | Ziggurat Tier 4 → Unravelers | 5,000 gp | Sprouts tentacles; devours 1 spell slot/day nearby. |
-| 19 | Unspun Telaran Loom Scrap | IV | Silent Spire → High Archons | 7,500 gp | Reverses gravity in 15 ft; automatic Heat +5 if spotted. |
-| 20 | Vorzath Null-Entropy Pod | IV | Void Rim → Dis War-Vault | 10,000 gp | Dissolves 1 ft non-Null-Aura container/rd (4d10 force). |
-
-### Module III & IV Salvage Crosswalk (Hunting & Eldritch Dissection)
-Monster parts harvested by **[[Factions/The Grand Guild of the Iron Spoor|Iron Spoor Hunters]]** ([[Custom Rules/The Interplanar Hunting, Harvesting & Trophy-Crafting Ruleset|Module III]]) and **[[Factions/The Order of the Severed Eye|Severed Eye Surgeons]]** ([[Custom Rules/The Eldritch Horror Hunting & Sanity-Harvesting Ruleset|Module IV]]) fence cleanly along the Shadow Weft:
-* **Class I (1.5&times;–2&times;):** Apex Manticore spines, Basilisk gizzards (*Scent-Baffle Paste*).
-* **Class II (3&times;–5&times;):** Neural Chuul lenses, Void-Thread Panther spring-hearts (*Lead-Silk Bag*).
-* **Class III (6&times;–10&times;):** Filament-Drake weft cores, Mind-Leviathan cerebrums (*Null-Aura Cask*).
-* **Class IV (15&times;–50&times;+):** Sleeper Scion embryos, Star-Spawn mycelial hearts (*Euclidean Containment*).
-
-### Accepted Shadow Weft Currencies & Laundering
-Trade settles via **Unmarked Nexus Platinum (UNP)** milled by [[NPCs/Kaelen the Black-Smith|Kaelen the Black-Smith]], raw **Soul Bullion (500 gp/bar)**, **Iron Spoor Marks**, **Memory Bearer Vials (150–1,000 gp)**, or **Astral Diamonds (1,000 gp)**. Acid-washing royal gold in Slag-Gutter (5% fee, DC 14 Smith's) or quenching cursed bullion in Cold Wake brine (10% fee, DC 16 Arcana) scrubs magical tracking. Beware counterfeit Avarice gold-froth bars that melt to lead sludge **1d4 hours** post-departure unless checked (DC 15 Investigation).
+| 01 | **Glacier-Cask Spring Water** | I | Material → Everblaze | 50 gp | Boils violently in Fire air unless insulated (DC 12 Tinker). |
+| 02 | **Untaxed Ironwood & Oak Logs** | I | Material → Nine Hells | 80 gp | Bulky lumber (takes 2 Slots); chars swiftly near brimstone. |
+| 03 | **Bottled Arctic Winter Breeze** | I | Material → City of Brass | 90 gp | Jars frost-crack if exposed to +100&deg;F heat. |
+| 04 | **Stygian Frost-Wine Barrels** | I | Stygia → Fire Citadel | 140 gp | Thaws fast; chills porters (&minus;5 ft speed if carried bare). |
+| 05 | **Untaxed Astral Silver Ore** | I | Astral → Metallos | 200 gp | Dense ore; &minus;5 ft skiff tactical speed per 2 Slots. |
+| 06 | **Sunless Hemp & Rigging** | I | Shadowfell → Sunless Dock | 150 gp | Oil-soaked hemp; catches fire on any flame spark. |
+| 07 | **Untaxed Fey Truffle-Brine** | I | Feywild → Ry’leh Inns | 300 gp | Hypnotic smell; &minus;2 crew Stealth vs. blink/hell hounds. |
+| 08 | **Salvaged Dwarven Smokepowder** | I | Metallos → Astral Skiffs | 250 gp | Detonates 6d6 fire (20 ft) if struck by fire or lightning. |
+| 09 | **Winter-Wolf Tundra Pelts (4)** | I | Material → Everblaze | 160 gp | Sheds rime-frost; requires dry salt wrapping vs. mildew. |
+| 10 | **Apex Manticore Pelts (2)** | I | Wild Shards → Metallos | 220 gp | Barbed quills poison handlers (DC 12 Con) without leather gloves. |
+| 11 | **Petrifying Basilisk Hides (2)** | I | Caverns → Calimport | 280 gp | Heavy stone-scaled hide; stiffens joints if stored damp. |
+| 12 | **Venomous Wyvern Hides (2)** | I | Crags → Dis Armories | 320 gp | Residual wing-gland musk attracts abyssal scavengers. |
+| 13 | **Chimera Wing-Feathers (Bale)** | I | Wild Balance → Crystalis | 240 gp | Static sparks build up near arcane helm crystals. |
+| 14 | **Dire Spider Silk Spools (6)** | I | Shadowfell → Undercroft | 190 gp | Unspools sticky strands if dropped; entangles Bilge. |
+| 15 | **Void-Touched Crow Quills (Case)** | I | Shadowfell → Amnesia Vaults | 120 gp | Prized for forgery; stains non-leaded paper permanently. |
+| 16 | **Frost-Yeti Tundra Pelts (2)** | II | Material → Aurous Grasp | 450 gp | Radiates bitter cold (&minus;10&deg;F hold); spoils in hot brine. |
+| 17 | **Displacer Warp-Pelts (2)** | II | Feywild → Lock & Shroud | 650 gp | Blurs crate edges; +1 Passive Concealment but pings arcane. |
+| 18 | **Nightmare Ash-Mane Hides (2)** | II | Hells → Sunless Dock | 700 gp | Smolders harmlessly until exposed to oxygen; needs ash box. |
+| 19 | **Translucent Leech-Pelts (3)** | II | Ry’leh → Undercroft | 750 gp | Supple dream-skin (Mod IV); leaks &minus;1 Lucidity fume if torn. |
+| 20 | **Folded Void-Chitin Plates (4)** | II | Ry’leh → Severed Spool | 900 gp | Refracts lantern light weirdly; flags optical patrol scans. |
+| 21 | **Unlicensed Abstract Portal Keys** | II | Undercroft → Calimport | 400 gp | Hum near toll arches (+4 Inspector Arcane Ping check). |
+| 22 | **Bottled Fey Euphoria Mist** | II | Feywild → Dis Nobles | 500 gp | Leaks inflict DC 14 Wis save or Charmed hallucination 1 hr. |
+| 23 | **Patented Caliper Clockwork Plans** | II | Metallos → Aurous Grasp | 600 gp | Ink turns blank outside Lead-Silk Weft Bags. |
+| 24 | **Extracted Military Battle Plans** | II | Amnesia → Azzagrat | 750 gp | Silver ampoules shatter on thunder or force shockwaves. |
+| 25 | **Raw Phoenix Ember-Cores** | II | City of Brass → Crystalis | 900 gp | Superheats timber holds unless sealed in Null-Aura Casks. |
+| 26 | **Scrubbed Caliper Tare-Weights** | II | Slag-Gutter → Siphon Sump | 480 gp | Illicit counterfeiting brass; automatic prison if found. |
+| 27 | **Chrono-Glass Dust Flasks (4)** | II | Shattered Law → Undercroft | 820 gp | Clocks inside hold run backward; spoils timed fuses. |
+| 28 | **Smuggled Dream-Leech Vials (4)** | II | Undercroft → Amnesia | 850 gp | Live larval grubs starve after 7 days unless fed 1 memory. |
+| 29 | **Forged Threadbearer Seal Stamps** | II | Lock & Shroud → Craft | 550 gp | Pings strong illusion aura without Lead-Silk wrap. |
+| 30 | **Blood-Moss Alchemical Bales** | II | Avarice → Ashen Filament | 420 gp | Dripping red sap stains deck planks bright crimson. |
+| 31 | **Void-Panther Shadow Pelts (2)** | III | Nexus Trenches → Dis | 900 gp | Absorbs torchlight; +1 Stealth cloak fodder (Mod IV pelt). |
+| 32 | **Woven Loom-Drake Pelts (2)** | III | Leylines → Siphon Sump | 1,000 gp | Crackle with static force; shorts nearby navigational compasses. |
+| 33 | **Starlight Octopod Hides (2)** | III | Ziggurat → Sunless Dock | 1,200 gp | Extinguishes mundane ship lanterns within 20 ft. |
+| 34 | **Abyssal Slime Pelts (3)** | III | Trenches → Ashen Filament | 1,400 gp | Must stay packed in brine kegs or dries into worthless ash. |
+| 35 | **Radiant Astral Pelts (2)** | III | Deep Astral → Calimport | 1,400 gp | Emits faint starlight visible 300 ft in void without tarps. |
+| 36 | **Glowing Brain-Hide Rolls (2)** | III | Ziggurat → Aurous Grasp | 1,400 gp | Pulses psychic static (&minus;2 Concentration checks near bilge). |
+| 37 | **Filament Carapace Sheets (3)** | III | Nexus Hives → Severed Spool | 1,200 gp | Suppresses 1st-level spells cast within 15 ft of hold. |
+| 38 | **Trench-Watcher Carapace Plate** | III | Ry’leh → Metallos Smiths | 1,100 gp | Bends crossbow trajectories; shifts vessel trim ballast. |
+| 39 | **Adamantine Gorgon Scale-Hide** | III | Deep Earth → Minauros | 1,350 gp | Magnetic; pulls iron keys and daggers straight toward crate. |
+| 40 | **Magma-Scorpid Chitin Slabs** | III | Everblaze → Timberforge | 1,050 gp | Radiates blistering heat; blisters bare flesh on touch (1d6). |
+| 41 | **Unminted Soul Bullion Ingots** | III | Cold Wake → Siphon Sump | 1,500 gp | Chimes with Mammon’s greed-pitch to Coinbound Wardens. |
+| 42 | **Diverted Blood War Ballistae** | III | Minauros → Gray Wastes | 2,000 gp | Hellfire propellant radiates strong evocation + brimstone odor. |
+| 43 | **Unregistered Warforged Soulcores** | III | Timberforge → Sunless Dock | 2,200 gp | Sentient cores whisper telepathic distress signals (30 ft). |
+| 44 | **Stygian Memory-Wipe Carboys (6)** | III | River Styx → Void-Side | 1,800 gp | Splash erases 24 hrs memory (DC 15 Wis save). |
+| 45 | **Counterfeited Sovereign Treaties** | III | Lock & Shroud → Spire Ward | 1,600 gp | Marut Truesight triggers instant Summary Execution Order. |
+| 46 | **Enslaved Geometric Riftborn Shards** | III | Shards → Slag-Gutter | 3,000 gp | Distress pulse tracked by Riftborn custodians within 1 mile. |
+| 47 | **Demon-Silk Ichor Vats (2)** | III | Azzagrat → Ashen Filament | 1,750 gp | Boils angrily if transported across Celestial/Radiant shards. |
+| 48 | **Githyanki Silver-Sword Fragments** | III | Astral → Slag-Gutter | 2,400 gp | Psychically tracked by Astral Corsair scouting parties. |
+| 49 | **Unbound Demon-Larva Casks (4)** | III | Cold Wake → Gray Wastes | 1,900 gp | Shriek at 120 dB if jostled; alerts docks within 1,000 ft. |
+| 50 | **Bottled Dying-Star Acoustics** | III | Void-Side → Amnesia Vaults | 2,600 gp | Fracture triggers 8d8 thunder shatter in 30-ft radius. |
+| 51 | **Distilled Void-Bile Venom Casks** | IV | Ry’leh Spire → Apothecary | 3,500 gp | Fumes drain &minus;1d4 Lucidity/hr without Euclidean seals. |
+| 52 | **Dormant Reality-Parasite Cyst** | IV | Ziggurat Tier 4 → Unravelers | 5,000 gp | Sprouts tentacles through slats; eats 1 spell slot/day. |
+| 53 | **Unspun Telaran Loom Scrap** | IV | Silent Spire → High Archons | 7,500 gp | Reverses local gravity (15 ft); automatic Heat +5 bounty. |
+| 54 | **Vorzath Null-Entropy Pod** | IV | Void Rim → Dis War-Vault | 10,000 gp | Dissolves 1 ft non-Null-Aura steel/wood per rd (4d10 force). |
+| 55 | **Elder Sleeper Scion Egg-Sac** | IV | Ziggurat Tier 5 → Unravelers | 6,800 gp | Induces shared crew nightmares; hatches in 7 days if warm. |
+| 56 | **Star-Spawn Mycelial Spore-Heart** | IV | Far Realm → Cult Cartels | 6,200 gp | Releases amethyst spore-blight unless vacuum-sealed. |
+| 57 | **Marut Axiomatic Core-Heart** | IV | Mechanus → Sunless Dock | 6,500 gp | Every Inevitable on the plane senses its distress frequency. |
+| 58 | **Unredacted Fiend True-Name Folio** | IV | Amnesia → Cold Wake | 4,800 gp | Archdevil hit-squads burn ports down to reclaim the page. |
+| 59 | **Chrono-Frozen Starlight Core** | IV | Shattered Law → Spire Rogue | 8,000 gp | Freezes crew initiative inside hold unless lead-screened. |
+| 60 | **Corrupted Dreamer Eye-Lens** | IV | Ziggurat Basin → Siphon Sump | 5,500 gp | Watches porters back; forces DC 16 Wis save daily (&minus;1d6 Luc). |
 
 ---
 
-## 2. The Five-Phase Smuggling Run & Blockade Chases
+## 2. Building Your Party’s Contraband Manifest
+
+Savvy parties speculate on hungry planar markets by assembling their own custom cargo loads:
+1. **Check Carry & Vessel Hold Slots:** 1 item entry = **1 Cargo Slot** (~250 lbs). Foot crews carry **2 Slots per Str 14+ bearer** (4 in an *Astral Chest*); Flatboat/Wagon = **8 Slots (+4 bilge)**; *The Black Keel* = **16 Masked False-Keel + 16 Hold Slots**; *The Whispering Wraith* = **48 Masked Soul-Bilge Slots**.
+2. **Choose Funding Model:** Pay full wholesale *Base Cost* out of party coin to keep **100% of profit**, OR sign a **Syndicate Charter** (0 gp upfront using Split-Key Copper Tallies, netting **60%–70%** post-sale profit).
+3. **Lock Destination & Scarcity Bonus:** Reaching a cargo’s hungry target plane unlocks its **Class Multiplier** (Table 1-1); acute planar shortages (such as Glacier Water in Cinderhold Summer Kilns or Void-Panther Pelts during a Dis ball) add **+50% Scarcity Premium**.
+4. **Resolve Mixed Hazard Holds:** Customs penalties and Heat spikes follow the **highest Hazard Class** found inside the bay. Compartmentalizing inside individual *Lead-Silk Bags* or *Null-Aura Casks* isolates rolls; loose unsealed crates share the **lowest** Phase 2 stabilization roll!
+5. **Budget Operating Gear:** Tally containment upfront (1 *Null-Aura Cask* per volatile Class III/IV pod; 1 jar *Scent-Baffle Paste* per 4 pelt/meat slots). Example 4-slot self-funded run (2&times; Winter-Wolf Pelts [320 gp] + 1&times; Displacer Pelts [650 gp] + 1&times; Void-Panther Pelts [900 gp] + 238 gp gear = 2,108 gp outlay → **8,235 gp gross / 6,127 gp net profit**!).
+
+### Module III & IV Salvage Crosswalk & Illicit Currencies
+Excess hides, pelts, and dissected Void organs harvested by **[[Factions/The Grand Guild of the Iron Spoor|Iron Spoor Hunters]]** ([[Custom Rules/The Interplanar Hunting, Harvesting & Trophy-Crafting Ruleset|Module III]]) and **[[Factions/The Order of the Severed Eye|Severed Eye Surgeons]]** ([[Custom Rules/The Eldritch Horror Hunting & Sanity-Harvesting Ruleset|Module IV]]) fence at **1.5&times;–50&times;** across the Shadow Weft, settling in **Unmarked Nexus Platinum (UNP)**, **Soul Bullion (500 gp/bar)**, **Iron Spoor Marks**, **Memory Bearer Vials (150–1,000 gp)**, or **Astral Diamonds (1,000 gp)**. Acid-washing royal gold in Slag-Gutter (5% fee, DC 14 Smith's) or quenching cursed bullion in Cold Wake brine (10% fee, DC 16 Arcana) strips tracking sigils—always bite-test Avarice bullion (**DC 15 Investigation**) against melt-to-lead counterfeits!
+
+---
+
+## 3. The Five-Phase Smuggling Run (Edges, Compromises & Blockades)
 
 ![[smuggler_ch2_blockade_skiff.jpg]]
 
-1. **Phase 1 — Procurement & Broker Vetting:** Check **Charisma (Investigation / Deception)** or **Wisdom (Insight)** — **DC 10** (Class I), **DC 15** (II), **DC 20** (III), **DC 25** (IV). Failure by 5+ lands an undercover Caliper sting (**+1 Heat**).
-2. **Phase 2 — Packing, Masking & Stabilization (3 Fronts):**
-   * *Physical Concealment:* **Dexterity (Thieves’ Tools / Sleight of Hand)** sets the crew's **Passive Concealment DC** (+4 with Astral Chest, +3 with Chameleon Shroud).
-   * *Arcane Masking:* **Intelligence (Arcana)** / *Nystul's* — 14+ blocks &le;2nd-level scans; 18+ fakes mundane preservation 48 hrs; **22+** scrubs resonance completely.
-   * *Stabilization:* **Tinker’s Tools / Survival** vs. **DC 12 + (2 &times; Class)** prevents **Planar Shock** degradation across hostile border atmospheres.
-3. **Phase 3 — Route Selection & Dark-Running Blockades:**
-   * **Route A (Toll-Gate):** Guaranteed Phase 4 check, 0% transit risk.
-   * **Route B (Shatterpoint Drift):** DC 16 Survival/Arcana, 0% Customs, high Drift Mishap risk.
-   * **Route C (Astral Slipstream):** DC 14 Vehicles (Space), 35% Interceptor encounter.
-   * **Route D (Stygian / Planar Bleed):** DC 15 Con/Wis save, 15% river skiff encounter.
-   * **Route E (Void-Skiff Dead-Drift):** DC 18 Arcana/Stealth, 5% detection; crew breathes 1d4 days trapped air while bolting cargo underneath the vessel’s horizontal **Gravity Plane**.
-   * **Blockade Chase Clock (Zones 0–5):** Start Zone 2; 6 rounds to reach **Zone 5 (Escape)** vs. Zone 0 (Grapple/Boarding) using *Full Burn*, *Thread-Cut Dive*, *Stygian Chaff*, or *Decoy Ballast Jettison*.
-4. **Phase 4 — Three-Stage Customs Scrutiny:**
-   * *Stage 1 (Physical Sweep):* Inspector Investigation vs. Passive Concealment DC.
-   * *Stage 2 (Arcane Ping):* Gate scan vs. Arcana Masking result (+2 DC per Heat tier).
-   * *Stage 3 (Interrogation):* Inspector Insight vs. Deception (*Counterfeit Seals* grant +5 Forgery; *Holographic Projectors* grant Advantage).
-   * *Plane-Specific Bribes:* Nexus (10% UNP / Spire-Lord gossip), Avarice (15% Unmarked Bullion), Craft (unpatented alloy/blueprint), Dis (soul-debt chit / Blood War favor), **Law/Marut Gates (Immune to bribes; offering adds +1 Heat)**.
-5. **Phase 5 — Fencing & Double-Cross Settlement:**
-   * $$\text{Final Payout} = (\text{Base Cargo} \times \text{Class Multiplier}) \times \text{Haggling Mod} - \text{Broker Split}$$
-   * **Persuasion vs. Insight:** Win by 5+ (**+20% payout**); Tie/Win &le;4 (**100%**); Lose &le;4 (**&minus;20% haircut**); **Lose by 5+ (Double-Cross / Fake Sludge / Ambush!)**.
+### Preparation Edges & Operational Compromises
+Smuggling momentum runs on two pooled party counters tracked across Phases 1–5:
+* **Preparation Edges (0–5+ Pool):** Earned by beating Phase 1 DC by 5+ (**+1 Edge**), beating Phase 2 fronts by 5+ (**+1 Edge each**, max +2), completing Route B/D/E cleanly without Mishaps (**+1 Edge**), or pre-scrubbing serials with a *Master Rigging Case* (**+1 Edge**). Spend **1 Edge** anytime in Phases 3–5 to: add **+2** to a d20 check *after* rolling, discard 1 active Operational Compromise, reroll a failed Stage check, or negate +1 Heat on exit. Unspent Edges convert **1:1 into +1 bonuses** on Phase 5 Haggling!
+* **Operational Compromises (0–5 Strike Track):** Accumulated from Phase 1 skim failures 1–4 (**+1**), Undercover Stings 5+ (**+2**), failed Phase 2 checks (**+1**), Drift Mishaps (**+1**), or Chase Zone 0 hits (**+2**). At **1–2 Compromises**, the DM spends 1 to inflict **&minus;2** on a customs roll or spawn a Blink-Hound sweep; at **3–4 Compromises**, gain **+1 Heat** + a Rival Siphon ambush at Phase 5; at **5 Compromises**, checkpoint begins in **Automatic Lockdown** (Disadvantage on Stage 3 Interrogation & Bribe DCs +5).
 
-### Planar Drift Mishaps (d12) & Master Complications (d20)
-Use full d12 Drift Mishaps (Harmonic Inversion, Stygian Spray, Ether-Reefs, Temporal Slip, Githyanki Raiders, Condensation Storms, Screaming Veil, False Shard, Anchor Fracture, Inevitable’s Beacon, Soul-Larva Swell, Rival Decoy) and d20 Complications (*Harmonic Flare, Stygian Leak, Undercover Arbiter, Greed-Taint, Blink-Hounds, 3&times; Toll Surge, Vorzath Micro-Void, Melt-Sludge Pay, Siphon Hijack, Screaming Soul, Harmonic Detune, Planar Quarantine, Expired Waybill, Collapsing Rift, Sentient Cargo, Corsair Harpoons, Marut Shadow +5 DC, Blood War Press-Gang, Thermal Sweat, Double-Cross Auction*).
+### The Five Sequential Operational Phases
+1. **Phase 1 — Procurement & Sting Escapes:** Lead face rolls Investigation, Deception, or Insight (**DC 10** Class I [1d4 hrs], **DC 15** II [1 day], **DC 20** III [1d3 days], **DC 25** IV [1 week]; *Thieves' Cant* or Renown 1+ grants Help Advantage). Failing by 5+ triggers an **Undercover Sting (+2 Compromises, +1 Heat)**—escape via *Snap-Bribe Hush* (DC 15 Persuasion + 15% gold), *Burn &amp; Scatter* (*Smoke Bomb* + DC 14 Athletics), or *Flip the Mole* (contested Intimidation vs. Insight to win +1 Edge!).
+2. **Phase 2 — Packing, Stacking &amp; 4-Round Leak Repair:** Assign up to three party specialists simultaneously (2 hrs prep):
+   * *Physical Concealment:* **Dexterity (Thieves’ Tools / Sleight of Hand)** sets **Passive Concealment DC** (stack at most 1 container bonus [+4 Astral Chest OR +5 False-Keel] + 1 tarp [+3 Chameleon Shroud]; *Master Rigging Case* adds Advantage).
+   * *Arcane Masking:* **Intelligence (Arcana)** / *Muffle Resonance* — 14+ blocks &le;2nd scans; 18+ fakes mundane aura 48 hrs; **22+** scrubs harmonic ping completely (+1 Edge).
+   * *Stabilization &amp; 4-Round Leak Escalation:* **Tinker’s Tools / Survival** vs. **DC 12 + (2 &times; Class)**. Failing adds +1 Compromise and starts a **4-Round Hold Leak** upon entering hostile air (Rd 1 warning hiss/frost → Rd 2 1d6 acid/burn spill → Rd 3 +4 Arcane Ping → Rd 4 Full Table 1-4 Planar Shock). Spending an Action + **DC 15 Tinker’s Tools** (or moving into a *Null-Aura Cask*) seals the leak for 24 hrs.
+3. **Phase 3 — Routes (A–E), Dark-Running &amp; 6-Round Blockade Chases:**
+   * **Route A (Toll-Gate, 1–4 hrs):** 100% Customs, 0% transit risk. **Route B (Shatterpoint, 6–12 hrs):** DC 16 Survival/Arcana, 0% Customs, fail 5+ = d12 Mishap. **Route C (Slipstream, 1d3 days):** DC 14 Vehicles (Space), 35% Cutter risk. **Route D (Stygian Bleed, 1d4 days):** DC 15 Con/Wis, 15% river patrol. **Route E (Void Dead-Drift, 2d4 days):** DC 18 Arcana/Stealth, 5% detection; crew seals inside bilge with cargo bolted inverted beneath the ship's **Gravity Plane**.
+   * *Sensor Ranges:* 1,200 ft Ping (DC 14; DC 19 w/ *Muffling Blankets*), 600 ft Searchlight (Disadv. w/ *Radar Tar*), 120 ft Vented-Deck Asteroid Masquerade (DC 17 Inv.). Assign Deck Battle Stations (*Pilot*, *Arcane Screener*, *Bilge Rigger*, *Gunner/Lookout*).
+   * *Blockade Chase Track (Zones 0–5, Start Zone 2):* 6-round simultaneous maneuvers (*Full Burn* +1 Zone [DC 15 Veh.], *Thread-Cut Dive* +2 Zones [DC 17 Arcana/Keystone], *Stygian Chaff*, *Decoy Ballast Drop*, *Kill-Lights*). Reaching **Zone 5** breaks lock; hitting **Zone 0** incurs Magnetic Clamps (AC 16, 40 HP to cut) and boarding!
+4. **Phase 4 — Three-Stage Scrutiny, Bribes &amp; Bailouts:**
+   * *Strikes (0–2):* Stage 1 Investigation vs. Passive Concealment DC → Stage 2 Ping vs. Arcana Masking (+2/Heat) → Stage 3 Insight vs. Deception (*Counterfeit Seals* +5, *Projector* Adv.). **0 Strikes** = Clean + Trusted Carrier (+10% speed). **1 Strike** = Bribe/Gambit window (**DC 13 + 2&times;Heat** Persuasion: 10% Nexus / 15% Avarice / Forgeflame patent / Dis chit; **Maruts reject all bribes +1 Heat**; *Harmonic Detuning* pulls guards `2d4 min`; *Stygian Silt Flash* erases 30 sec memory!). **2+ Strikes** = Bust—escape via *Bilge Jettison*, *Phase-Bypass Bolt*, or *Hostage Waybill Bluff + Keystone* (+1 Heat instead of capture!).
+5. **Phase 5 — Assay Audits &amp; Haggling Payout:**
+   * $$\text{Net Payout} = \Sigma(\text{Slot Base} \times \text{Class Mult} \times \text{Scarcity}) \times \text{Haggling Mod} - \text{Charter Split}$$
+   * Add +1 per Renown rank &amp; leftover Preparation Edges (+2 each) to Haggling Persuasion vs. Fence Insight: Win 5+ (**1.2&times;**), Tie/Win &le;4 (**1.0&times;**), Lose &le;4 (**0.8&times;**), **Lose 5+ (Double-Cross / Fake Sludge / Ambush)**. Always run the **DC 15 Lead-Sludge Bite Test** before relinquishing Null-Aura keys!
 
 ---
 
-## 3. Apparatuses, Serial-Scrubbing & Illicit Spelljammer Mods
+## 4. Apparatuses, Serial-Scrubbing & Illicit Spelljammer Mods
 
 See the full catalog, serial-grinding rules (Vitriol Stripping + Necrotic Quench vs. **DC 13–22** tracking marks), Void/Infernal Tempering, Chop-Shop Grafts, Apothecary Poisons, and all 8 Illegal Spelljammer Stealth Hull Upgrades in **[[Magic/Shadow Weft Contraband Gear & Illicit Relics|Shadow Weft Contraband Gear & Illicit Relics]]**.
 
 ---
 
-## 4. Player Options of the Shadow Weft (5e & 5.5e Compatible)
+## 5. Player Options of the Shadow Weft (5e & 5.5e Compatible)
 
 ![[smuggler_ch4_weft_agents.jpg]]
 
@@ -143,7 +185,7 @@ See the full catalog, serial-grinding rules (Vitriol Stripping + Necrotic Quench
 
 ---
 
-## 5. Multi-Planar Heat, Syndicates & Underworld NPCs
+## 6. Multi-Planar Heat, Syndicates & Underworld NPCs
 
 * **Heat 0–5:** *Ghost* → *Noticed* (+2 Customs DCs) → *Flagged* (2&times; Tolls) → *Hunted* (Corsair squads) → *Marked* (Portals chime; DC 22 Arcana) → *Loom Target* (**Marut Execution Teams**).
 * **Cool-Offs:** Lay Low 1 wk (&minus;1 Heat); Scapegoat rival (&minus;1 Heat); Amnesia Vaults scrub 2,500 gp (&minus;2 Heat); Sovereign Black-Ops Job (Reset 0).
@@ -153,7 +195,7 @@ See the full catalog, serial-grinding rules (Vitriol Stripping + Necrotic Quench
 
 ---
 
-## 6. Gazetteer of the Seven Shadow Bazaars (Expanded Shops & Taverns)
+## 7. Gazetteer of the Seven Shadow Bazaars (Expanded Shops & Taverns)
 
 ```mermaid
 graph TD
@@ -194,10 +236,10 @@ graph TD
 
 ---
 
-## 7. Mapped Delve, Regulators & Drop-In Heist Contracts
+## 8. Mapped Delve, Regulators & Drop-In Heist Contracts
 
 * **4-Sector Mapped Dungeon Delve:** Explore **[[Planes of Existence/Outer Planes; Divine Shards/Plane of Avarice/The Siphon Sump & Reef-Lock Vaults|The Siphon Sump & Reef-Lock Vaults (Levels 6–10)]]** featuring 4 battle maps, Vault Lockdown Alerts 0–6, Sector 2 boiling aurum hazards, Sector 3 Escrow Burn (&minus;2 Heat), and Sector 4’s Dao Inquisitor vault showdown.
-* **Bestiary & Ships:** Statblocks & salvage yields for all Checkpoint Regulators, Inevitables, Corsairs, Living Cargo, and Smuggler Vessels live in **[[Custom Rules/Shadow Weft Regulators, Corsairs & Contraband Bestiary|Shadow Weft Regulators, Corsairs & Contraband Bestiary]]**.
+* **Bestiary &amp; Ships:** Statblocks &amp; salvage yields for all Checkpoint Regulators, Inevitables, Corsairs, Living Cargo, and Smuggler Vessels live in **[[Custom Rules/Shadow Weft Regulators, Corsairs & Contraband Bestiary|Shadow Weft Regulators, Corsairs & Contraband Bestiary]]**.
 * **Four Drop-In Multi-Act Heists:**
   1. *Contract I (Lv 3–5): The Patent-Theft of Metallos* — Scrub stolen blueprints in Slag-Gutter and bluff/bribe **[[NPCs/Warden-Captain Jaxen Vance|Jaxen Vance]]** (2,400 gp UNP).
   2. *Contract II (Lv 5–8): The Stygian Soul-Bullion Run* — Run 3 soul bullion casks from Cold Wake to the Reef-Lock three-way standoff (`Battle_Map_Upper_Reef_Lock_Standoff.svg`, 4,500 gp net): ![[Battle_Map_Upper_Reef_Lock_Standoff.svg]]
@@ -206,9 +248,9 @@ graph TD
 
 ---
 
-## 8. Cross-Vault Links
-* **Custom Rules Master Hub:** [[Custom Rules/Custom Rules|Custom Rules & Mechanics Hub]]
-* **Avarice Reef-Lock Vault Delve:** [[Planes of Existence/Outer Planes; Divine Shards/Plane of Avarice/The Siphon Sump & Reef-Lock Vaults|The Siphon Sump & Reef-Lock Vaults]]
-* **Contraband Gear & Ships:** [[Magic/Shadow Weft Contraband Gear & Illicit Relics|Shadow Weft Contraband Gear & Illicit Relics]] • [[Magic/Spell Jammers|Spelljammers of the Shattered Loom]]
-* **Bestiary & Regulators:** [[Custom Rules/Shadow Weft Regulators, Corsairs & Contraband Bestiary|Shadow Weft Regulators, Corsairs & Contraband Bestiary]]
-* **Eldritch & Hunting Companions:** [[Custom Rules/The Interplanar Hunting, Harvesting & Trophy-Crafting Ruleset|Module III: Hunting Ruleset]] • [[Custom Rules/The Eldritch Horror Hunting & Sanity-Harvesting Ruleset|Module IV: Eldritch Dissection Ruleset]]
+## 9. Cross-Vault Links
+* **Custom Rules Master Hub:** [[Custom Rules/Custom Rules|Custom Rules &amp; Mechanics Hub]]
+* **Avarice Reef-Lock Vault Delve:** [[Planes of Existence/Outer Planes; Divine Shards/Plane of Avarice/The Siphon Sump & Reef-Lock Vaults|The Siphon Sump &amp; Reef-Lock Vaults]]
+* **Contraband Gear &amp; Ships:** [[Magic/Shadow Weft Contraband Gear & Illicit Relics|Shadow Weft Contraband Gear &amp; Illicit Relics]] • [[Magic/Spell Jammers|Spelljammers of the Shattered Loom]]
+* **Bestiary &amp; Regulators:** [[Custom Rules/Shadow Weft Regulators, Corsairs & Contraband Bestiary|Shadow Weft Regulators, Corsairs &amp; Contraband Bestiary]]
+* **Eldritch &amp; Hunting Companions:** [[Custom Rules/The Interplanar Hunting, Harvesting & Trophy-Crafting Ruleset|Module III: Hunting Ruleset]] • [[Custom Rules/The Eldritch Horror Hunting & Sanity-Harvesting Ruleset|Module IV: Eldritch Dissection Ruleset]]
