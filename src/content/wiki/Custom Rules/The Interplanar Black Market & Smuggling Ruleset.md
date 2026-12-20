@@ -1,6 +1,6 @@
 ---
 title: "The Interplanar Black Market & Smuggling Ruleset"
-description: "Complete D&D 5e (2014 & 2024) master compendium for The Ledger of the Shadow Weft: contraband classification, 60 manifests including hunting pelts & hides, Custom Party Manifest Builder, five-phase smuggling runs with Preparation Edges & Operational Compromises, blockade chases, serial-scrubbing, 3 subclasses, 6 spells, multi-planar heat, 7 expanded Shadow Bazaars with shops and taverns, Reef-Lock Vault delve, and drop-in heists."
+description: "Complete D&D 5e (2014 & 2024) master compendium for The Ledger of the Shadow Weft: contraband classification, 60 cargo manifests & 30 small-time pocket items, Custom Party Manifest Builder, full five-phase crew runs & 3-roll solo smuggling rules, blockade chases, serial-scrubbing, 3 subclasses, 6 spells, multi-planar heat, 7 expanded Shadow Bazaars with shops and taverns, Reef-Lock Vault delve, and drop-in heists."
 category: Custom Rules
 tags:
   - rules
@@ -147,6 +147,85 @@ Smuggling momentum runs on two pooled party counters tracked across Phases 1–5
 5. **Phase 5 — Assay Audits &amp; Haggling Payout:**
    * $$\text{Net Payout} = \Sigma(\text{Slot Base} \times \text{Class Mult} \times \text{Scarcity}) \times \text{Haggling Mod} - \text{Charter Split}$$
    * Add +1 per Renown rank &amp; leftover Preparation Edges (+2 each) to Haggling Persuasion vs. Fence Insight: Win 5+ (**1.2&times;**), Tie/Win &le;4 (**1.0&times;**), Lose &le;4 (**0.8&times;**), **Lose 5+ (Double-Cross / Fake Sludge / Ambush)**. Always run the **DC 15 Lead-Sludge Bite Test** before relinquishing Null-Aura keys!
+
+### Solo &amp; Small-Time Smuggling (Single-Character Rules)
+Full 5-phase operations require ships, Lead-Silk cargo bays, and a coordinated crew. When a single party member slips out during a tavern evening, camp watch, or downtime day to move pocket-sized wares without alerting the rest of the party, use the fast **3-Roll Solo Hustle**.
+
+#### Personal Hiding Slots (No Ship Needed)
+| Hiding Spot | Capacity &amp; Concealment | Vulnerability |
+| :--- | :--- | :--- |
+| **Hollow Boot Heel** | 1 Tiny parcel (&le;0.5 lb) &bull; +3 Conceal | Detected if boots removed |
+| **Sewn Cloak Hem** | 2 Micro parcels (&le;2 lbs) &bull; +2 Conceal | Pats down on physical frisk |
+| **Hollow Staff / Lute** | 2 Light parcels (&le;4 lbs) &bull; +2 Conceal | Rattles if dropped or struck |
+| **Breadloaf / Keglet** | 3 Parcels (&le;8 lbs) &bull; Fools hounds 1&times; | Spoils if pierced by pike |
+
+#### The Quick 3-Roll Solo Hustle
+1. **Roll 1 — Snag the Parcel:** Choose **Solo Speculation** (buy with personal coin for full resale) or **Street Runner** (0 gp outlay, paid flat **30%–50%** delivery fee). Roll *Investigation / Streetwise / Persuasion* (**DC 10** Petty, **DC 13** Restricted, **DC 15** Prohibited). Beat by 5+ = +2 bonus on Roll 2; Fail by 5+ = Crooked tip (&minus;2 on Roll 2).
+2. **Roll 2 — Slip the Ward Gate:** Roll *Stealth, Sleight of Hand, or Deception* vs. **Watch DC** (Alley Grate **11**, Toll Bridge **13**, Caliper Arch **15**, Threadbearer Gate **17**). Failing triggers one instant **Solo Bust Choice**: pay a *Pocket Bribe* (15–75 gp + DC 12 Persuasion), win an *Alley Dash* (2 of 3 checks vs. DC 13 Acrobatics/Stealth/Athletics), or *Dump &amp; Vanish* cleanly.
+3. **Roll 3 — Street Fence Drop:** Contested *Deception/Persuasion* vs. Fence *Insight (+3 to +5)*. Win = **100%–125%** street resale (see the 30-item catalog below); Lose = **&minus;20% cut** or owe an underworld favor!
+
+#### Personal Petty Heat (Local District Track 0–3)
+Petty offenses shouldn’t summon Mechanus Maruts onto a sleeping adventuring party. Solo busts track **Petty Heat (0–3)** inside that *specific city ward only*:
+* **Petty 0 (Face in the Crowd):** Standard alley Watch DCs.
+* **Petty 1 (Known Mug):** Gate DCs in that district increase by **+2**.
+* **Petty 2 (Informer Tail):** Cutpurses or Watch spies tail your solo drops; spend 1 night laying low or bribe 50 gp to shake them.
+* **Petty 3 (Ward Warrant):** Cannot cross district toll arches un-disguised; a second capture converts into **+1 Party Multi-Planar Heat**!
+* **Cool Off:** Petty Heat drops **&minus;1 per 2 quiet downtime nights** in another ward or by slipping a Watch clerk 150 gp.
+
+#### Table 2-9: Solo Street Complications (1d10)
+| d10 | Solo Hustle Complication |
+| :---: | :--- |
+| 1 | **Nosy Stray Hound:** Follows your cheese-wrapped parcel home (+2 Patrol PP). |
+| 2 | **Leaking Seam:** Spice or ink stains your tunic cuff (&minus;2 Deception). |
+| 3 | **Bump &amp; Pickpocket:** Street urchin nabs 1 parcel; DC 14 Perception to catch. |
+| 4 | **Random Shift Audit:** Two extra guards inspect boots (Gate DC +2 today). |
+| 5 | **Old Watch Rival:** Sergeant recognizes your stride from an earlier job. |
+| 6 | **Shaved Coin Payment:** Fence pays in clipped brass; DC 13 Inv. to spot. |
+| 7 | **Whispering Parcel:** Tiny gem or letter murmurs cryptic Thieves’ Cant. |
+| 8 | **Shaken Tax-Clerk:** Clerk whispers an urgent, higher-paying escort offer. |
+| 9 | **Wet Cobble Slip:** Hollow lute/staff clatters down alley steps (+1 Petty Heat). |
+| 10 | **Double-Booked Dead Drop:** Rival runner reaches the hollow brick at dusk. |
+
+### 30 Small-Time Contraband Items (Pocket &amp; Boot Catalog)
+*Lightweight wares (0.2 to 4 lbs) scaled for solo downtime runs. A single runner may conceal up to **3 small-time parcels** per downtime hustle (up to **6** for a *Weft-Runner Rogue* or bearer of a *False-Bottom Astral Chest*), earning ~75–600 gp side profit cleanly between major crew contracts.*
+
+#### Street Wares (Items 01–15)
+| # | Small-Time Contraband Item | Weight / Hide Slot | Wholesale &rarr; Street Sell | Detection Tell / Micro-Hazard |
+| :---: | :--- | :--- | :---: | :--- |
+| 01 | **Everblaze Cinnamon &amp; Frost-Pepper** | 2 lbs &bull; Cloak Hem | 15 gp &rarr; 35 gp (Dis/Water) | Sharp sneeze-inducing aroma draws dock hounds (+2 Hound PP). |
+| 02 | **Stygian Blackleaf Pipe-Weed (Tin)** | 1 lb &bull; Instrument Case | 20 gp &rarr; 45 gp (Ry’leh/Nexus) | Numbness tingle; leaves lingering violet ash if smoked carelessly. |
+| 03 | **Pinched Caliper Patent Ink-Vials (3)** | 0.5 lb &bull; Boot Heel | 35 gp &rarr; 85 gp (Slag-Gutter) | Stains skin sapphire-blue for 48 hours if corks pop open. |
+| 04 | **Counterfeit Tavern Spoor Tokens (20)** | 1 lb &bull; False Coin-Purse | 25 gp &rarr; 60 gp (Frayed End) | Slightly lighter ring than real iron chits (DC 14 Insight to test). |
+| 05 | **Void-Moth Silk Cocoons (4 oz)** | 0.5 lb &bull; Shoulder Pad | 40 gp &rarr; 95 gp (Veil Tailors) | Rustles softly whenever teleportation occurs within 60 ft. |
+| 06 | **Uncut Dwarven Hearth-Rubies (6)** | 0.5 lb &bull; Breadloaf | 60 gp &rarr; 140 gp (Aurous Grasp) | Feels faintly warm through leather; chimes near Coinbound clerks. |
+| 07 | **Bottled Fey Laugh-Dust (2 oz Snuffbox)** | 0.2 lb &bull; Vest Pocket | 45 gp &rarr; 110 gp (Nobles) | Spill triggers DC 12 Wis save or uncontrollable giggles 1 minute. |
+| 08 | **Scraped Basilisk Scale-Flakes (Jar)** | 1 lb &bull; False Flask | 50 gp &rarr; 120 gp (Alchemists) | Dulls iron blades inside same pack if jar seals crack. |
+| 09 | **Trimmed Manticore Quills (12)** | 1 lb &bull; Quiver Pipe | 55 gp &rarr; 130 gp (Pit Arms) | Poisonous barbs deal 1d4 pierce + DC 11 Con if packed loose. |
+| 10 | **Void-Panther Whiskers &amp; Clippings** | 0.3 lb &bull; Spectacle Box | 80 gp &rarr; 190 gp (Ashen Fil.) | Casts faint shadow ripple against bright daylight flagstones. |
+| 11 | **Pickled Blink-Hound Ears (2 lb Jar)** | 2 lbs &bull; Mutton Pack | 70 gp &rarr; 165 gp (Chop-Shops) | Hounds within 30 ft whine angrily unless masked with garlic. |
+| 12 | **Stolen Metallos Spring-Gears (3 lbs)** | 3 lbs &bull; Tool False-Base | 65 gp &rarr; 150 gp (Siphon Tinkers) | Soft rhythmic ticking audible in dead-quiet inspection rooms. |
+| 13 | **Untaxed Dire Boar &amp; Yeti Jerky** | 4 lbs &bull; Mess Kit Wrap | 18 gp &rarr; 40 gp (Astral Skiffs) | Greasy salt odor attracts stray alley cats and wharf rats. |
+| 14 | **Forged Nexus Stevedore Tallies (10)** | 0.5 lb &bull; Belt Slit | 30 gp &rarr; 75 gp (Dock Runners) | Wax fades gray after 4 days; must fence quickly before expiry. |
+| 15 | **Shadowfell Raven Plumes (6)** | 0.2 lb &bull; Hat Band | 40 gp &rarr; 95 gp (Amnesia Scribes) | Drip cold ink-mist in humid summer air unless oiled. |
+
+#### Micro-Relics (Items 16–30)
+| # | Small-Time Contraband Item | Weight / Hide Slot | Wholesale &rarr; Street Sell | Detection Tell / Micro-Hazard |
+| :---: | :--- | :--- | :---: | :--- |
+| 16 | **Shadar-kai Memory Snuff (1 oz Horn)** | 0.3 lb &bull; Necklace Charm | 90 gp &rarr; 210 gp (Spire Clerks) | Single pinch blurs witness memory of past 60 seconds cleanly. |
+| 17 | **Loaded Astral Lead-Dice (Pair)** | 0.2 lb &bull; Boot Heel | 75 gp &rarr; 180 gp (Spindle Ring) | Slightly heavier on inspection; triggers +2 Coinbound Greed-Sense. |
+| 18 | **Diluted Liquid Silence Dropper (2 oz)** | 0.3 lb &bull; Belt Loop | 110 gp &rarr; 250 gp (Burglars) | Drops mute squeaking hinges for 10 min; breaks loudly on stone. |
+| 19 | **Bootleg Planar Compass Needles (4)** | 0.4 lb &bull; Map Tube | 95 gp &rarr; 220 gp (Corsairs) | Twitch visibly whenever near unauthorized Shatterpoint cracks. |
+| 20 | **Unminted Soul-Coin Foil Sleeve (3)** | 0.5 lb &bull; Tobacco Tin | 150 gp &rarr; 360 gp (Siphon Pawn) | Warm to touch; whispers faint names if unwrapped near clerics. |
+| 21 | **Unmarked Nexus Gold Slugs (10 Wafers)** | 1 lb &bull; Hollow Candle | 120 gp &rarr; 260 gp (All Docks) | Zero royal stamps—suspicious only if found inside pauper rags. |
+| 22 | **Trimmed Chimera Flame-Plumes (3)** | 0.5 lb &bull; Horn Tube | 85 gp &rarr; 200 gp (Alchemy Stalls) | Smoke gently in damp air; singes lining if not horn-capped. |
+| 23 | **Miniaturized Portal-Spark Wedges (2)** | 0.5 lb &bull; Wine-Skin | 130 gp &rarr; 310 gp (Weft Couriers) | Pings faint conjuration glow under *Detect Magic* scans. |
+| 24 | **Diluted Elixir of Dreamless Sleep (2)** | 0.5 lb &bull; Cough Bottle | 100 gp &rarr; 240 gp (Ry’leh Divers) | Sweet cherry scent; prized by hunters dodging oneiric nightmares. |
+| 25 | **Feywild Ambered Dew-Drops (3 Beads)** | 0.2 lb &bull; Candy Tin | 140 gp &rarr; 330 gp (High Salons) | Glow pale green in darkness unless sealed inside tin candy box. |
+| 26 | **Unlicensed Golem Wake-Chalk (4 Sticks)** | 0.5 lb &bull; Chalk Pouch | 115 gp &rarr; 270 gp (Under-Guild) | Squeaks loudly on stone; illegal outside Metallos guild halls. |
+| 27 | **Stolen Red-Wax Noble Love Letters** | 0.3 lb &bull; Coat Lining | 160 gp &rarr; 400 gp (Blackmailers) | Carries noble house arcane perfume; deadly if caught by bailiffs. |
+| 28 | **Smuggled Celestial Choir-Incense (6)** | 0.5 lb &bull; Garlic Braid | 125 gp &rarr; 290 gp (Hells Exiles) | Hisses angrily in infernal sulfur fog; mask with garlic cloves. |
+| 29 | **Bottled Displacer Whisker-Oil (2 oz)** | 0.4 lb &bull; Lamp Flask | 180 gp &rarr; 420 gp (Void-Side) | Coats cloak hem (+1 Stealth 1 hr); refracts bright torchlight oddly. |
+| 30 | **Pinched Mind-Leech Stinger Tips (4)** | 0.3 lb &bull; Toothpick Box | 220 gp &rarr; 550 gp (Morwen / Jax) | Faint psychic hum; pricking finger inflicts &minus;1d4 Lucidity drain. |
 
 ---
 
