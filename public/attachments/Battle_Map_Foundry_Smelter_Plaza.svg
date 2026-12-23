@@ -1,0 +1,630 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 825" width="100%" height="auto" style="background:#0f0c0c; border-radius:12px; font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace; box-shadow:0 8px 30px rgba(0,0,0,0.6);">
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff5722"/>
+      <stop offset="100%" stop-color="#ffab00"/>
+    </linearGradient>
+    <linearGradient id="hazardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d84315"/>
+      <stop offset="100%" stop-color="#ff6f00"/>
+    </linearGradient>
+    <linearGradient id="bossGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff1744"/>
+      <stop offset="100%" stop-color="#b71c1c"/>
+    </linearGradient>
+    <linearGradient id="playerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#0288d1"/>
+    </linearGradient>
+    <linearGradient id="minionGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9100"/>
+      <stop offset="100%" stop-color="#e65100"/>
+    </linearGradient>
+    <pattern id="wallPattern" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M-2,2 l4,-4 M0,10 l10,-10 M8,12 l4,-4" stroke="#3e2320" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="walkwayPattern" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#37474f"/>
+      <path d="M0,4 h8 M4,0 v8" stroke="#546e7a" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="gridOverlay" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="none" stroke="#2a1a18" stroke-width="1"/>
+    </pattern>
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="920" height="50" fill="#141824" rx="12" ry="12"/>
+  <rect x="0" y="46" width="920" height="4" fill="url(#headerGrad)"/>
+  <text x="25" y="31" fill="#e2e8f0" font-size="15" font-weight="bold" letter-spacing="1">TACTICAL BATTLE MAP: FOUNDRY SMELTER PLAZA</text>
+  <text x="700" y="31" fill="#ff9100" font-size="12" font-weight="bold">GRID: 20 × 12 • 1 SQ = 5 FT</text>
+  <g transform="translate(60, 80)">
+    <!-- Column Headers -->
+    <g fill="#8892b0" font-size="11" font-weight="bold" text-anchor="middle">
+      <text x="20" y="-8">01</text>
+      <text x="60" y="-8">02</text>
+      <text x="100" y="-8">03</text>
+      <text x="140" y="-8">04</text>
+      <text x="180" y="-8">05</text>
+      <text x="220" y="-8">06</text>
+      <text x="260" y="-8">07</text>
+      <text x="300" y="-8">08</text>
+      <text x="340" y="-8">09</text>
+      <text x="380" y="-8">10</text>
+      <text x="420" y="-8">11</text>
+      <text x="460" y="-8">12</text>
+      <text x="500" y="-8">13</text>
+      <text x="540" y="-8">14</text>
+      <text x="580" y="-8">15</text>
+      <text x="620" y="-8">16</text>
+      <text x="660" y="-8">17</text>
+      <text x="700" y="-8">18</text>
+      <text x="740" y="-8">19</text>
+      <text x="780" y="-8">20</text>
+    </g>
+    <!-- Row Headers -->
+    <g fill="#8892b0" font-size="11" font-weight="bold" text-anchor="end">
+      <text x="-10" y="24">01</text>
+      <text x="-10" y="64">02</text>
+      <text x="-10" y="104">03</text>
+      <text x="-10" y="144">04</text>
+      <text x="-10" y="184">05</text>
+      <text x="-10" y="224">06</text>
+      <text x="-10" y="264">07</text>
+      <text x="-10" y="304">08</text>
+      <text x="-10" y="344">09</text>
+      <text x="-10" y="384">10</text>
+      <text x="-10" y="424">11</text>
+      <text x="-10" y="464">12</text>
+    </g>
+    <rect x="0" y="0" width="800" height="480" fill="#241a18"/>
+    <rect x="0" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,20 Q12,15 20,20 T36,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,20 Q52,15 60,20 T76,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="80" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M84,20 Q92,15 100,20 T116,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="120" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M124,20 Q132,15 140,20 T156,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="160" y="0" width="40" height="40" fill="#1a100f"/>
+    <rect x="160" y="0" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="200" y="0" width="40" height="40" fill="#1a100f"/>
+    <rect x="200" y="0" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="240" y="0" width="40" height="40" fill="#1a100f"/>
+    <rect x="240" y="0" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="280" y="0" width="40" height="40" fill="#1a100f"/>
+    <rect x="280" y="0" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="320" y="0" width="40" height="40" fill="#1a100f"/>
+    <rect x="320" y="0" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="360" y="0" width="40" height="40" fill="#1a100f"/>
+    <rect x="360" y="0" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="400" y="0" width="40" height="40" fill="#1a100f"/>
+    <rect x="400" y="0" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="440" y="0" width="40" height="40" fill="#1a100f"/>
+    <rect x="440" y="0" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="480" y="0" width="40" height="40" fill="#1a100f"/>
+    <rect x="480" y="0" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="520" y="0" width="40" height="40" fill="#1a100f"/>
+    <rect x="520" y="0" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="560" y="0" width="40" height="40" fill="#1a100f"/>
+    <rect x="560" y="0" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="600" y="0" width="40" height="40" fill="#1a100f"/>
+    <rect x="600" y="0" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="640" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M644,20 Q652,15 660,20 T676,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="680" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M684,20 Q692,15 700,20 T716,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="720" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M724,20 Q732,15 740,20 T756,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="760" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M764,20 Q772,15 780,20 T796,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,60 Q12,55 20,60 T36,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,60 Q52,55 60,60 T76,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="80" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M84,60 Q92,55 100,60 T116,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="120" y="40" width="40" height="40" fill="#1a100f"/>
+    <rect x="120" y="40" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="160" y="40" width="40" height="40" fill="#1a100f"/>
+    <rect x="160" y="40" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="200" y="40" width="40" height="40" fill="#1a100f"/>
+    <rect x="200" y="40" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="202" y="42" width="36" height="36" fill="none" stroke="#ffab00" stroke-width="1.5" rx="3"/>
+    <rect x="240" y="40" width="40" height="40" fill="#1a100f"/>
+    <rect x="240" y="40" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="242" y="42" width="36" height="36" fill="none" stroke="#ffab00" stroke-width="1.5" rx="3"/>
+    <rect x="280" y="40" width="40" height="40" fill="#1a100f"/>
+    <rect x="280" y="40" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="320" y="40" width="40" height="40" fill="#1a100f"/>
+    <rect x="320" y="40" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="360" y="40" width="40" height="40" fill="#1a100f"/>
+    <rect x="360" y="40" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="400" y="40" width="40" height="40" fill="#1a100f"/>
+    <rect x="400" y="40" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="440" y="40" width="40" height="40" fill="#1a100f"/>
+    <rect x="440" y="40" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="480" y="40" width="40" height="40" fill="#1a100f"/>
+    <rect x="480" y="40" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="520" y="40" width="40" height="40" fill="#1a100f"/>
+    <rect x="520" y="40" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="522" y="42" width="36" height="36" fill="none" stroke="#ffab00" stroke-width="1.5" rx="3"/>
+    <rect x="560" y="40" width="40" height="40" fill="#1a100f"/>
+    <rect x="560" y="40" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="562" y="42" width="36" height="36" fill="none" stroke="#ffab00" stroke-width="1.5" rx="3"/>
+    <rect x="600" y="40" width="40" height="40" fill="#1a100f"/>
+    <rect x="600" y="40" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="640" y="40" width="40" height="40" fill="#1a100f"/>
+    <rect x="640" y="40" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="680" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M684,60 Q692,55 700,60 T716,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="720" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M724,60 Q732,55 740,60 T756,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="760" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M764,60 Q772,55 780,60 T796,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="80" width="40" height="40" fill="#1a100f"/>
+    <rect x="0" y="80" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="40" y="80" width="40" height="40" fill="#1a100f"/>
+    <rect x="40" y="80" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="80" y="80" width="40" height="40" fill="#1a100f"/>
+    <rect x="80" y="80" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="120" y="80" width="40" height="40" fill="#1a100f"/>
+    <rect x="120" y="80" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="160" y="80" width="40" height="40" fill="#1a100f"/>
+    <rect x="160" y="80" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="200" y="80" width="40" height="40" fill="#1a100f"/>
+    <rect x="200" y="80" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="202" y="82" width="36" height="36" fill="none" stroke="#ffab00" stroke-width="1.5" rx="3"/>
+    <rect x="240" y="80" width="40" height="40" fill="#1a100f"/>
+    <rect x="240" y="80" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="242" y="82" width="36" height="36" fill="none" stroke="#ffab00" stroke-width="1.5" rx="3"/>
+    <rect x="280" y="80" width="40" height="40" fill="#1a100f"/>
+    <rect x="280" y="80" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="320" y="80" width="40" height="40" fill="#1a100f" opacity="0.7"/>
+    <polygon points="340,90 344,100 350,100 345,105 348,112 340,107 332,112 335,105 330,100 336,100" fill="#ff9100" opacity="0.6"/>
+    <rect x="360" y="80" width="40" height="40" fill="#1a100f" opacity="0.7"/>
+    <polygon points="380,90 384,100 390,100 385,105 388,112 380,107 372,112 375,105 370,100 376,100" fill="#ff9100" opacity="0.6"/>
+    <rect x="400" y="80" width="40" height="40" fill="#1a100f" opacity="0.7"/>
+    <polygon points="420,90 424,100 430,100 425,105 428,112 420,107 412,112 415,105 410,100 416,100" fill="#ff9100" opacity="0.6"/>
+    <rect x="440" y="80" width="40" height="40" fill="#1a100f" opacity="0.7"/>
+    <polygon points="460,90 464,100 470,100 465,105 468,112 460,107 452,112 455,105 450,100 456,100" fill="#ff9100" opacity="0.6"/>
+    <rect x="480" y="80" width="40" height="40" fill="#1a100f"/>
+    <rect x="480" y="80" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="520" y="80" width="40" height="40" fill="#1a100f"/>
+    <rect x="520" y="80" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="522" y="82" width="36" height="36" fill="none" stroke="#ffab00" stroke-width="1.5" rx="3"/>
+    <rect x="560" y="80" width="40" height="40" fill="#1a100f"/>
+    <rect x="560" y="80" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="562" y="82" width="36" height="36" fill="none" stroke="#ffab00" stroke-width="1.5" rx="3"/>
+    <rect x="600" y="80" width="40" height="40" fill="#1a100f"/>
+    <rect x="600" y="80" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="640" y="80" width="40" height="40" fill="#1a100f"/>
+    <rect x="640" y="80" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="680" y="80" width="40" height="40" fill="#1a100f"/>
+    <rect x="680" y="80" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="720" y="80" width="40" height="40" fill="#1a100f"/>
+    <rect x="720" y="80" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="760" y="80" width="40" height="40" fill="#1a100f"/>
+    <rect x="760" y="80" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="0" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="0" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="80" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="80" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="120" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="120" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="160" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="160" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="200" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="200" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="240" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="240" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="280" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="280" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="320" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="320" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="400" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="400" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="440" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="440" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="480" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="480" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="520" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="520" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="560" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="560" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="600" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="600" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="640" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="640" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="720" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="720" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="760" y="120" width="40" height="40" fill="#1a100f"/>
+    <rect x="760" y="120" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="0" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="0" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="80" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="80" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="120" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="120" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="160" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="160" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="200" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="200" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="240" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="240" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="280" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="280" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="400" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="400" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="440" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="440" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="480" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="480" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="520" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="520" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="560" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="560" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="600" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="600" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="640" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="640" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="680" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="680" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="720" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="720" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="760" y="160" width="40" height="40" fill="#1a100f"/>
+    <rect x="760" y="160" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="0" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="0" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="80" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="80" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="120" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="120" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="160" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="160" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="200" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="200" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="240" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="240" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="280" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="280" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="400" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="400" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="440" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="440" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="480" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="480" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="520" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="520" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="560" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="560" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="600" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="600" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="640" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="640" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="680" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="680" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="720" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="720" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="760" y="200" width="40" height="40" fill="#1a100f"/>
+    <rect x="760" y="200" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="0" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="0" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="80" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="80" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="120" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="120" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="160" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="160" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="200" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="200" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="240" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="240" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="280" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="280" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="320" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="320" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="360" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="360" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="400" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="400" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="440" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="440" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="480" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="480" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="520" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="520" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="560" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="560" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="600" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="600" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="640" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="640" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="720" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="720" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="760" y="240" width="40" height="40" fill="#1a100f"/>
+    <rect x="760" y="240" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="0" y="280" width="40" height="40" fill="#1a100f"/>
+    <rect x="0" y="280" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="40" y="280" width="40" height="40" fill="#1a100f"/>
+    <rect x="40" y="280" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="80" y="280" width="40" height="40" fill="#1a100f"/>
+    <rect x="80" y="280" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="120" y="280" width="40" height="40" fill="#1a100f"/>
+    <rect x="120" y="280" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="160" y="280" width="40" height="40" fill="#1a100f"/>
+    <rect x="160" y="280" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="200" y="280" width="40" height="40" fill="#1a100f"/>
+    <rect x="200" y="280" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="202" y="282" width="36" height="36" fill="none" stroke="#ffab00" stroke-width="1.5" rx="3"/>
+    <rect x="240" y="280" width="40" height="40" fill="#1a100f"/>
+    <rect x="240" y="280" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="242" y="282" width="36" height="36" fill="none" stroke="#ffab00" stroke-width="1.5" rx="3"/>
+    <rect x="280" y="280" width="40" height="40" fill="#1a100f"/>
+    <rect x="280" y="280" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="320" y="280" width="40" height="40" fill="#1a100f" opacity="0.7"/>
+    <polygon points="340,290 344,300 350,300 345,305 348,312 340,307 332,312 335,305 330,300 336,300" fill="#ff9100" opacity="0.6"/>
+    <rect x="360" y="280" width="40" height="40" fill="#1a100f" opacity="0.7"/>
+    <polygon points="380,290 384,300 390,300 385,305 388,312 380,307 372,312 375,305 370,300 376,300" fill="#ff9100" opacity="0.6"/>
+    <rect x="400" y="280" width="40" height="40" fill="#1a100f" opacity="0.7"/>
+    <polygon points="420,290 424,300 430,300 425,305 428,312 420,307 412,312 415,305 410,300 416,300" fill="#ff9100" opacity="0.6"/>
+    <rect x="440" y="280" width="40" height="40" fill="#1a100f" opacity="0.7"/>
+    <polygon points="460,290 464,300 470,300 465,305 468,312 460,307 452,312 455,305 450,300 456,300" fill="#ff9100" opacity="0.6"/>
+    <rect x="480" y="280" width="40" height="40" fill="#1a100f"/>
+    <rect x="480" y="280" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="520" y="280" width="40" height="40" fill="#1a100f"/>
+    <rect x="520" y="280" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="522" y="282" width="36" height="36" fill="none" stroke="#ffab00" stroke-width="1.5" rx="3"/>
+    <rect x="560" y="280" width="40" height="40" fill="#1a100f"/>
+    <rect x="560" y="280" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="562" y="282" width="36" height="36" fill="none" stroke="#ffab00" stroke-width="1.5" rx="3"/>
+    <rect x="600" y="280" width="40" height="40" fill="#1a100f"/>
+    <rect x="600" y="280" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="640" y="280" width="40" height="40" fill="#1a100f"/>
+    <rect x="640" y="280" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="680" y="280" width="40" height="40" fill="#1a100f"/>
+    <rect x="680" y="280" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="720" y="280" width="40" height="40" fill="#1a100f"/>
+    <rect x="720" y="280" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="760" y="280" width="40" height="40" fill="#1a100f"/>
+    <rect x="760" y="280" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="0" y="320" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,340 Q12,335 20,340 T36,340" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="320" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,340 Q52,335 60,340 T76,340" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="80" y="320" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M84,340 Q92,335 100,340 T116,340" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="120" y="320" width="40" height="40" fill="#1a100f"/>
+    <rect x="120" y="320" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="160" y="320" width="40" height="40" fill="#1a100f"/>
+    <rect x="160" y="320" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="200" y="320" width="40" height="40" fill="#1a100f"/>
+    <rect x="200" y="320" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="202" y="322" width="36" height="36" fill="none" stroke="#ffab00" stroke-width="1.5" rx="3"/>
+    <rect x="240" y="320" width="40" height="40" fill="#1a100f"/>
+    <rect x="240" y="320" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="242" y="322" width="36" height="36" fill="none" stroke="#ffab00" stroke-width="1.5" rx="3"/>
+    <rect x="280" y="320" width="40" height="40" fill="#1a100f"/>
+    <rect x="280" y="320" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="320" y="320" width="40" height="40" fill="#1a100f"/>
+    <rect x="320" y="320" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="360" y="320" width="40" height="40" fill="#1a100f"/>
+    <rect x="360" y="320" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="400" y="320" width="40" height="40" fill="#1a100f"/>
+    <rect x="400" y="320" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="440" y="320" width="40" height="40" fill="#1a100f"/>
+    <rect x="440" y="320" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="480" y="320" width="40" height="40" fill="#1a100f"/>
+    <rect x="480" y="320" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="520" y="320" width="40" height="40" fill="#1a100f"/>
+    <rect x="520" y="320" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="522" y="322" width="36" height="36" fill="none" stroke="#ffab00" stroke-width="1.5" rx="3"/>
+    <rect x="560" y="320" width="40" height="40" fill="#1a100f"/>
+    <rect x="560" y="320" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="562" y="322" width="36" height="36" fill="none" stroke="#ffab00" stroke-width="1.5" rx="3"/>
+    <rect x="600" y="320" width="40" height="40" fill="#1a100f"/>
+    <rect x="600" y="320" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="640" y="320" width="40" height="40" fill="#1a100f"/>
+    <rect x="640" y="320" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="680" y="320" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M684,340 Q692,335 700,340 T716,340" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="720" y="320" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M724,340 Q732,335 740,340 T756,340" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="760" y="320" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M764,340 Q772,335 780,340 T796,340" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="360" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,380 Q12,375 20,380 T36,380" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="360" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,380 Q52,375 60,380 T76,380" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="80" y="360" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M84,380 Q92,375 100,380 T116,380" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="120" y="360" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M124,380 Q132,375 140,380 T156,380" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="160" y="360" width="40" height="40" fill="#1a100f"/>
+    <rect x="160" y="360" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="200" y="360" width="40" height="40" fill="#1a100f"/>
+    <rect x="200" y="360" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="240" y="360" width="40" height="40" fill="#1a100f"/>
+    <rect x="240" y="360" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="280" y="360" width="40" height="40" fill="#1a100f"/>
+    <rect x="280" y="360" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="320" y="360" width="40" height="40" fill="#1a100f"/>
+    <rect x="320" y="360" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="360" y="360" width="40" height="40" fill="#1a100f"/>
+    <rect x="360" y="360" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="400" y="360" width="40" height="40" fill="#1a100f"/>
+    <rect x="400" y="360" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="440" y="360" width="40" height="40" fill="#1a100f"/>
+    <rect x="440" y="360" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="480" y="360" width="40" height="40" fill="#1a100f"/>
+    <rect x="480" y="360" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="520" y="360" width="40" height="40" fill="#1a100f"/>
+    <rect x="520" y="360" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="560" y="360" width="40" height="40" fill="#1a100f"/>
+    <rect x="560" y="360" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="600" y="360" width="40" height="40" fill="#1a100f"/>
+    <rect x="600" y="360" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="640" y="360" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M644,380 Q652,375 660,380 T676,380" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="680" y="360" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M684,380 Q692,375 700,380 T716,380" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="720" y="360" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M724,380 Q732,375 740,380 T756,380" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="760" y="360" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M764,380 Q772,375 780,380 T796,380" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,420 Q12,415 20,420 T36,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,420 Q52,415 60,420 T76,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="80" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M84,420 Q92,415 100,420 T116,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="120" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M124,420 Q132,415 140,420 T156,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="160" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M164,420 Q172,415 180,420 T196,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="200" y="400" width="40" height="40" fill="#1a100f"/>
+    <rect x="200" y="400" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="240" y="400" width="40" height="40" fill="#1a100f"/>
+    <rect x="240" y="400" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="280" y="400" width="40" height="40" fill="#1a100f"/>
+    <rect x="280" y="400" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="320" y="400" width="40" height="40" fill="#1a100f"/>
+    <rect x="320" y="400" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="360" y="400" width="40" height="40" fill="#1a100f"/>
+    <rect x="360" y="400" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="400" y="400" width="40" height="40" fill="#1a100f"/>
+    <rect x="400" y="400" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="440" y="400" width="40" height="40" fill="#1a100f"/>
+    <rect x="440" y="400" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="480" y="400" width="40" height="40" fill="#1a100f"/>
+    <rect x="480" y="400" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="520" y="400" width="40" height="40" fill="#1a100f"/>
+    <rect x="520" y="400" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="560" y="400" width="40" height="40" fill="#1a100f"/>
+    <rect x="560" y="400" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="600" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M604,420 Q612,415 620,420 T636,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="640" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M644,420 Q652,415 660,420 T676,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="680" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M684,420 Q692,415 700,420 T716,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="720" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M724,420 Q732,415 740,420 T756,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="760" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M764,420 Q772,415 780,420 T796,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,460 Q12,455 20,460 T36,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,460 Q52,455 60,460 T76,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="80" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M84,460 Q92,455 100,460 T116,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="120" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M124,460 Q132,455 140,460 T156,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="160" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M164,460 Q172,455 180,460 T196,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="200" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M204,460 Q212,455 220,460 T236,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="240" y="440" width="40" height="40" fill="#1a100f"/>
+    <rect x="240" y="440" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="280" y="440" width="40" height="40" fill="#1a100f"/>
+    <rect x="280" y="440" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="320" y="440" width="40" height="40" fill="#1a100f"/>
+    <rect x="320" y="440" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="360" y="440" width="40" height="40" fill="#1a100f"/>
+    <rect x="360" y="440" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="400" y="440" width="40" height="40" fill="#1a100f"/>
+    <rect x="400" y="440" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="440" y="440" width="40" height="40" fill="#1a100f"/>
+    <rect x="440" y="440" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="480" y="440" width="40" height="40" fill="#1a100f"/>
+    <rect x="480" y="440" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="520" y="440" width="40" height="40" fill="#1a100f"/>
+    <rect x="520" y="440" width="40" height="40" fill="url(#wallPattern)"/>
+    <rect x="560" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M564,460 Q572,455 580,460 T596,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="600" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M604,460 Q612,455 620,460 T636,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="640" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M644,460 Q652,455 660,460 T676,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="680" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M684,460 Q692,455 700,460 T716,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="720" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M724,460 Q732,455 740,460 T756,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="760" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M764,460 Q772,455 780,460 T796,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="0" width="800" height="480" fill="url(#gridOverlay)"/>
+    <rect x="0" y="0" width="800" height="480" fill="none" stroke="#ff9100" stroke-width="2"/>
+    <g transform="translate(60, 140)">
+      <circle cx="0" cy="0" r="16" fill="url(#playerGrad)" stroke="#ffffff" stroke-width="2" filter="url(#neonGlow)"/>
+      <text x="0" y="5" fill="#ffffff" font-size="11" font-weight="900" text-anchor="middle">P</text>
+    </g>
+    <g transform="translate(60, 180)">
+      <circle cx="0" cy="0" r="16" fill="url(#playerGrad)" stroke="#ffffff" stroke-width="2" filter="url(#neonGlow)"/>
+      <text x="0" y="5" fill="#ffffff" font-size="11" font-weight="900" text-anchor="middle">P</text>
+    </g>
+    <g transform="translate(60, 220)">
+      <circle cx="0" cy="0" r="16" fill="url(#playerGrad)" stroke="#ffffff" stroke-width="2" filter="url(#neonGlow)"/>
+      <text x="0" y="5" fill="#ffffff" font-size="11" font-weight="900" text-anchor="middle">P</text>
+    </g>
+    <g transform="translate(60, 260)">
+      <circle cx="0" cy="0" r="16" fill="url(#playerGrad)" stroke="#ffffff" stroke-width="2" filter="url(#neonGlow)"/>
+      <text x="0" y="5" fill="#ffffff" font-size="11" font-weight="900" text-anchor="middle">P</text>
+    </g>
+    <g transform="translate(340, 180)">
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#ff1744" stroke-width="2" stroke-dasharray="5,2" filter="url(#neonGlow)"/>
+      <circle cx="0" cy="0" r="19" fill="url(#bossGrad)" stroke="#ffffff" stroke-width="2"/>
+      <text x="0" y="4" fill="#ffffff" font-size="9" font-weight="900" text-anchor="middle">BOSS</text>
+    </g>
+    <g transform="translate(380, 180)">
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#ff1744" stroke-width="2" stroke-dasharray="5,2" filter="url(#neonGlow)"/>
+      <circle cx="0" cy="0" r="19" fill="url(#bossGrad)" stroke="#ffffff" stroke-width="2"/>
+      <text x="0" y="4" fill="#ffffff" font-size="9" font-weight="900" text-anchor="middle">BOSS</text>
+    </g>
+    <g transform="translate(340, 220)">
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#ff1744" stroke-width="2" stroke-dasharray="5,2" filter="url(#neonGlow)"/>
+      <circle cx="0" cy="0" r="19" fill="url(#bossGrad)" stroke="#ffffff" stroke-width="2"/>
+      <text x="0" y="4" fill="#ffffff" font-size="9" font-weight="900" text-anchor="middle">BOSS</text>
+    </g>
+    <g transform="translate(380, 220)">
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#ff1744" stroke-width="2" stroke-dasharray="5,2" filter="url(#neonGlow)"/>
+      <circle cx="0" cy="0" r="19" fill="url(#bossGrad)" stroke="#ffffff" stroke-width="2"/>
+      <text x="0" y="4" fill="#ffffff" font-size="9" font-weight="900" text-anchor="middle">BOSS</text>
+    </g>
+    <g transform="translate(700, 140)">
+      <circle cx="0" cy="0" r="15" fill="url(#minionGrad)" stroke="#ffffff" stroke-width="2" filter="url(#neonGlow)"/>
+      <text x="0" y="4" fill="#ffffff" font-size="10" font-weight="900" text-anchor="middle">M</text>
+    </g>
+    <g transform="translate(700, 260)">
+      <circle cx="0" cy="0" r="15" fill="url(#minionGrad)" stroke="#ffffff" stroke-width="2" filter="url(#neonGlow)"/>
+      <text x="0" y="4" fill="#ffffff" font-size="10" font-weight="900" text-anchor="middle">M</text>
+    </g>
+    <g transform="translate(380, 140)">
+      <rect x="-14" y="-14" width="28" height="28" fill="#1a100f" stroke="#ff9100" stroke-width="2" rx="4"/>
+      <text x="0" y="4" fill="#ff9100" font-size="10" font-weight="bold" text-anchor="middle">T</text>
+    </g>
+  </g>
+  <!-- Legend Dock -->
+  <g transform="translate(40, 580)">
+    <rect x="0" y="0" width="840" height="225" fill="#141824" stroke="#2a2f45" stroke-width="1.5" rx="8"/>
+    <text x="20" y="22" fill="#ff9100" font-size="12" font-weight="bold" letter-spacing="1">TACTICAL TERRAIN &amp; COMBATANT KEY</text>
+    <rect x="20" y="36" width="16" height="16" fill="#241a18" stroke="#ff9100" stroke-width="1" rx="2"/>
+    <text x="44" y="49" fill="#cbd5e1" font-size="11">Dimensions <tspan fill="#94a3b8">20 × 12 squares (100 ft × 60 ft; 1 square = 5</tspan></text>
+    <rect x="300" y="36" width="16" height="16" fill="#241a18" stroke="#ff9100" stroke-width="1" rx="2"/>
+    <text x="324" y="49" fill="#cbd5e1" font-size="11">Environment <tspan fill="#94a3b8">High-temperature industrial courtyard covered</tspan></text>
+    <rect x="580" y="36" width="16" height="16" fill="#241a18" stroke="#ff9100" stroke-width="1" rx="2"/>
+    <text x="604" y="49" fill="#cbd5e1" font-size="11">`~` <tspan fill="#94a3b8">Flowing white-hot liquid steel. Entering deal</tspan></text>
+    <rect x="20" y="66" width="16" height="16" fill="#241a18" stroke="#ff9100" stroke-width="1" rx="2"/>
+    <text x="44" y="79" fill="#cbd5e1" font-size="11">`#` <tspan fill="#94a3b8">Razor-sharp crystalline ground. Moving more t</tspan></text>
+    <rect x="300" y="66" width="16" height="16" fill="#241a18" stroke="#ff9100" stroke-width="1" rx="2"/>
+    <text x="324" y="79" fill="#cbd5e1" font-size="11">`^` <tspan fill="#94a3b8">5-ft high mounds of razor crystals. Difficult</tspan></text>
+    <rect x="580" y="66" width="16" height="16" fill="#241a18" stroke="#ff9100" stroke-width="1" rx="2"/>
+    <text x="604" y="79" fill="#cbd5e1" font-size="11">`■` <tspan fill="#94a3b8">10-ft high stone forges providing total cover</tspan></text>
+    <rect x="20" y="96" width="16" height="16" fill="#241a18" stroke="#ff9100" stroke-width="1" rx="2"/>
+    <text x="44" y="109" fill="#cbd5e1" font-size="11">`[T]` <tspan fill="#94a3b8">The glowing glass tablet. AC 13, 25 HP. Vulne</tspan></text>
+    <rect x="300" y="96" width="16" height="16" fill="#241a18" stroke="#ff9100" stroke-width="1" rx="2"/>
+    <text x="324" y="109" fill="#cbd5e1" font-size="11">Tokens <tspan fill="#94a3b8">`[P]` = Party Start; `[B]` = Vitrified Glass-</tspan></text>
+    <rect x="580" y="96" width="16" height="16" fill="url(#hazardGrad)" rx="2"/>
+    <text x="604" y="109" fill="#cbd5e1" font-size="11">~ <tspan fill="#94a3b8">Molten Metal Gutter</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,497 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 915" width="100%" height="auto" style="background:#0f0c0c; border-radius:12px; font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace; box-shadow:0 8px 30px rgba(0,0,0,0.6);">
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff5722"/>
+      <stop offset="100%" stop-color="#ffab00"/>
+    </linearGradient>
+    <linearGradient id="hazardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d84315"/>
+      <stop offset="100%" stop-color="#ff6f00"/>
+    </linearGradient>
+    <linearGradient id="bossGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff1744"/>
+      <stop offset="100%" stop-color="#b71c1c"/>
+    </linearGradient>
+    <linearGradient id="playerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#0288d1"/>
+    </linearGradient>
+    <linearGradient id="minionGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff9100"/>
+      <stop offset="100%" stop-color="#e65100"/>
+    </linearGradient>
+    <pattern id="wallPattern" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M-2,2 l4,-4 M0,10 l10,-10 M8,12 l4,-4" stroke="#3e2320" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="walkwayPattern" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#37474f"/>
+      <path d="M0,4 h8 M4,0 v8" stroke="#546e7a" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="gridOverlay" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="none" stroke="#2a1a18" stroke-width="1"/>
+    </pattern>
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="920" height="50" fill="#141824" rx="12" ry="12"/>
+  <rect x="0" y="46" width="920" height="4" fill="url(#headerGrad)"/>
+  <text x="25" y="31" fill="#e2e8f0" font-size="15" font-weight="bold" letter-spacing="1">TACTICAL BATTLE MAP: THE SEA OF FIRE SKIFF BATTLE</text>
+  <text x="700" y="31" fill="#ff9100" font-size="12" font-weight="bold">GRID: 20 × 15 • 1 SQ = 5 FT</text>
+  <g transform="translate(60, 80)">
+    <!-- Column Headers -->
+    <g fill="#8892b0" font-size="11" font-weight="bold" text-anchor="middle">
+      <text x="20" y="-8">01</text>
+      <text x="60" y="-8">02</text>
+      <text x="100" y="-8">03</text>
+      <text x="140" y="-8">04</text>
+      <text x="180" y="-8">05</text>
+      <text x="220" y="-8">06</text>
+      <text x="260" y="-8">07</text>
+      <text x="300" y="-8">08</text>
+      <text x="340" y="-8">09</text>
+      <text x="380" y="-8">10</text>
+      <text x="420" y="-8">11</text>
+      <text x="460" y="-8">12</text>
+      <text x="500" y="-8">13</text>
+      <text x="540" y="-8">14</text>
+      <text x="580" y="-8">15</text>
+      <text x="620" y="-8">16</text>
+      <text x="660" y="-8">17</text>
+      <text x="700" y="-8">18</text>
+      <text x="740" y="-8">19</text>
+      <text x="780" y="-8">20</text>
+    </g>
+    <!-- Row Headers -->
+    <g fill="#8892b0" font-size="11" font-weight="bold" text-anchor="end">
+      <text x="-10" y="24">01</text>
+      <text x="-10" y="64">02</text>
+      <text x="-10" y="104">03</text>
+      <text x="-10" y="144">04</text>
+      <text x="-10" y="184">05</text>
+      <text x="-10" y="224">06</text>
+      <text x="-10" y="264">07</text>
+      <text x="-10" y="304">08</text>
+      <text x="-10" y="344">09</text>
+      <text x="-10" y="384">10</text>
+      <text x="-10" y="424">11</text>
+      <text x="-10" y="464">12</text>
+      <text x="-10" y="504">13</text>
+      <text x="-10" y="544">14</text>
+      <text x="-10" y="584">15</text>
+    </g>
+    <rect x="0" y="0" width="800" height="600" fill="#241a18"/>
+    <rect x="0" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,20 Q12,15 20,20 T36,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,20 Q52,15 60,20 T76,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="80" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M84,20 Q92,15 100,20 T116,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="120" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M124,20 Q132,15 140,20 T156,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="160" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M164,20 Q172,15 180,20 T196,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="200" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M204,20 Q212,15 220,20 T236,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="240" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M244,20 Q252,15 260,20 T276,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="280" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M284,20 Q292,15 300,20 T316,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="320" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M324,20 Q332,15 340,20 T356,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="360" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M364,20 Q372,15 380,20 T396,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="400" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M404,20 Q412,15 420,20 T436,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="440" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M444,20 Q452,15 460,20 T476,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="480" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M484,20 Q492,15 500,20 T516,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="520" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M524,20 Q532,15 540,20 T556,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="560" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M564,20 Q572,15 580,20 T596,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="600" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M604,20 Q612,15 620,20 T636,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="640" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M644,20 Q652,15 660,20 T676,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="680" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M684,20 Q692,15 700,20 T716,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="720" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M724,20 Q732,15 740,20 T756,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="760" y="0" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M764,20 Q772,15 780,20 T796,20" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,60 Q12,55 20,60 T36,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,60 Q52,55 60,60 T76,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="80" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M84,60 Q92,55 100,60 T116,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="120" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M124,60 Q132,55 140,60 T156,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="160" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M164,60 Q172,55 180,60 T196,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="200" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M204,60 Q212,55 220,60 T236,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="240" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M244,60 Q252,55 260,60 T276,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="280" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M284,60 Q292,55 300,60 T316,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="320" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M324,60 Q332,55 340,60 T356,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="360" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M364,60 Q372,55 380,60 T396,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="400" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M404,60 Q412,55 420,60 T436,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="440" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M444,60 Q452,55 460,60 T476,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="480" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M484,60 Q492,55 500,60 T516,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="520" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M524,60 Q532,55 540,60 T556,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="680" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M684,60 Q692,55 700,60 T716,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="720" y="40" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M724,60 Q732,55 740,60 T756,60" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="80" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,100 Q12,95 20,100 T36,100" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="80" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,100 Q52,95 60,100 T76,100" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="80" y="80" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M84,100 Q92,95 100,100 T116,100" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="120" y="80" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M124,100 Q132,95 140,100 T156,100" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="160" y="80" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M164,100 Q172,95 180,100 T196,100" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="200" y="80" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M204,100 Q212,95 220,100 T236,100" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="240" y="80" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M244,100 Q252,95 260,100 T276,100" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="280" y="80" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M284,100 Q292,95 300,100 T316,100" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="320" y="80" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M324,100 Q332,95 340,100 T356,100" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="360" y="80" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M364,100 Q372,95 380,100 T396,100" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="400" y="80" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M404,100 Q412,95 420,100 T436,100" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="440" y="80" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M444,100 Q452,95 460,100 T476,100" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="480" y="80" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M484,100 Q492,95 500,100 T516,100" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="520" y="80" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M524,100 Q532,95 540,100 T556,100" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="680" y="80" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M684,100 Q692,95 700,100 T716,100" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="720" y="80" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M724,100 Q732,95 740,100 T756,100" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="120" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,140 Q12,135 20,140 T36,140" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="120" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,140 Q52,135 60,140 T76,140" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="200" y="120" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M204,140 Q212,135 220,140 T236,140" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="240" y="120" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M244,140 Q252,135 260,140 T276,140" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="160" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,180 Q12,175 20,180 T36,180" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="160" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,180 Q52,175 60,180 T76,180" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="200" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,220 Q12,215 20,220 T36,220" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="200" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,220 Q52,215 60,220 T76,220" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="240" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,260 Q12,255 20,260 T36,260" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="240" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,260 Q52,255 60,260 T76,260" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="280" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,300 Q12,295 20,300 T36,300" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="280" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,300 Q52,295 60,300 T76,300" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="320" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,340 Q12,335 20,340 T36,340" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="320" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,340 Q52,335 60,340 T76,340" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="360" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,380 Q12,375 20,380 T36,380" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="360" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,380 Q52,375 60,380 T76,380" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="120" y="360" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M124,380 Q132,375 140,380 T156,380" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="160" y="360" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M164,380 Q172,375 180,380 T196,380" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="200" y="360" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M204,380 Q212,375 220,380 T236,380" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="240" y="360" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M244,380 Q252,375 260,380 T276,380" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="280" y="360" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M284,380 Q292,375 300,380 T316,380" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,420 Q12,415 20,420 T36,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,420 Q52,415 60,420 T76,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="80" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M84,420 Q92,415 100,420 T116,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="120" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M124,420 Q132,415 140,420 T156,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="160" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M164,420 Q172,415 180,420 T196,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="200" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M204,420 Q212,415 220,420 T236,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="240" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M244,420 Q252,415 260,420 T276,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="280" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M284,420 Q292,415 300,420 T316,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="320" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M324,420 Q332,415 340,420 T356,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="360" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M364,420 Q372,415 380,420 T396,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="400" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M404,420 Q412,415 420,420 T436,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="440" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M444,420 Q452,415 460,420 T476,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="480" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M484,420 Q492,415 500,420 T516,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="520" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M524,420 Q532,415 540,420 T556,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="560" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M564,420 Q572,415 580,420 T596,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="600" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M604,420 Q612,415 620,420 T636,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="680" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M684,420 Q692,415 700,420 T716,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="720" y="400" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M724,420 Q732,415 740,420 T756,420" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,460 Q12,455 20,460 T36,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,460 Q52,455 60,460 T76,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="80" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M84,460 Q92,455 100,460 T116,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="120" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M124,460 Q132,455 140,460 T156,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="160" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M164,460 Q172,455 180,460 T196,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="200" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M204,460 Q212,455 220,460 T236,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="240" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M244,460 Q252,455 260,460 T276,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="280" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M284,460 Q292,455 300,460 T316,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="320" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M324,460 Q332,455 340,460 T356,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="360" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M364,460 Q372,455 380,460 T396,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="400" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M404,460 Q412,455 420,460 T436,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="440" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M444,460 Q452,455 460,460 T476,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="480" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M484,460 Q492,455 500,460 T516,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="520" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M524,460 Q532,455 540,460 T556,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="560" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M564,460 Q572,455 580,460 T596,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="600" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M604,460 Q612,455 620,460 T636,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="640" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M644,460 Q652,455 660,460 T676,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="680" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M684,460 Q692,455 700,460 T716,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="720" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M724,460 Q732,455 740,460 T756,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="760" y="440" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M764,460 Q772,455 780,460 T796,460" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,500 Q12,495 20,500 T36,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,500 Q52,495 60,500 T76,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="80" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M84,500 Q92,495 100,500 T116,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="120" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M124,500 Q132,495 140,500 T156,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="160" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M164,500 Q172,495 180,500 T196,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="200" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M204,500 Q212,495 220,500 T236,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="240" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M244,500 Q252,495 260,500 T276,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="280" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M284,500 Q292,495 300,500 T316,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="320" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M324,500 Q332,495 340,500 T356,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="360" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M364,500 Q372,495 380,500 T396,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="400" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M404,500 Q412,495 420,500 T436,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="440" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M444,500 Q452,495 460,500 T476,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="480" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M484,500 Q492,495 500,500 T516,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="520" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M524,500 Q532,495 540,500 T556,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="560" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M564,500 Q572,495 580,500 T596,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="600" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M604,500 Q612,495 620,500 T636,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="640" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M644,500 Q652,495 660,500 T676,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="680" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M684,500 Q692,495 700,500 T716,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="720" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M724,500 Q732,495 740,500 T756,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="760" y="480" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M764,500 Q772,495 780,500 T796,500" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,540 Q12,535 20,540 T36,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,540 Q52,535 60,540 T76,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="80" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M84,540 Q92,535 100,540 T116,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="120" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M124,540 Q132,535 140,540 T156,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="160" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M164,540 Q172,535 180,540 T196,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="200" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M204,540 Q212,535 220,540 T236,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="240" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M244,540 Q252,535 260,540 T276,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="280" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M284,540 Q292,535 300,540 T316,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="320" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M324,540 Q332,535 340,540 T356,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="360" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M364,540 Q372,535 380,540 T396,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="400" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M404,540 Q412,535 420,540 T436,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="440" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M444,540 Q452,535 460,540 T476,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="480" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M484,540 Q492,535 500,540 T516,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="520" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M524,540 Q532,535 540,540 T556,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="560" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M564,540 Q572,535 580,540 T596,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="600" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M604,540 Q612,535 620,540 T636,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="640" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M644,540 Q652,535 660,540 T676,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="680" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M684,540 Q692,535 700,540 T716,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="720" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M724,540 Q732,535 740,540 T756,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="760" y="520" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M764,540 Q772,535 780,540 T796,540" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M4,580 Q12,575 20,580 T36,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="40" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M44,580 Q52,575 60,580 T76,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="80" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M84,580 Q92,575 100,580 T116,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="120" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M124,580 Q132,575 140,580 T156,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="160" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M164,580 Q172,575 180,580 T196,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="200" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M204,580 Q212,575 220,580 T236,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="240" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M244,580 Q252,575 260,580 T276,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="280" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M284,580 Q292,575 300,580 T316,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="320" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M324,580 Q332,575 340,580 T356,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="360" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M364,580 Q372,575 380,580 T396,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="400" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M404,580 Q412,575 420,580 T436,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="440" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M444,580 Q452,575 460,580 T476,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="480" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M484,580 Q492,575 500,580 T516,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="520" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M524,580 Q532,575 540,580 T556,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="560" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M564,580 Q572,575 580,580 T596,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="600" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M604,580 Q612,575 620,580 T636,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="640" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M644,580 Q652,575 660,580 T676,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="680" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M684,580 Q692,575 700,580 T716,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="720" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M724,580 Q732,575 740,580 T756,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="760" y="560" width="40" height="40" fill="url(#hazardGrad)" opacity="0.85"/>
+    <path d="M764,580 Q772,575 780,580 T796,580" stroke="#ffcc80" stroke-width="1" fill="none" opacity="0.4"/>
+    <rect x="0" y="0" width="800" height="600" fill="url(#gridOverlay)"/>
+    <rect x="0" y="0" width="800" height="600" fill="none" stroke="#ff9100" stroke-width="2"/>
+    <g transform="translate(660, 420)">
+      <circle cx="0" cy="0" r="15" fill="url(#minionGrad)" stroke="#ffffff" stroke-width="2" filter="url(#neonGlow)"/>
+      <text x="0" y="4" fill="#ffffff" font-size="10" font-weight="900" text-anchor="middle">M</text>
+    </g>
+    <g transform="translate(580, 60)">
+      <rect x="-14" y="-14" width="28" height="28" fill="#1a100f" stroke="#ff9100" stroke-width="2" rx="4"/>
+      <text x="0" y="4" fill="#ff9100" font-size="10" font-weight="bold" text-anchor="middle">T</text>
+    </g>
+    <g transform="translate(620, 60)">
+      <rect x="-14" y="-14" width="28" height="28" fill="#1a100f" stroke="#ff9100" stroke-width="2" rx="4"/>
+      <text x="0" y="4" fill="#ff9100" font-size="10" font-weight="bold" text-anchor="middle">T</text>
+    </g>
+    <g transform="translate(660, 60)">
+      <rect x="-14" y="-14" width="28" height="28" fill="#1a100f" stroke="#ff9100" stroke-width="2" rx="4"/>
+      <text x="0" y="4" fill="#ff9100" font-size="10" font-weight="bold" text-anchor="middle">T</text>
+    </g>
+    <g transform="translate(580, 100)">
+      <rect x="-14" y="-14" width="28" height="28" fill="#1a100f" stroke="#ff9100" stroke-width="2" rx="4"/>
+      <text x="0" y="4" fill="#ff9100" font-size="10" font-weight="bold" text-anchor="middle">T</text>
+    </g>
+    <g transform="translate(620, 100)">
+      <rect x="-14" y="-14" width="28" height="28" fill="#1a100f" stroke="#ff9100" stroke-width="2" rx="4"/>
+      <text x="0" y="4" fill="#ff9100" font-size="10" font-weight="bold" text-anchor="middle">T</text>
+    </g>
+    <g transform="translate(660, 100)">
+      <rect x="-14" y="-14" width="28" height="28" fill="#1a100f" stroke="#ff9100" stroke-width="2" rx="4"/>
+      <text x="0" y="4" fill="#ff9100" font-size="10" font-weight="bold" text-anchor="middle">T</text>
+    </g>
+    <g transform="translate(100, 140)">
+      <rect x="-14" y="-14" width="28" height="28" fill="#1a100f" stroke="#ff9100" stroke-width="2" rx="4"/>
+      <text x="0" y="4" fill="#ff9100" font-size="10" font-weight="bold" text-anchor="middle">/==================================[T</text>
+    </g>
+    <g transform="translate(140, 140)">
+      <rect x="-14" y="-14" width="28" height="28" fill="#1a100f" stroke="#ff9100" stroke-width="2" rx="4"/>
+      <text x="0" y="4" fill="#ff9100" font-size="10" font-weight="bold" text-anchor="middle">T</text>
+    </g>
+    <g transform="translate(180, 140)">
+      <rect x="-14" y="-14" width="28" height="28" fill="#1a100f" stroke="#ff9100" stroke-width="2" rx="4"/>
+      <text x="0" y="4" fill="#ff9100" font-size="10" font-weight="bold" text-anchor="middle">T</text>
+    </g>
+    <g transform="translate(100, 380)">
+      <rect x="-14" y="-14" width="28" height="28" fill="#1a100f" stroke="#ff9100" stroke-width="2" rx="4"/>
+      <text x="0" y="4" fill="#ff9100" font-size="10" font-weight="bold" text-anchor="middle">\==================================/</text>
+    </g>
+  </g>
+  <!-- Legend Dock -->
+  <g transform="translate(40, 700)">
+    <rect x="0" y="0" width="840" height="195" fill="#141824" stroke="#2a2f45" stroke-width="1.5" rx="8"/>
+    <text x="20" y="22" fill="#ff9100" font-size="12" font-weight="bold" letter-spacing="1">TACTICAL TERRAIN &amp; COMBATANT KEY</text>
+    <rect x="20" y="36" width="16" height="16" fill="#241a18" stroke="#ff9100" stroke-width="1" rx="2"/>
+    <text x="44" y="49" fill="#cbd5e1" font-size="11">Dimensions <tspan fill="#94a3b8">20 × 15 squares (100 ft × 75 ft; 1 square = 5</tspan></text>
+    <rect x="300" y="36" width="16" height="16" fill="#241a18" stroke="#ff9100" stroke-width="1" rx="2"/>
+    <text x="324" y="49" fill="#cbd5e1" font-size="11">Environment <tspan fill="#94a3b8">A magically shielded brass skiff (`#`) cuttin</tspan></text>
+    <rect x="580" y="36" width="16" height="16" fill="#241a18" stroke="#ff9100" stroke-width="1" rx="2"/>
+    <text x="604" y="49" fill="#cbd5e1" font-size="11">`~` <tspan fill="#94a3b8">Any creature that falls or enters the magma t</tspan></text>
+    <rect x="20" y="66" width="16" height="16" fill="#241a18" stroke="#ff9100" stroke-width="1" rx="2"/>
+    <text x="44" y="79" fill="#cbd5e1" font-size="11">`=` <tspan fill="#94a3b8">Half cover (+2 AC and Dex saves) against atta</tspan></text>
+    <rect x="300" y="66" width="16" height="16" fill="#241a18" stroke="#ff9100" stroke-width="1" rx="2"/>
+    <text x="324" y="79" fill="#cbd5e1" font-size="11">Initiative Count 20 <tspan fill="#94a3b8">Magma surge. A wave of lava crashes over one </tspan></text>
+    <rect x="580" y="66" width="16" height="16" fill="url(#hazardGrad)" rx="2"/>
+    <text x="604" y="79" fill="#cbd5e1" font-size="11">~ <tspan fill="#94a3b8">Molten Lava (10d10 fire)</tspan></text>
+    <rect x="20" y="96" width="16" height="16" fill="#241a18" stroke="#ff9100" stroke-width="1" rx="2"/>
+    <text x="44" y="109" fill="#cbd5e1" font-size="11"> <tspan fill="#94a3b8">= Brass Skiff Bulwark</tspan></text>
+    <rect x="300" y="96" width="16" height="16" fill="#1a100f" stroke="#ff9100" stroke-width="1"/>
+    <text x="324" y="109" fill="#cbd5e1" font-size="11"># <tspan fill="#94a3b8">Reinforced Heat Deck</tspan></text>
+    <rect x="580" y="96" width="16" height="16" fill="#241a18" stroke="#ff9100" stroke-width="1" rx="2"/>
+    <text x="604" y="109" fill="#cbd5e1" font-size="11">T <tspan fill="#94a3b8">Magma Titan (Huge Boss)</tspan></text>
+  </g>
+</svg>
