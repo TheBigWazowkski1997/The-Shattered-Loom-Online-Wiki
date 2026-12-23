@@ -32,6 +32,9 @@ dg-publish: true
 
 Thick, greasy sulfur-fog drifts between swaying iron-grate catwalks hung on rusted anchor chains. Acid rain hisses against oiled canvas tarps, while bioluminescent mire-fungi and caged will-o'-wisps cast a sickly violet-green glow over stalls piled with unregistered Soul Coins, Abyssal ichor, and voided pacts. The air reeks of ozone, wet rust, burning parchment, and sweet-rot incense.
 
+### **Read-Aloud: Stepping into the Underspool**
+> _"As the counterweight lift groans to a halt, the stifling heat of Jangling Hiter gives way to a damp, cavernous gloom. Below your boots, the black mire of Minauros bubbles like cooling pitch, sending up slow, greasy plumes of sulfur. Suspended thirty feet above the muck on groaning iron chains, a sprawling web of tarred-wood platforms, upturned barge hulls, and swaying rope bridges stretches into the fog. Caged will-o'-wisps bob from rusted hooks, casting a bruised violet light over hooded figures haggling in whispers. To your left, a blindfolded erinyes slices a glowing red contract in half with a silver scalpel; to your right, an arcanaloth weighs a handful of unstamped Soul Coins on a brass scale while acid rain patters steadily against the oiled canvas overhead."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Underspool
