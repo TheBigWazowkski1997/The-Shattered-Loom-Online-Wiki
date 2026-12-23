@@ -34,6 +34,9 @@ Roaring grease-fed fire-pits cast jumping crimson shadows across arched white ri
 
 Under the **Law of the Hearth**, even **Consortium of Azzagrat** brokers and rogue tiefling deserters stand side by side inside the rib-wall—because outside the generator's brass hum, Pazunia eats everyone equally.
 
+### **Read-Aloud: Stepping into the Broken-Bone Redoubt**
+> _"After scrubbing the abyssal slime from your boots in the lime-pit, you duck through the bone-gate into a roaring, blood-streaked war-camp. Massive fossilized demon ribs arch overhead, wired together with rusted cold-iron spikes and hung with cracked goristro horns and humming jars of green slime. Grease-fed bonfires throw jumping crimson shadows across scarred orc rangers arm-wrestling over marrow-broth and sharpening jagged bone harpoons. The air punches hard with scorched tallow, wet iron, alkaline lime-dust, and fermenting rot-ale, all underpinned by the steady, rattling brass hum of the Chaos Ward Generator keeping entropy at bay."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

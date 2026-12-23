@@ -34,6 +34,9 @@ The sound of hammers *never* stops—instead, three distinct shifts of smiths st
 
 Under the **Law of the Hearth**, saboteurs, slag-thieves, and brawlers swinging weapons near the cooling troughs are immediately pinned by tongs, relieved of their hammers, and marched straight out into the bare ash-fields beneath the Crucible walls.
 
+### **Read-Aloud: Stepping into the Anvil-Hearth Lodge**
+> _"Pushing open the riveted bronze doors, a wave of dry furnace heat washes over you, accompanied by the relentless, overlapping ring of hammers striking in steady rhythm like a giant's heartbeat. Brilliant white-orange light blazes up from the central magma flume, flashing across basalt arches hung with Damascus-folded drake crests and massive chimney jaws pried from crucible golems. Azer smiths and celestial dwarves crowd oak-and-iron benches, ripping smoked crucible-roast meats seared over open grate-vents while arguing carbon ratios over the roar of elemental bellows. The air smells intensely of hot copper, sizzling fat, toasted peppercorns, sulfur coal, and mineral quench-oil."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

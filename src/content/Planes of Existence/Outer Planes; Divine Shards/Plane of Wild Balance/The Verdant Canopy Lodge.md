@@ -34,6 +34,9 @@ Heavy timber decks lashed directly around colossal living oak limbs creak rhythm
 
 Under the **Law of the Hearth**, cruelty toward companion beasts, wasting usable bone or sinew, or bringing iron chains onto the **Aviary Deck** earns Fenris's coldest glare—followed swiftly by a dire hawk drop escort down to the jungle floor.
 
+### **Read-Aloud: Stepping into the Verdant Canopy Lodge**
+> _"As the rope-pulley lift crests the emerald crown of the Primal World-Oak, warm monsoon rain patters against thick oiled canvas canopies overhead, draining in silver sheets into cedar fermenting barrels. Heavy timber decks lashed to colossal living boughs creak beneath your boots, open to bright sun-shafts and the distant roar of jungle rapids far below. Vaulted bone arches frame massive sabertooth fangs and sweeping blackthorn antlers, while wild-elf rangers scrub steaming hides in herbal moss vats and dire hawks rustle their feathers on the Aviary Landing. The air is vibrant with crushed wild mint, wet moss, raw cedar bark, rain-soaked fur, and hot charred river-fish."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

@@ -34,6 +34,9 @@ Approaching hunters hear the Eyrie before they see it through the cumulus mist: 
 
 Under the **Law of the Hearth**, drawing steel or casting wind-hexes across the mooring decks earns immediate disarmament; repeat offenders are fitted with a spare glider-chute and gently escorted past the leeward railing into the open blue.
 
+### **Read-Aloud: Stepping into the Cloud-Anchor Eyrie**
+> _"As your boots leave the swaying gangplank and touch the sun-warmed driftwood deck, the howling gale of the Skybound Expanse softens into a steady, harp-like hum vibrating through six colossal golden anchor-chains. Overhead, taut awnings of *Aether-Gale Sailcloth* snap briskly in the updraft, casting sweeping shadows from a twelve-foot sapphire roc wing-fan and a copper-ringed sky-ray tail suspended from the vaulted rigging. Warm thermal vents hiss up through hollow pillars, drying the mist from your cloak and carrying the sharp, comforting scent of ozone, oiled hemp rope, cedar-smoked cloud-fowl, and spiced ginger tea. To your left, a pair of aarakocra harpooners winch a netted carcass onto the weighing scales; to your right, wind-genasi traders haggle over brass clipping lanyards beside the open-air pavilion."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

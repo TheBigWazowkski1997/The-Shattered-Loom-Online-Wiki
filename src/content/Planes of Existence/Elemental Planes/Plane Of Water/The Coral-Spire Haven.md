@@ -34,6 +34,9 @@ Sunlight filters down through miles of cerulean sea as shifting diamond ripples 
 
 Under the **Law of the Hearth**, puncturing a hull seam, tampering with kinetic pressure wards, or drawing steel inside the airlock earns swift ejection—with *zero* complimentary *Bubble-Helm* on the way out.
 
+### **Read-Aloud: Stepping into the Coral-Spire Haven**
+> _"As the outer Decompression Lock cycles shut with a heavy brass clunk, you step into a luminous air-dome held open against the crushing ocean depths by pulsing kinetic wards and grown coral ribs. Sunlight filters down through miles of cerulean water, painting shifting diamond ripples across curved glass panels while glowing sapphire kelp lanterns cast tranquil twilight over coiled kelp-fiber nets. Overhead, bleached kraken-spawn beaks and massive leviathan skulls hang from bronze rigging chains like cathedral chandeliers. The dome smells cleanly of wet limestone, whale oil, dried sea-lavender, and sharp brine salt as air-breathers sip spiced kelp broth at driftwood tables beside aquatic hunters lounging in chest-deep salt-water pools."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

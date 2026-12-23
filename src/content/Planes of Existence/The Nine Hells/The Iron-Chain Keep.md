@@ -34,6 +34,9 @@ Thick amber light spills from sulfur braziers suspended in brass cages, reflecti
 
 Under the **Law of the Hearth**, any fiend or mortal attempting to break truce inside the Keep's chain-ring is shackled, stripped of gear, and suspended from the bridge trestles ten feet above the Styx tide until the next Council audit.
 
+### **Read-Aloud: Stepping into the Iron-Chain Keep**
+> _"Passing beneath the colossal infernal anchor-chains of the Iron Gate, you step onto a fortified black-basalt bridge spanning the roaring Styx ravine between Avernus and Dis. Thick amber light spills from brass-caged sulfur braziers across heavy iron rafters draped with stretched hellhound pelts, coiled malebranche wasp wings, and the horned faceplate of a *Hellfire Brimstone Juggernaut*. Far below, the cold amnesiac spray of the Styx hisses against warded parapet stones, while inside the hall veterans scrape serrated poleaxes and infernal clerks wait quietly in the corner. The air smells sharply of brimstone, wet scorched iron, pungent peppered jerky, sharp red blood-wine, and cold bitter snuff."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

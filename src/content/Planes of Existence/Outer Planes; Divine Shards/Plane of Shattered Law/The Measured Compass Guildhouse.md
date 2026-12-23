@@ -34,6 +34,9 @@ Polished brass lamps glow evenly over slate grid-floors where zero soot, blood-d
 
 Under the **Law of the Hearth**, tampering with calibration dials, falsifying bounty weights, or leaving unchecked chaotic debris near the precision lathes incurs a steep restoration fine plus confiscation of gear until accounts balance exact.
 
+### **Read-Aloud: Stepping into the Measured Compass Guildhouse**
+> _"Stepping through the brass turnstile of Platform 14, the grinding roar of the gear-valleys outside gives way to a crisp, rhythmic ticking. Polished brass lamps cast even light across spotless slate grid-floors where not a single drop of soot or stray filing lingers. Around a towering glass pendulum clock, clockwork tieflings and gnomish artificers chalk migration vectors onto grid-boards, while exploded clockwork ribs and paired mantis scythes tick in counter-phase above the boiler-hearth. The Guildhouse smells cleanly of machine oil, warm ozone, fresh beeswax, and crisp brass polish—and on the exact second of the hour, a pleasant bronze chord hums through the floor-plates beneath your boots."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

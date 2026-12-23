@@ -38,6 +38,9 @@ The Great Rotunda defies planar scale. Rising sixty feet beneath iron-ribbed bea
 
 Under the **Law of the Hearth**, the peace here is absolute: Torvald himself snaps the steel of anyone who draws in anger, strips them of Guild standing, and escorts them to the outer plank without a filament tether.
 
+### **Read-Aloud: Stepping into the Hearth of the Spoor**
+> _"Passing beneath the colossal fossilized mandible of the Jawbone Arch, you step into a cavernous octagonal rotunda that roars with life. Sixty feet overhead, iron-ribbed beams groan under the weight of pelts, skulls, and talons from twenty-two planes, while twenty-two vaulted stone hearths blaze in a grand ring around the perimeter—each burning its own strange fuel, from Feywild moon-wood to blue Thought-Brine. The air is thick and glorious with cedar smoke, sizzling venison fat, forge coal, and sharp salting brine. Thirty languages clash in loud, boisterous argument around the central Master Bounty Obelisk, punctuated by the rhythmic clang of Vespera's crucible anvils."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

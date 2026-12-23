@@ -35,6 +35,9 @@ Inside, thick riveted plates of dull gray lead coat every floor, wall, and ceili
 
 Under the **Law of the Hearth**, any act that loosens a reality-cable, unseals a specimen jar inside the common slab, or speaks unpronounceable Void names aloud ends immediately with the offender shoved over the rim without a tether.
 
+### **Read-Aloud: Stepping into the Edge of Sanity**
+> _"You unclip your harness from the humming lead anchor-cable and cross the threshold into a stark, windowless box of riveted gray lead. A blue-white axiomatic flame burns inside a caged crystal prism at the center of the room, throwing razor-sharp shadows that refuse to bend or lengthen. The walls thrum with the steady, metallic vibration of brass tuning rods, drowning out the boiling mauve void just beyond the hull. The air bites with burnt lead, ozone, and pickled camphor. Along the bolted tin trays, githzerai slayers and scarred wardens eat in grim silence, their eyes darting occasionally to check one another's hands for sudden extra joints."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

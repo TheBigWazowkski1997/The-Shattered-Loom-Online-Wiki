@@ -34,6 +34,9 @@ Soft emerald light filters cleanly through overlapping canopy leaves laced with 
 
 Under the **Law of the Hearth**, cruel trophy-taking, wanton clear-cutting, or hunting healthy balanced creatures for sport forfeits Guild shelter immediately—and invites Branch 7's living boughs to gently escort offenders back to the lower bridges.
 
+### **Read-Aloud: Stepping into the Threaded Haven**
+> _"Crossing the living moss threshold of Branch 7, the bustle of the Woven Citadel softens into a gentle, breathing hush. Soft emerald light filters through vaulted ribs of golden-veined telara-oak, where thin luminous threads hum like distant wind-chimes in the breeze. Around a moss-floored hearth-circle, dryad-elf scouts and weary veterans speak in calm, measured turns over steaming bowls from the Communal Broth Cauldron, while jars of pale-gold spore-honey glow beside respectful wooden plaques of shed talons and carved root-crowns. The Haven smells serenely of warm blossom-honey, crushed green moss, fresh rain-wet oak bark, and sweet clover sap."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

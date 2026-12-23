@@ -34,6 +34,9 @@ Wall-to-wall oak shelving rises forty feet around soft brass reading lamps casti
 
 Under the **Law of the Hearth**, thought-reading, memory-theft spells, and unauthorized copying of other hunters' trail-notes are forbidden inside the lodge's silence wards.
 
+### **Read-Aloud: Stepping into the Scribe's Quill**
+> _"As the double baize doors swing shut behind you, the endless rustle of the Whispering Stacks drops to a velvet hush. Warm, steady pools of amber light spill from brass reading lamps across green-felt worktables and forty-foot oak shelves, illuminating glass bells that house petrified cockatrice heads and razor-fanned sphinx feathers. The air is dry and fragrant with old paper, cedar ink, lavender saltpeter, and steeping sage tea. Near the soapstone braziers, hunters with velvet-wrapped boots and scabbards glide silently between granite parchment presses, trading quiet hand-signs and slate-notes while a faint, rhythmic scratch of quills echoes from the carrels."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

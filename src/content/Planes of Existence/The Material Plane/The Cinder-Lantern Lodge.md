@@ -34,6 +34,9 @@ Inside the thick masonry walls, the silence feels deliberate rather than dead. L
 
 Under the **Law of the Hearth**, necromancy, undeath summoning, and dread-lord politics stop at the bridge iron. Even agents of **The Kargat** and **The Ulmist Inquisition** sit opposite one another in sullen peace under Jarek's blind, unblinking gaze—for Jarek hears a drawn dagger half a room away by the jump in a man's pulse.
 
+### **Read-Aloud: Stepping into the Cinder-Lantern Lodge**
+> _"After ringing the dull iron clapper and speaking a living memory to the mist, you cross into a squat keep of quarried black basalt ringed by stanchions burning violet **lavender corpse-oil**. Inside, the silence feels deliberate rather than dead, broken only by the soft crackle of ash-wood fires and the scrape of whetstones on silvered crossbow bolts. Iron-caged chandeliers cast a steady lavender glow over cured sorrowsworn claws, stretched gargoyle wings, and a cracked obsidian arachnid mandible bolted above the hearth. The air carries a crisp, medicinal tang of crushed lavender, grave-salt, scorched tallow, bitter black chicory coffee, and oiled ironwood."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

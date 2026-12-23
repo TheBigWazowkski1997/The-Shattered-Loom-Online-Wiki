@@ -34,6 +34,9 @@ Luminous sapphire butterflies drift lazily between carved oak tables, casting sh
 
 Under the **Law of the Hearth**, fey glamour charms, name-bargains, and courtly duels are strictly banned inside the canopy bridges. Even Unseelie emissaries and Seelie courtiers must keep thorns sheathed until their boots touch the forest floor below.
 
+### **Read-Aloud: Stepping into the Silver-Bough Lodge**
+> _"Stepping off the chime-hung starlight bridge, your boots sink into thick, springy willow-moss that hushes every footstep. Woven between three colossal silver-bark willows above phosphorescent fern beds, the open-air sanctuary sways gently in the twilight breeze of the Moonlit Glade. Luminous sapphire butterflies drift lazily between carved oak tables and velvet-draped weapon racks, while a chandelier of shed *Moonhorn Stag-Behemoth* antlers chimes softly above a sunken hearth of slow-burning moon-oak embers. The canopy air smells richly of night-blooming jasmine, warm spiced honey, crushed cedar bark, and sweet autumn cider as hunters swap whispered leads over elderflower mead."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

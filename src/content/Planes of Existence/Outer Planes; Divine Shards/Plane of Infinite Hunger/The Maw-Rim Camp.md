@@ -34,6 +34,9 @@ Massive spiked iron spits crank whole carcass ribs over glowing white-blue bone-
 
 Under the **Law of the Hearth**, hoarding secret rations during famine-winds, cutting another climber's rope, or throwing spoiled offal down into Tier 4 brings Grok's hooves down first—and a long silent drop into the Spiral second.
 
+### **Read-Aloud: Stepping into the Maw-Rim Camp**
+> _"Stepping past the iron winch gate, a gale of howling chasm-wind slams into your cloak, carrying the fierce, mouth-watering stench of charred salt-fat, vinegar-pepper rub, lime-washed acid, and heavy woodsmoke. Tethered by thick iron chains hammered into crumbling limestone, canvas cliff-tents shudder above the gaping vortex of Tier 3. At the camp's center, massive spiked iron spits crank whole carcass ribs over glowing white-blue bone-coals, casting harsh light across support poles strung with bleached hyena mandibles and acid-scarred shields. Minotaur brawlers and goliath climbers roar over arm-wrestling wagers around oil-drum braziers, while the Heavy Winch groans overhead, hoisting a net-wrapped kill straight up out of the dark mist below."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

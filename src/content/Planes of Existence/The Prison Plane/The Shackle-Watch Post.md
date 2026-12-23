@@ -34,6 +34,9 @@ Unlike the roaring bonfires of other lodges, the Shackle-Watch Post stays cool, 
 
 Under the **Law of the Hearth**, casting unapproved spells inside the warded ledge, tampering with cell-block records, or freeing quarantined specimens results in immediate restraint in *Null-Warden Manacles* and handover to Spindle arbiters.
 
+### **Read-Aloud: Stepping into the Shackle-Watch Post**
+> _"You pass the silent meditation check at the Inscription Desk and step into a cool, windowless chamber of dense gray lead-lined stone. Shielded slate oil-lamps cast dim, motionless pools of light across scrubbed oak planks and stark stone arches hung with dull lead trophies—shattered manacles and rows of lead-tipped tail spikes racked like organ pipes. A single pale iron brazier warms boiled water and unflavored gruel, while the air smells dryly of cold stone dust, gun-oil, bitter mint leaf, and damp iron chains. No one speaks above a whisper; hunters trade brief hand-signs and dry slate-notes, listening to the faint, rhythmic clink of acoustic pendulums out on the chasm ledge."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

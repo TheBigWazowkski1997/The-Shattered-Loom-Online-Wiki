@@ -34,6 +34,9 @@ Every mirror-stone wall catches brief, harmless flickerings of long-dead travele
 
 Under the **Law of the Hearth**, forcing another hunter to relive a buried trauma, tampering with the **Memory-Vault**, or stealing an anchor slate is treated as a grave violation—offenders lose lodge protection and get turned out into the Shardlands with zero *Mirror-Glass Vials*.
 
+### **Read-Aloud: Stepping into the Shard-Cairn Outpost**
+> _"Passing through the wool-damped ring of stacked mirror-stones, the shifting glare of the Shardlands fades into a quiet, moon-blue twilight. Across the silver-frosted walls, brief harmless reflections of long-dead travelers adjust cloaks or pour silent mugs before vanishing back into the stone. At the room's center, the hearth fire crackles softly with whispered words instead of sparks, illuminating velvet-draped racks of curved quartz tusks, prism pelts pinned under glass, and rows of translucent memory-crystals glowing with bottled sorrow and laughter. The air smells wistfully of cold winter rain, dried rosemary, crushed lavender, wax seals, and toasted walnut bread."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

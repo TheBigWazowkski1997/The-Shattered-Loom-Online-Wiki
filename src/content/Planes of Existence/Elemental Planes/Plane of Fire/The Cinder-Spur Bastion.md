@@ -34,6 +34,9 @@ Crossing the Sweat-Gate feels like stepping out of a kiln into a brisk desert du
 
 Under the **Law of the Hearth**, any efreet noble, brass-city slaver, or mortal rogue who draws steel beneath the copper cooling pipes is stripped of boots and iron—and invited to sprint barefoot across the Sea of Ash. Even enslaved laborers who reach the hearthstone may claim temporary *Spoor Sanctuary* to earn freedom via Guild contract bounty.
 
+### **Read-Aloud: Stepping into the Cinder-Spur Bastion**
+> _"Passing through the misted Sweat-Gate feels like stepping out of a roaring kiln into a brisk desert dusk. Twin networks of thick copper pipes hiss overhead, circulating chilled water from deep heat-exchange sumps while condensation drips onto the black-basalt floor. At the hall's center, a sunken caldera pool of slow-churning golden magma casts warm amber ripples across obsidian-plated rafters hung with massive scorpid pincers, blackened tungsten horns, and dented heat-shields. The Bastion smells sharply of wet hot iron, sulfur salt, roasted cinder-beetle, and pungent cooling mint-balm as fire genasi forge-hunters and cinder-dwarves crowd around the rimmed magma hearth."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

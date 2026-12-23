@@ -34,6 +34,9 @@ Built from interlocking trunks of dark ironwood fitted over heavy riverstone fou
 
 Under the **Law of the Hearth**, feuds between neighboring baronies, druid circles, and mercenary companies remain strictly outside the timber palisade; the Guild's hearth-wardens keep a pair of unstrung ironwood crossbows visible above the taproom door as a gentle reminder.
 
+### **Read-Aloud: Stepping into the Timber-Weft Lodge**
+> _"Hanging a fresh sprig of pine on the threshold peg, you step off the riverstone porch into a warm, timber-ribbed hall built from interlocking trunks of dark ironwood. Rain drums softly against the thick cedar shakes overhead, drowned out by the crackle of the great stone fireplace and the low murmur of initiate trackers hunching over pine benches to carve *Whisper-Wood Arrows*. Vaulted rafters groan slightly beneath a twelve-point dire stag crown, a wired-shut chimera head, and a coiled length of azure behir scale. The air wraps around you like a dry cloak, rich with cedar smoke, fresh pine resin, beeswax bowstring oil, and slow-roasting venison."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

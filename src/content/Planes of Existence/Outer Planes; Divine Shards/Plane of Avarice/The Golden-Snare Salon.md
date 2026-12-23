@@ -34,6 +34,9 @@ Chandeliers hung with faceted diamond-beads shed crisp honey light across crimso
 
 Under the **Law of the Hearth**, pickpocketing, coin-clipping, cursed-gold swaps, and murder over auction lots are strictly banned beneath the chandeliers—offenders are fined threefold their net haul and tossed out onto the Auris market plaza without Guild writ protection.
 
+### **Read-Aloud: Stepping into the Golden-Snare Salon**
+> _"Once the liveried attendants at the marble coat-check relieve you of dusty cloaks and peace-tie your blades, you step onto plush Persian carpets bathed in crisp honey light. Faceted diamond-bead chandeliers glitter above crimson silk divans and polished mahogany bars, while tall arched balconies frame the undulating sea of molten gold far below. Taxidermied basilisks plated in gleaming leaf and fanned platinum drake pinions stand behind beveled crystal glass, and crystal decanters chime softly against fine ice beside sizzling saffron tenderloin. The Salon smells luxuriously of ambergris perfume, vintage spiced brandy, rosewood polish, and the faint metallic tang of melting gold."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

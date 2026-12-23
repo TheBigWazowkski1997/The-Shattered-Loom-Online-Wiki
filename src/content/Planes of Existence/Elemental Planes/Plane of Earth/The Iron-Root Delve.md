@@ -34,6 +34,9 @@ Inside the Delve, rhythmic thuds from pneumatic stone-crushers echo off amethyst
 
 Under the **Law of the Hearth**, any quarrel or earth-shaping sabotage inside the braced geode vault is rewarded with confiscated gear and a one-way drop into the unmapped crawlways—where stone doesn't keep records and nobody comes looking.
 
+### **Read-Aloud: Stepping into the Iron-Root Delve**
+> _"Scraping the last of the stone-grease from your boots at the iron threshold, you step into a cathedral-sized hollow geode three miles beneath the Obsidian Cradle. Towering ribs of solid adamantine vein brace the ceiling, while clusters of violet amethyst bathe the cavern in a calm, steady indigo twilight. The air hums with the rhythmic thud of pneumatic stone-crushers echoing off crystal facets like a giant's pulse, and tastes faintly of ozone, wet slate, forge steam, and rock-salted cave grubs. Around long tables hewn straight from the living shelf, deep-dwarves and goliaths crack salted mushroom-cakes beside tankards of vent-warmed root-ale, shadowed by an adamantine gorgon skull and faceted crystal bulette crests mounted like prism lamps."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

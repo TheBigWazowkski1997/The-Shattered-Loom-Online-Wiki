@@ -34,6 +34,9 @@ Clear knee-deep turquoise water glides silently across inlaid mother-of-pearl fl
 
 Under the **Law of the Hearth**, blackmail, unauthorized eavesdropping with recording conches, and exposing another hunter's hidden identity inside the coral arch bring swift expulsion—with Lady Mara forwarding *your* secrets instead.
 
+### **Read-Aloud: Stepping into the Silent Pearl Pavilion**
+> _"As you pass through the soft pressure veil of the coral lock, the singing tides outside mute to a hush like held breath. Knee-deep turquoise water glides silently across inlaid mother-of-pearl flagstones, lapping against dry floating teak cushions where hooded scouts sit in absolute stillness. Overhead, diffuse moon-pearl lamps shimmer beneath suspended translucent trophies—phantom-lace ray wings, needle-tooth angler jaws, and sealed glass cylinders of glowing phosphor lures. The air smells cleanly of cold sea-glass, crushed white coral, sweet sea-sage, and quiet brine salt. Beside the archway, a merfolk attendant presses a polished telepathic conch into your palm, and the only sound in the hall is the faint, rhythmic chime of chalky ink brushing across frosted sea-glass slates."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge

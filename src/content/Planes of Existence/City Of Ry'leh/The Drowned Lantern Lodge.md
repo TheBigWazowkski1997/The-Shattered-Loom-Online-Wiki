@@ -37,6 +37,9 @@ Thick green **witchlight** seeps from bolted glass tanks brimming with luminous 
 
 Under the **Law of the Hearth**, tampering with diving air-locks, mocking a diver's dream-fracture, or hiding a contaminated aberration organ inside common bunk-lockers earns swift expulsion straight up the wet chute—with zero spare *Lucid Brine* in hand.
 
+### **Read-Aloud: Stepping into the Drowned Lantern**
+> _"The heavy iron bell-lift hisses as its airlock seals, and you step out into a low-arched stone vault that smells sharply of wet copper, iodine, and smoked blind-eel. Thick emerald witchlight bleeds from bolted glass tanks brimming with luminous Thought-Brine, casting shifting, underwater shadows across warped ship-timber tables and thirty-six-eyed octopod mantles hung from corroded chains. A damp chill clings to your cloak while divers in barnacle-scarred leather clink tin cups of bitter black kelp-tea and murmur over chalkboards. Beside every stone corner, brass plumb-lines hang motionless—until a distant trench-tremor sets an iron bell chiming once, and every hunter in the room freezes with one hand on their harpoon."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Lodge
