@@ -31,6 +31,9 @@ dg-publish: true
 
 Every 10 minutes, the Fractured District rotates 90 degrees. Glowing violet eyes peer from petrified coral stalls, while the air smells of ozone, harbor brine, and crushed Lucidity Salt.
 
+### **Read-Aloud: Stepping into the Flickering Bazaar**
+> _"Slipping past the glass-door alleyways of the Fractured District, the city's impossible geometry tilts underfoot, and leaning arches of petrified coral close in around a sunken, tide-washed thoroughfare. Glowing violet eyes peer from shadowed stalls, while submerged cistern-lanterns cast rippling teal light across slick flagstones. The air tastes of harbor brine, sharp ozone, and crushed Lucidity Salt, punctuated by the muffled creak of shifting stone as the district prepares for its next rotation. To your left, a renegade githyanki weighs a shimmering Thought-Pearl on a bone scale; to your right, a hooded mind-flayer outcast whispers over a jar of preserved, faintly pulsing void-organs."_
+
 ---
 
 ## 🧭 Layout & Key Locations

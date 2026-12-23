@@ -32,6 +32,9 @@ Deep within the lowest accessible shafts of the Ravenous Warrens, where the city
 
 The air is thick with copper blood, caustic acid, and ozone. Cleavers ring against bone tables while pale, blind serpents hiss from Mistress Vexia's alcoves.
 
+### **Read-Aloud: Stepping into the Gut Warrens**
+> _"Climbing down the unlit ore-chute past the last Gorgekeeper barricade, the air turns thick and metallic, heavy with copper blood, caustic acid, and ozone. Shuttered tallow lamps cast greasy pools of light over slick stone tables where cleavers ring steadily against bone. To your left, a flayed gnoll hangs a crystallized soul-morsel beside pickled fiend hearts; to your right, pale blind serpents hiss from glass jars along a medusa's alcove while a transmuter stitches chitinous plating onto a silent mercenary's forearm."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Gut Warrens

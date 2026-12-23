@@ -31,6 +31,9 @@ Hanging beneath the paved boulevards of **[[Planes of Existence/The Fractured Ne
 
 Dim violet shadows, howling astral winds, and erratic gravity define the Undercroft. Tar-like void-bile drips from the Silent Spire, while glowing green moss and tallow lamps light the Shatter-Warrens.
 
+### **Read-Aloud: Stepping into the Frayed Undercroft**
+> _"As you descend past the underside of the Nexus's paved boulevards, the Song of the Loom drops into a low, frayed hum, and the open Astral Void yawns beneath swaying salvage chains. Tallow lamps and patches of glowing green moss cast a sickly light over crooked shanties lashed to the bottoms of floating island-shards. Howling astral winds carry the smell of scorched filament, wet rust, and tar-like void-bile dripping from the distant Silent Spire. To your left, a pair of void-corsairs lash a crate of unregistered augments to a creaking pulley; to your right, a tiefling fence in velvet-trimmed rags tests the edge of a severed-seam blade against a glowing violet filament."_
+
 ---
 
 ## 🧭 Layout & Key Locations

@@ -31,6 +31,9 @@ dg-publish: true
 
 Choking fumes of sulfur, arsenic, and cinder-smoke drift through soot-blackened basalt tunnels. Glowing fluids drip from boiling glassware into lead flasks, while shuttered brass grates vent waves of furnace heat from the Foundry Spires above.
 
+### **Read-Aloud: Stepping into the Ash Warrens**
+> _"Slipping past the shuttered brass grate, the blinding glare of the City of Brass narrows into a cramped, soot-blackened labyrinth of basalt flues and steaming vents. Waves of furnace heat roll down from the Foundry Spires above, carrying the sharp, biting stench of sulfur, arsenic, and cinder-smoke. In the amber glow of banked brazier-lamps, figures in heat-warded cloaks trade whispered passwords beside boiling alchemical glassware and lead-lined vaults. Every footstep crunches softly on fallen ash, while the distant, rhythmic thud of forge-hammers vibrates through the stone beneath your boots."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Ash Warrens

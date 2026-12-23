@@ -31,6 +31,9 @@ Anchored to a stabilized pocket of non-Euclidean stone just beyond **[[Planes of
 
 Bioluminescent tendrils pulse along the cavern walls, while gravity shifts gently every few minutes. The air tastes of copper, ozone, and static electricity.
 
+### **Read-Aloud: Stepping into the Bleeding Margin**
+> _"Stepping across the chalked Spatial Anchor circle, the rigid stone of the Outpost softens into a pulsing, fleshy-walled cyst anchored against the churning static of the Far Realm. Bioluminescent tendrils throb along the ceiling in slow, uneven waves, and every few minutes your stomach lurches as gravity tilts a fraction of a degree. The air crackles with static electricity, tasting sharply of copper and ozone. To your left, a scarred salvager chips dried paradox-ichor from a cold-iron pylon; to your right, a githzerai fence in braided leather bargains in clipped, telepathic bursts over a crate of bottled sanity and glowing spatial chalk."_
+
 ---
 
 ## 🧭 Layout & Key Locations

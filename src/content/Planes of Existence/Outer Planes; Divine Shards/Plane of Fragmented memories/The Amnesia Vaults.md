@@ -31,6 +31,9 @@ The black market of **[[Planes of Existence/Outer Planes; Divine Shards/Plane of
 
 Weeping mirror walls, silent violet lightning, and flickering day-night rifts define these spaces. The air smells of ozone, bitter almond, and crushed selenite.
 
+### **Read-Aloud: Stepping into the Amnesia Vaults**
+> _"Stepping through the fractured archway, the sharp chill of the Mirrored Labyrinth settles into a hushed, silvery twilight. Tall, weeping mirror-walls line the subterranean corridor, reflecting your silhouette a fraction of a second too late, while silent violet lightning flickers across the ceiling above. The air smells of ozone, crushed selenite, and a faint, lingering trace of bitter almond. To your left, a faceless broker seals a swirling wisp of silver mist into a stoppered crystal phial; to your right, a hooded fugitive counts out a handful of Blank Chits beside a stall lined with bottled childhoods and forged identities."_
+
 ---
 
 ## 🧭 Layout & Key Locations

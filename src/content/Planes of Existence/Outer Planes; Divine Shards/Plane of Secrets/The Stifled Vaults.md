@@ -32,6 +32,9 @@ Hidden behind a false mirror wall in the lower catacombs of the Labyrinth of Whi
 
 The air is dead-still, cool, and scented with old vellum, bitter almond, and ozone. Muffled footsteps echo off damp basalt arches while hooded figures browse iron lockboxes by the dim light of shuttered lanterns.
 
+### **Read-Aloud: Stepping into the Stifled Vaults**
+> _"Stepping through the false mirror wall, the ambient hum of Whisperhold vanishes into a cool, dead-still hush. The air tastes of old vellum, bitter almond, and lingering ozone, undisturbed by even a draft. Dim, shuttered lanterns cast narrow pools of amber light across damp basalt arches and rows of numbered iron lockboxes. Down the corridor, a faceless changeling in a bloodless surgical apron adjusts a silver scalpel beside a curtained alcove, while a disgraced noble in a moth-eaten velvet cloak leans over a ledger, whispering a true name so softly the stone itself seems to swallow it."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Stifled Vaults

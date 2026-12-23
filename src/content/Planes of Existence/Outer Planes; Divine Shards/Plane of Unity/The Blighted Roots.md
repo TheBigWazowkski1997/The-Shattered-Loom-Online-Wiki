@@ -32,6 +32,9 @@ Beneath the flowering boughs, fragrant orchards, and peaceful commune halls of V
 
 Pale violet spore-lights illuminate mold-covered caverns smelling of rotting wood, vinegar, and stagnant marsh water.
 
+### **Read-Aloud: Stepping into the Blighted Roots**
+> _"Squeezing through the rotted hollow trunk into the root-catacombs below Verdancy Hollow, the sweet floral perfume of the canopy gives way to the heavy, sour stench of rotting bark, vinegar, and stagnant marsh water. Pale violet spore-lights pulse along mold-sheathed caverns where squirming parasitic creepers hang from the ceiling. To your left, an exiled dryad grafts living thorny armor onto a dissident's forearm; to your right, an albino bugbear druid brews black sap over a low brazier while a human ranger checks the Astral-root escape tunnel."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Blighted Roots

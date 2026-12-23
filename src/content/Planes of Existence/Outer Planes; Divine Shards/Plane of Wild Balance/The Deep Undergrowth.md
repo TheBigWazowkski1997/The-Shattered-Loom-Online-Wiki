@@ -32,6 +32,9 @@ Hidden in the treacherous briar thickets beneath the Elderbough's colossal root-
 
 The air is humid and earthy, thick with the scent of crushed venom-herbs, damp moss, and musky beast-pens. Bioluminescent root-fungi cast a pale green glow over racks of poached pelts and iron cages.
 
+### **Read-Aloud: Stepping into the Deep Undergrowth**
+> _"Crawling out of the thorny bramble tunnels beneath the Elderbough's colossal roots, the air turns humid and earthy, thick with crushed venom-herbs, damp moss, and the musky tang of caged predators. Pale green bioluminescent fungi cling to the root-ceiling, illuminating racks of poached chimera pelts, dragon scales, and iron-barred pens. To one side, an outlaw beastmaster murmurs to a pacing attack-panther; to the other, a yuan-ti herbalist grinds black tree sap into a steaming mortar while a poacher counts unmarked gold."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Deep Undergrowth

@@ -32,6 +32,9 @@ dg-publish: true
 
 The air is an intoxicating, disorienting assault on the senses: smelling of roasting spiced acorns, fried nightshade pastries, ozone, cheap perfume, wet animal fur, and the metallic tang of fresh blood. Screeching quicklings hawk enchanted wares from flying carpets, cackling boggles juggle severed mortal fingers, and ancient hags stir bubbling copper cauldrons while reading the palms of trembling adventurers. Mundane gold is treated with derisive amusement and often turns to dead beech leaves at dawn unless stamped with a goblin guild-seal.
 
+### **Read-Aloud: Stepping into Bramble-Cross**
+> _"Stepping through the Shifting Hedge-Gate, the twilight air hits you like a warm, spiced gust—thick with roasting acorns, fried nightshade pastries, cheap perfume, and the sharp, metallic tang of fresh blood. Above a labyrinth of crooked wooden stalls and multicolored silk pavilions, caged will-o'-wisps bob in wicker lanterns, casting erratic flashes of emerald and violet across the mud. Quicklings streak overhead on frayed flying carpets, hawking stolen secrets in shrill voices, while cackling boggles juggle severed mortal fingers beside a twelve-foot iron cauldron. To your left, a redcap enforcer eyes your scabbard with a wet, toothy grin; to your right, a corpulent goblin in a plum-colored coat weighs a glowing crystal phial of childhood laughter on a brass scale."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside Bramble-Cross

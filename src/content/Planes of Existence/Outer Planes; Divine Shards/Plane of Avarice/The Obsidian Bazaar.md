@@ -31,6 +31,9 @@ dg-publish: true
 
 The air is heavy with clinking coins, whispered bartering, and sweet, metallic incense. Every item glitters with promise, though many carry hidden curses or contracts of servitude.
 
+### **Read-Aloud: Stepping into the Obsidian Bazaar**
+> _"Passing through the shadowed rift-arch, the blinding glare of the Hoardspire gives way to a cool, velvet-draped labyrinth of polished black volcanic glass. Veins of living gold pulse faintly beneath your feet, lighting tiered alcoves where silken curtains part to reveal glimmering, warded stalls. The air is thick with sweet, metallic incense and the ceaseless, musical clinking of weighed coin. To your left, a gold-and-iron Coinbound Enforcer stands motionless beside a sunken auction pit as a desperate warlock bids a family heirloom; to your right, a veiled factor tips a velvet tray of cursed signet rings into the lamplight, each one whispering a different promise."_
+
 ---
 
 ## 🧭 Layout & Key Locations

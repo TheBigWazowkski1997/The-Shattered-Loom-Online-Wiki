@@ -32,6 +32,9 @@ Beneath the pristine marble avenues, bronze monuments, and warded halls of Paxus
 
 The sub-vaults are cold and echoing, smelling of sulfur, rotting leaves, and bitter almond oil. Anti-accord manifestos line the stone walls while deserters clean weapons in tense silence.
 
+### **Read-Aloud: Stepping into the Discordant Sump**
+> _"Dropping through the decommissioned storm grate into Sub-Vault 9, the pristine marble order of Paxus Arx vanishes into a cold, echoing stone aqueduct. The air smells of sulfur, rotting leaves, and bitter almond oil. Anti-accord manifestos are pasted across damp stone walls, illuminated by hooded oil lamps. In the shadow of a shattered-link bulkhead, Peacekeeper deserters oil untracked blades in tense silence, while a masked armorer performs an oath-nullification rite over a glowing brazier and a disgraced cleric seals caustic vials."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Discordant Sump

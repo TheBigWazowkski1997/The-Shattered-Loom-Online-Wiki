@@ -31,6 +31,9 @@ The black market of the **[[Planes of Existence/Outer Planes; Divine Shards/Plan
 
 Thick steam, ozone, and bitter-almond poison fumes drift through iron-grated catwalks and oil-slicked vaults. Distant gear-grinding and muffled gavel-strikes echo from the regulated cities above, while caged chronal sparks and glowing crystal lanterns cast harsh shadows over stalls piled with forged pardons, unregistered construct cores, and banned toxins.
 
+### **Read-Aloud: Stepping into the Null Sanctum**
+> _"As the decommissioned slag chute clangs shut behind you, the rigid cadence of the Broken Courts fades into a low, rhythmic hiss of escaping steam. Beneath your boots, oil-slicked iron grates span a cavernous hollow where caustic runoff hisses in deep stone sumps. Caged chronal sparks and amber crystal lanterns cast sharp, shifting shadows across stalls stacked with unregistered Modron cores and wax-sealed pardons. The air is thick with ozone, hot machine oil, and a faint, sweet tang of bitter almond. To your left, a rogue barrister scratches out a cosmic decree with a smoking quill; to your right, a hooded Cogwright haggles in hushed clicks over a tray of ticking, unlicensed gear-hearts."_
+
 ---
 
 ## 🧭 Layout & Key Locations

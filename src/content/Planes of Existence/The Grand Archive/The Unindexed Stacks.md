@@ -31,6 +31,9 @@ Hidden behind a false shelving-wall in the **Forbidden Index** of **[[Planes of 
 
 The air smells of dry papyrus, iron-gall ink, ozone, and cold stone dust. Glowing bookworm-lanterns cast amber pools over stacks of chained grimoires.
 
+### **Read-Aloud: Stepping into the Unindexed Stacks**
+> _"As the false folio-press swings shut behind you, the hushed order of the Forbidden Index gives way to a cramped, subterranean labyrinth of uncatalogued book-vaults and lead-lined alcoves. Glowing bookworm-lanterns cast warm amber pools over towering stacks of chained grimoires andink-stained scriptorium tables. The air is dry and still, thick with the scent of ancient papyrus, iron-gall ink, ozone, and cold stone dust, broken only by the whisper of turning pages. To your left, a rogue archivist carefully razors a redacted stanza from a humming spellbook; to your right, a hooded scholar slides a Blank Bookmark across a counter in exchange for a lead-wrapped, trembling folio."_
+
 ---
 
 ## 🧭 Layout & Key Locations

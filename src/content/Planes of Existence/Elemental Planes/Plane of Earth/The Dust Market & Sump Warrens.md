@@ -31,6 +31,9 @@ dg-publish: true
 
 Damp granite walls glisten with mineral seepage while sulfur-water drips into dark drainage fissures. Iron cages of cave vipers and scorpions clink from ceiling chains, and hooded oil lamps cast harsh shadows over burlap sacks of uncut diamonds and clay amphorae of bubbling acid. The air reeks of wet stone, sulfur, and stone-dust.
 
+### **Read-Aloud: Stepping into the Sump Warrens**
+> _"The secret hoist shudders to a stop, trading the rhythmic hammer-clang of the surface Dust Market for a heavy, echoing dampness. Hooded oil lamps cast jagged shadows across slick granite walls, where mineral seepage trickles into dark drainage fissures. Overhead, iron cages of cave vipers and scorpions clink softly from rusted ceiling chains, while miners and Dao enforcers crowd around burlap sacks of uncut diamonds and clay amphorae of bubbling acid. The air is thick with the stench of wet stone, sour sulfur, and choking stone-dust, punctuated by the distant roar of a crowd from the fighting pit deeper in the gallery."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Sump Warrens

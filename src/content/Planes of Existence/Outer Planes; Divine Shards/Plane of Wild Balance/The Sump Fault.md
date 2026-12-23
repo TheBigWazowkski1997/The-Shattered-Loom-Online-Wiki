@@ -32,6 +32,9 @@ Beneath the regulated tunnels, mining shafts, and residential geodes of Stonehol
 
 Red-hot charcoal braziers illuminate granite benches piled with raw starmetal, while sulfurous caves drip yellow condensate onto copper distilling vats.
 
+### **Read-Aloud: Stepping into the Sump Fault**
+> _"Climbing out of the false-bottomed ore-cart into Shaft 13-B, the stifling heat of the Granite Core gives way to a sulfurous, echoing cavern lit by red-hot charcoal braziers. Yellow condensate drips steadily from stalactites onto copper distilling vats, filling the air with the sharp tang of brimstone and hot metal. Granite benches groan under piles of raw, unrefined starmetal. Near the iron grate, a duergar outlaw grinds a city assay stamp off a stolen ingot in a shower of sparks, while a deep gnome fence weighs unmarked gems beside a deadfall-trapped tunnel."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Sump Fault

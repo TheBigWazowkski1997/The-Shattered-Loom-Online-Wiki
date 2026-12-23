@@ -32,6 +32,9 @@ Deep beneath the basalt foundations of the Veiled Spire and the Cloaked Bazaar l
 
 The catacombs are cool, humid, and lit by faint bioluminescent moss and shuttered courier lanterns. The quiet hum of Darek's clockwork leg, the hiss of copper distillation coils, and whispered negotiations over spiced cider echo through low-ceilinged basalt tunnels.
 
+### **Read-Aloud: Stepping into the Eclipse Catacombs**
+> _"Descending the hidden shaft into the basalt foundations of Umbralith, the cool, humid air wraps around you like a damp shroud, carrying the scent of spiced cider, moss, and heated copper. Faint bioluminescent lichen clings to the low-ceilinged tunnels, supplemented by shuttered courier lanterns that bob between stacked cargo barrels. Ahead, the rhythmic click-whir of a clockwork leg announces a smuggler hauling false-bottomed casks, while a blindfolded dwarf runs scarred fingertips across an unredacted treaty beside a hissing wall of venom-distilling coils."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Eclipse Catacombs

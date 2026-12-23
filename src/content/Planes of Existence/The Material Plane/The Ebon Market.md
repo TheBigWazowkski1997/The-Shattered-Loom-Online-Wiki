@@ -32,6 +32,9 @@ dg-publish: true
 
 Swirling grey mist clings to cracked obsidian cobblestones, illuminated by floating tallow-flames and cold blue necromantic braziers. Skeleton laborers in grey livery sweep bone-dust from velvet-draped stalls, while ghost-merchants whisper bids in dead languages. The air smells of embalming spices, wet stone, ozone, and centuries-old parchment.
 
+### **Read-Aloud: Stepping into the Ebon Market**
+> _"Passing beneath the ruined obsidian arch of the Death-Fog Gate, the lethal mist parts just enough to reveal a sunken square of cracked black cobblestones. Cold blue necromantic braziers and floating tallow-flames cast long, shivering shadows across velvet-draped crypt-stalls, where skeleton laborers in grey livery quietly sweep bone-dust from the walkways. The air is chill and still, heavy with the scent of embalming spices, wet stone, ozone, and centuries-old parchment. To your left, a monocled wight meticulously catalogues a whispering longsword by candlelight; to your right, a translucent ghost-merchant weighs a stoppered jar of bottled memories on a brass scale, its whispered bids echoing in a dead language."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Ebon Market

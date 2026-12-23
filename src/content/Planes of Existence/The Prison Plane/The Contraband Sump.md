@@ -31,6 +31,9 @@ Hidden beneath the flooded maintenance conduits between **Chamber 14** and **Cha
 
 Damp, rust-stained iron walls drip with condensation. The air smells of wet iron, ozone, and stale ration-paste.
 
+### **Read-Aloud: Stepping into the Contraband Sump**
+> _"Dropping through the greased maintenance grate, the sterile hum of the 32 Chambers is swallowed by the steady, hollow drip of condensation echoing through flooded iron conduits. Rust-stained bulkheads press in on either side of a narrow catwalk lit by flickering, jury-rigged weave-lamps. The air is cold and claustrophobic, smelling of wet iron, burnt ozone, and stale ration-paste. To your left, a scarred convict-broker tests a stolen terminal decrypter against a sparking shackle-link; to your right, a corrupt turnkey in a grease-stained tabard pockets a handful of coin and slides a vacuum breath-sac across a rusted barrel."_
+
 ---
 
 ## 🧭 Layout & Key Locations

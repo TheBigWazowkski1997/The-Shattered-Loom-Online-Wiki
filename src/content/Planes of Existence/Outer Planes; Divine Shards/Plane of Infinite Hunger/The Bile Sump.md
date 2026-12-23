@@ -32,6 +32,9 @@ In the subterranean drainage ducts where Fleshspire's digestive fluids empty int
 
 The air is warm, humid, and heavy with digestive vapor and acidic mist. Crystal phylacteries glow faintly along damp bone-and-stone walls while Chirurgeon Malis's rogue servitors clatter in their pens.
 
+### **Read-Aloud: Stepping into the Bile Sump**
+> _"Sliding out of the slick intestine-pipe into the drainage ducts below Fleshspire, you are met by a warm, humid blast of digestive vapor and stinging acidic mist. Faintly glowing crystal phylacteries line the damp bone-and-stone walls, casting a sickly amber sheen over puddles of runoff. In the center of the chamber, rogue servitors clatter restlessly inside iron pens while a hollow-eyed broker weighs a bottled life-spark on a brass scale and a drow poisoner decants thick, necrotic paste into blackened vials."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Bile Sump

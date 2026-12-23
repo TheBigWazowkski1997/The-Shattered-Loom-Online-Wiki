@@ -32,6 +32,9 @@ dg-publish: true
 
 Thick, stinging salt-mist drifts between obsidian pillars draped in iridescent shadow-silk. The air reeks of ozone, bitter tobacco, viper-musk, and roasted brimstone spices, while the roar of the River of Salt drowns out whispered soul-trade negotiations.
 
+### **Read-Aloud: Stepping into the Grand Bazaar**
+> _"Slipping past the smoky back room of The Gilded Scorpion, you step into a cavernous vault of salt-crusted obsidian where the distant, thunderous roar of the River of Salt vibrates through the soles of your boots. Thick, stinging brine-mist coils around towering pillars draped in iridescent shadow-silk, glowing faintly with the amber light of suspended oil lamps. The air reeks of ozone, bitter tobacco, viper-musk, and roasted brimstone spices. To your left, a hunched tiefling apothecary uncorks a steaming vial of emerald antitoxin; to your right, a sharp-eyed cambion in a salt-stained velvet coat—a live silver scorpion coiled around her wrist—bargains in hushed tones over a spool of frayed, luminous thread."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Bazaar

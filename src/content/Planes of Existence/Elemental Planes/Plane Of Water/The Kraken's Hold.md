@@ -31,6 +31,9 @@ dg-publish: true
 
 Bioluminescent anemones and glowing sea-serpent jars cast an eerie teal glow across rotting oak bulkheads and barnacle-encrusted brass. Below the waterline, the flooded ballast reeks of pufferfish toxin, sulfur, and ammonia, while the dry-dock pocket beneath the keel rings with roaring bilge pumps and sparking arc-welders.
 
+### **Read-Aloud: Stepping into the Kraken's Hold**
+> _"Stepping through the petrified coral gangway, you enter the cavernous, salt-crusted belly of a colossal ghost galleon. Bioluminescent anemones and glowing sea-serpent jars bathe the rotting oak bulkheads and barnacle-encrusted brass in an eerie, shifting teal light. Below the waterline, the flooded ballast sloshes heavily, thick with the sharp tang of pufferfish toxin, sulfur, and ammonia, while the dry-dock pocket beneath the keel rings with roaring bilge pumps and the hiss of sparking arc-welders. On the swaying catwalks, water genasi tariff-collectors eye newcomers beside privateers and alchemists haggling over lead-shielded cargo."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Kraken's Hold

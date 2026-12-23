@@ -32,6 +32,9 @@ Beneath the paved brass avenues and regulated smokestacks of Metallos lies **The
 
 Thick sulfur vapor condenses on iron pipes while deafening metal saws, hissing torches, and tuned-anvil rhythms echo through rust-colored chambers. Glowing violet and emerald anvils illuminate grease-slicked stairwells, oily canals, and roaring molten trenches.
 
+### **Read-Aloud: Stepping into the Slag Warrens**
+> _"As the sluice elevator clanks to a stop, the brass-polished order of Metallos gives way to a sweltering, iron-ribbed underworld. Thick sulfur vapor beads on sweating pipes overhead, while the rhythmic clang of tuned anvils and the shriek of metal saws echo through rust-stained drainage flues. Glowing violet and emerald coals cast jagged shadows across grease-slicked catwalks and an oily canal turned by a groaning waterwheel. To your left, a duergar metallurgist grinds the Consortium serial stamp off a stolen warforged breastplate in a shower of sparks; to your right, a hooded broker slides a lead-lined locker shut as the distant roar of the Smelting Pits shakes soot from the ceiling."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Under-Foundry

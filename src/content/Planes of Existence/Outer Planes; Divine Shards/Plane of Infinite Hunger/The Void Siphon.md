@@ -32,6 +32,9 @@ Hidden inside an abandoned water cistern on the underside of the main asteroid k
 
 The cistern is cold, echoing, and lit by swaying astral lanterns. Frost clings to the iron bulkheads, and the faint creak of tethered ghost-skiffs drifts through the airlock.
 
+### **Read-Aloud: Stepping into the Void Siphon**
+> _"Cycling through the keel cistern airlock, the biting chill of the void clings to your boots as frost-rimmed iron bulkheads groan around you. Swaying astral lanterns cast long, weightless shadows across stacked crates of plundered stellar cargo and serial-scrubbed ballistas. The air smells of ozone, stale recycled breath, and freezing brine. Near the pressurized bunks, a scarred corsair pries the Chainlord seal off a stolen strongbox while a drow apothecary seals frost-blue vacuum extracts into thick-walled glass."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Void Siphon

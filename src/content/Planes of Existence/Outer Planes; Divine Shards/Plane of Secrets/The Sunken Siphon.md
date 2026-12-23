@@ -32,6 +32,9 @@ Beneath the radiant bridges and floating ruins of Veilscar lies **The Sunken Sip
 
 Damp limestone walls drip with condensation, while glowing glass memory-ampoules cast a pale, shifting luminescence over stagnant canal water. The air smells of vinegar, bitter almonds, wet stone, and ozone.
 
+### **Read-Aloud: Stepping into the Sunken Siphon**
+> _"Ducking beneath the rusted drainage grate, you descend into a flooded labyrinth of shattered aqueducts where stagnant canal water laps against slick limestone piers. The air is thick with the tang of vinegar, wet stone, and bitter almonds. Pale, shifting light radiates from racks of glowing glass memory-ampoules, painting ripples across the vaulted ceiling. At the canal's edge, a cloaked skiff-pilot poles silently past with a crate of unmarked scrolls, while a tiefling with sawn-smooth horns speaks through a silver funnel, haggling over a vial of stolen childhood."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Sunken Siphon

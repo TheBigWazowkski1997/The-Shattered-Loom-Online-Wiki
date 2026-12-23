@@ -32,6 +32,9 @@ Deep beneath the crystalline foundations of Althera Crossing, in the dark hollow
 
 The air is cool and damp with river mist, smelling of ozone, bitter herbs, and wet crystal. Shuttered lanterns cast warm pools of light against dark stone arches where escaped thralls speak in hushed, fiercely independent voices.
 
+### **Read-Aloud: Stepping into the Frayed Undercroft**
+> _"Descending through the river runoff culverts into the void hollows beneath Althera Crossing, the relentless psychic hum of the Stewards' chorus fades into blessed silence. The air is cool and damp with river mist, carrying the scent of ozone, bitter herbs, and wet crystal. Shuttered lanterns cast warm, defiant pools of light against dark stone arches. Beneath a vaulted alcove, a rogue kalashtar inks a telepathic-blocking tattoo onto an escaped thrall's neck, while an elderly gnome decants empathy-numbing toxins beside a rack of false concord badges."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Frayed Undercroft

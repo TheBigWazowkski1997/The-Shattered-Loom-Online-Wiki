@@ -31,6 +31,9 @@ dg-publish: true
 
 Thick, multi-colored planar mists pool along inverted rafters while static ozone crackles between copper grounding cables. Cargo crates with obliterated stamps float gently on tether-lines, illuminated by caged storm-wisps and shuttered brass lanterns. The air smells of ozone, Dreammist incense, and oiled skyship rigging.
 
+### **Read-Aloud: Stepping into the Slipstream Undercroft**
+> _"As you step off the maintenance catwalk, the wind-swept roar of Zephyros above softens into a low, hollow hum, and your boots grow weightless against the inverted rafters. Below—or rather, above—your head, a 3,000-foot abyss of swirling cloud-banks yawns open, broken only by swaying rope bridges and cargo crates bobbing lazily on hemp tether-lines. Caged storm-wisps crackle in the rafters, casting sharp blue-white flashes across hooded skyship privateers and exiled drow haggling in low voices. The air tastes of sharp static ozone, sweet Dreammist incense, and oiled rigging as a brass wind-chime rings softly from a nearby lookout post."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Undercroft

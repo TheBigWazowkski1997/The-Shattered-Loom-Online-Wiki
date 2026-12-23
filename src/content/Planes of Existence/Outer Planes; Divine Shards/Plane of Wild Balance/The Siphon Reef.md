@@ -32,6 +32,9 @@ Beneath the sunlit coral gardens and vibrant atolls of Tidehearth lies **The Sip
 
 The trench is lit by eerie amber bioluminescent aquariums and geothermal vent-glow. Pressurized air-pockets smell of iodine, rot, salt-beef, and bitter sea-salt.
 
+### **Read-Aloud: Stepping into the Siphon Reef**
+> _"Breaching the air curtain into the pressurized cavern, the crushing silence of the deep trench gives way to the low hiss of air-pumps and the bubbling rumble of geothermal vents. Eerie amber light from bioluminescent aquariums flickers across the ribs of a sunken dreadnought, while the air reeks of iodine, salt-beef, and rotting kelp. At a barnacle-crusted counter, a sahuagin renegade hacks the Coral Sovereign's stamp off a stolen harpoon, while a sea hag decants glowing blue-ringed kraken venom behind a curtain of hanging nets."_
+
 ---
 
 ## 🧭 Layout & Key Locations Inside the Siphon Reef
