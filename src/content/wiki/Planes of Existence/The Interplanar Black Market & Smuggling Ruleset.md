@@ -1,6 +1,6 @@
 ---
 title: "The Interplanar Black Market & Smuggling Ruleset"
-description: "Complete D&D 5e (2014 & 2024) master compendium for The Ledger of the Shadow Weft: contraband classification, 60 cargo manifests & 30 small-time pocket items, Custom Party Manifest Builder, full five-phase crew runs & 3-roll solo smuggling rules, blockade chases, serial-scrubbing, 3 subclasses, 6 spells, multi-planar heat, 7 expanded Shadow Bazaars with shops and taverns, Reef-Lock Vault delve, and drop-in heists."
+description: "Complete D&D 5e (2014 & 2024) master compendium for The Ledger of the Shadow Weft: contraband classification, 90 cargo manifests & 60 small-time pocket items, 32 team & 32 solo hiding options including Construct mods, Custom Party Manifest Builder, full five-phase crew runs & 3-roll solo smuggling rules, blockade chases, serial-scrubbing, 30 illicit relics, 30 chop-shop grafts, 3 subclasses, 6 spells, multi-planar heat, 7 expanded Shadow Bazaars with shops and taverns, Reef-Lock Vault delve, and drop-in heists."
 category: Custom Rules
 tags:
   - rules
@@ -24,7 +24,7 @@ dg-publish: true
 
 ---
 
-## 1. Cosmology, Hazard Classes & 60 Contraband Manifests
+## 1. Cosmology, Hazard Classes & 90 Contraband Manifests
 
 When **Telara’s Loom** fractured, sovereign authorities (**[[The Consortium of the Gilded Caliper]]**, the **Council of Chains** in [[Plane of Avarice The Gilded Eternity]], **Threadbearer Justiciars**, and Mammon’s bailiffs in [[The Nine Hells]]) locked down formal golden portals with tariffs and patent orthodoxy. Beneath those patrolled boulevards thrives **The Shadow Weft** (*The Under-Lattice*): seven clandestine bazaars exploiting **Three Axioms**:
 
@@ -41,7 +41,7 @@ When **Telara’s Loom** fractured, sovereign authorities (**[[The Consortium of
 | **III** | **High Contraband** | Soul bullion, Blood War shells, eldritch hides, forged treaties, drake pelts | Execution / Soul-Binding + 3 Heat | **6&times;–10&times;** | **DC 19** |
 | **IV** | **Cosmic Anathema** | Vorzath null-matter, raw Loom scraps, Far Realm parasites, Elder True Names | Multi-Planar Bounty + Eradication + 5 Heat | **15&times;–50&times;+** | **DC 22** |
 
-### Master Contraband Manifests (60 Items Across Classes I–IV)
+### Master Contraband Manifests (90 Items Across Classes I–IV)
 *Each entry occupies **1 Cargo Slot** (~250 lbs / 1 crate or compressed pelt bale unless noted otherwise) and pairs seamlessly with hunting pelts, hides, and organs harvested under Modules III & IV.*
 
 | # | Contraband Manifest (1 Slot) | Class | Origin → Buyer | Base Cost | Special Operational Hazard |
@@ -106,6 +106,36 @@ When **Telara’s Loom** fractured, sovereign authorities (**[[The Consortium of
 | 58 | **Unredacted Fiend True-Name Folio** | IV | Amnesia → Cold Wake | 4,800 gp | Archdevil hit-squads burn ports down to reclaim the page. |
 | 59 | **Chrono-Frozen Starlight Core** | IV | Shattered Law → Spire Rogue | 8,000 gp | Freezes crew initiative inside hold unless lead-screened. |
 | 60 | **Corrupted Dreamer Eye-Lens** | IV | Ziggurat Basin → Siphon Sump | 5,500 gp | Watches porters back; forces DC 16 Wis save daily (&minus;1d6 Luc). |
+| 61 | **Crated Autognome Brass Limbs** | I | Timberforge → Sunless Dock | 180 gp | Springs clatter loudly over cobbles (&minus;2 crew Stealth). |
+| 62 | **Unstamped Guardian Control Rings** | II | Metallos → Lock &amp; Shroud | 620 gp | Hums toward nearest Shield Guardian within 500 ft. |
+| 63 | **Smoked Owlbear Plumage Bales (6)** | I | Material → Feywild Tailors | 140 gp | Bulky fluff bursts loose if crate ropes snap. |
+| 64 | **Frozen Remorhaz Heat-Gland Casks** | II | Material → City of Brass | 580 gp | Thaws into 150&deg;F acid-oil if coolant brine leaks. |
+| 65 | **Tax-Dodged Mithral Rivet Barrels** | I | Metallos → Void-Side | 260 gp | Dense kegs; sinks light flatboats unless balanced midship. |
+| 66 | **Behir Lightning-Scale Hides (2)** | II | Storm Shards → Slag-Gutter | 720 gp | Discharges static arc (2d6 lightning) if iron hooks touch. |
+| 67 | **Pickled Aboleth Mucus Brine Vats** | II | Ry’leh → Ashen Filament | 680 gp | Leaks force DC 13 Con or temporary water-only breathing. |
+| 68 | **Bootleg Spelljammer Helm Lenses** | II | Sunless Dock → Crystalis | 880 gp | Refracts scrying beams; doubles Arcane Ping detection range. |
+| 69 | **Feywild Silver-Bark Sap Casks** | I | Feywild → Amnesia Vaults | 290 gp | Sweet resin lures blink hounds and dryad Wardens. |
+| 70 | **Clockwork Mule Piston Crates** | I | Metallos → Siphon Sump | 310 gp | Rhythmic residual ticking audible through thin bulkheads. |
+| 71 | **Shadow-Hound Sinew &amp; Hide Bales** | II | Shadowfell → Severed Spool | 540 gp | Fades to half-opacity at dusk; hard to count on dark decks. |
+| 72 | **Forbidden Planar Navigation Atlases** | II | Amnesia → Undercroft | 640 gp | Charts constantly redraw; inks bleed if exposed to sunlight. |
+| 73 | **Bulette Anchor-Plate Shells (2)** | I | Material → Minauros | 240 gp | 400 lb heavy slot (needs 2 bearers or crane winch). |
+| 74 | **Unlicensed Homunculus Glass Vats** | II | Slag-Gutter → Aurous Grasp | 790 gp | Fragile pyrex tubes; telepathic squeaks echo 60 ft on bumps. |
+| 75 | **Stolen Caliper Tariff Seals (Crate)** | II | Caliper → Cold Wake | 840 gp | Automatic Warrant (+2 Heat) if discovered by any Auditor. |
+| 76 | **Dormant Iron Golem Furnace-Hearts** | III | Forgeflame → Azzagrat | 1,950 gp | Radiates 300&deg;F heat unless quenched in Null-Aura Brine. |
+| 77 | **Roc Monsoon Wing-Feather Bales** | III | Storm Shards → Dis Courts | 1,150 gp | Summons stiff crosswinds on deck (&minus;2 Pilot steering checks). |
+| 78 | **Astral Dreadnought Eye-Shell Plates** | III | Deep Astral → Severed Spool | 2,300 gp | Projects 15-ft antimagic cone whenever lid shifts ajar. |
+| 79 | **Purple Worm Venom-Sac Carboys (4)** | III | Underdark → Cold Wake | 1,650 gp | Eat through iron staves in 6 hrs unless glass-lined. |
+| 80 | **Awakened Modron Logic-Conduits** | III | Mechanus → Slag-Gutter | 2,100 gp | Broadcasts geometric checksum pings tracked by Inevitables. |
+| 81 | **Shadow-Dragon Umbral Scale-Hides** | III | Shadowfell → Siphon Sump | 2,500 gp | Drains warmth; snuffs flames and freezes bilge pumps. |
+| 82 | **Bottled Phlogiston Spark-Canisters** | III | Deep Astral → Metallos | 1,450 gp | Open flame within 30 ft causes volatile 10d6 fire chain blast. |
+| 83 | **Memory-Molded Construct Face-Plates** | III | Amnesia → Lock &amp; Shroud | 1,700 gp | Shift expressions every midnight; terrifies superstitious sailors. |
+| 84 | **Couatl Sun-Plume Sanctum Relics** | III | Celestia → Azzagrat | 2,800 gp | Angelic aura alerts fiends and Celestials within 300 ft. |
+| 85 | **Hydra Regenerative Marrow Kegs** | III | Material → Stitch-Ripper | 1,550 gp | Spills knit severed rats and barnacles into two-headed pests. |
+| 86 | **Fractured Inevitable Brass Chassis** | IV | Mechanus → Unravelers | 6,000 gp | Lawful constructs immediately turn Hostile within 120 ft. |
+| 87 | **Unbound Phoenix Rebirth Ashes** | IV | Everblaze → High Archons | 5,800 gp | Resurrects ash-sparks daily; requires Lead-Silk Urn. |
+| 88 | **Tarrasque Shed Carapace Shards** | IV | Material → Dis War-Vault | 9,200 gp | Reflects line spells randomly back toward helm crew. |
+| 89 | **Far-Realm Whispering Static Jars** | IV | Ziggurat → Silent Spire | 7,000 gp | Triggers DC 15 Wis save daily or crew mutters Deep Speech. |
+| 90 | **Living Chronal Paradox Seed-Vault** | IV | Shattered Law → Siphon Sump | 8,500 gp | Ages wooden crates 10 years/day unless stasis-clamped. |
 
 ---
 
@@ -148,21 +178,87 @@ Smuggling momentum runs on two pooled party counters tracked across Phases 1–5
    * $$\text{Net Payout} = \Sigma(\text{Slot Base} \times \text{Class Mult} \times \text{Scarcity}) \times \text{Haggling Mod} - \text{Charter Split}$$
    * Add +1 per Renown rank &amp; leftover Preparation Edges (+2 each) to Haggling Persuasion vs. Fence Insight: Win 5+ (**1.2&times;**), Tie/Win &le;4 (**1.0&times;**), Lose &le;4 (**0.8&times;**), **Lose 5+ (Double-Cross / Fake Sludge / Ambush)**. Always run the **DC 15 Lead-Sludge Bite Test** before relinquishing Null-Aura keys!
 
+#### 32 Team Contraband Hiding Options (Caravan, Ship, Construct &amp; Arcane)
+Stack at most one Hull/Wagon/Construct compartment bonus with one disguise tarp per cargo bay.
+
+| # | Team Hiding Compartment | Cost / DC &amp; Capacity | Conceal Bonus &amp; Tell / Vulnerability |
+| :---: | :--- | :---: | :--- |
+| 01 | **False-Bottom Manure &amp; Salt Cart** | 60 gp &bull; 4 Slots | +2 Conceal &bull; Found only on full pitchfork probe. |
+| 02 | **Pickled Tripe Brine Kegs** | 45 gp &bull; 2 Slots/keg | +3 vs. Hounds &bull; Spoils inner goods if wax cracks. |
+| 03 | **Hollow Axle-Beam Chambers** | 120 gp &bull; 2 Light Slots | +4 Conceal &bull; Heavy load snaps axle on nat-1 Chase turn. |
+| 04 | **Split-Stave Vinegar Barrels** | 55 gp &bull; 1 Slot/barrel | +2 Conceal &bull; Spigot leaks if turned past half-cock. |
+| 05 | **Weighted Lead-Shot Ingot Cores** | 180 gp &bull; 2 Slots | +3 Conceal + blocks &le;2nd scry &bull; Sinks light skiffs. |
+| 06 | **Wax-Dipped Millstone Sacks** | 35 gp &bull; 3 Slots | +2 Conceal &bull; Flour bursts during melee aboard deck. |
+| 07 | **Twin-Wall Wardrobe &amp; Coffin** | 140 gp &bull; 4 Slots | +3 Conceal &bull; Echoes hollow on iron-pommel tap test. |
+| 08 | **Under-Saddle Mule Sling Rig** | 75 gp &bull; 1 Slot/mule | +2 Conceal &bull; Mule limps visibly over 150 lb pack. |
+| 09 | **Magnetic Inverted False-Keel** | 1,800 gp &bull; 16 Slots | +5 Conceal &bull; Magnet-wands ping underside at low tide. |
+| 10 | **Flooded Freshwater Ballast Tank** | 420 gp &bull; 6 Slots | +4 Conceal &bull; Needs Null-Aura seals; slow to drain. |
+| 11 | **Hollowed Mainmast Spar Core** | 680 gp &bull; 4 Light Slots | +4 Conceal &bull; Lowers mast HP by &minus;20 in storms. |
+| 12 | **Steaming Galley Coal-Bunker** | 160 gp &bull; 3 Slots | +3 vs. Hounds &bull; Chars paper or timber in 8 hrs. |
+| 13 | **Submerged Rudder Post Vault** | 540 gp &bull; 2 Slots | +4 Conceal &bull; Unreachable mid-sail without dive gear. |
+| 14 | **Disguised Foul-Bilge Corpse Bin** | 90 gp &bull; 2 Slots | +3 Conceal &bull; Demands quarantine writ at Spire docks. |
+| 15 | **False-Deck Chart Table Vault** | 220 gp &bull; 2 Light Slots | +3 Conceal &bull; First furniture checked by corsairs. |
+| 16 | **Lead-Silk Tethered Tow-Buoy** | 350 gp &bull; 4 Slots | +4 vs. Hull search &bull; Cable snaps on Zone 0 strike. |
+| 17 | **Golem Furnace-Belly Vault** *(Construct)* | 900 gp (DC 15) &bull; 4 Slots | +4 Conceal &bull; Fools hounds; overheats cargo &gt;110&deg;F. |
+| 18 | **Shield Guardian Sternum Bay** *(Construct)* | 1,100 gp (DC 16) &bull; 3 Slots | +5 Conceal &bull; Pings Transmutation unless Lead-lined. |
+| 19 | **Clockwork Mule Piston-Chest** *(Construct)* | 320 gp (DC 13) &bull; 2 Slots | +3 Conceal &bull; Faint rhythmic ticking in quiet halls. |
+| 20 | **Steel Defender Drop-Carapace** *(Construct)* | 250 gp (DC 14) &bull; 1 Slot | +3 Conceal &bull; Defender speed drops &minus;5 ft while full. |
+| 21 | **Clay Golem Kiln-Core Pouch** *(Construct)* | 480 gp (DC 14) &bull; 2 Slots | +4 Conceal &bull; Blocks scry; cracks on Thunder crits. |
+| 22 | **Animated Armor Ribcage Cradle** *(Construct)* | 380 gp (DC 14) &bull; 1 Slot | +3 Conceal &bull; Chest latch opens only on 90&deg; bolt twist. |
+| 23 | **Automaton Draft-Wagon Chassis** *(Construct)* | 750 gp (DC 15) &bull; 6 Slots | +4 Conceal &bull; Dribbles gear-oil when overburdened. |
+| 24 | **Colossus Ankle-Plate Hatch** *(Construct)* | 600 gp (DC 15) &bull; 2 Slots | +4 Conceal &bull; Road mud seals seam until wire-brushed. |
+| 25 | **Apparatus Bilge-Bladder Rig** *(Construct)* | 1,400 gp (DC 17) &bull; 4 Slots | +5 Conceal &bull; Air-tight underwater; pincers guard. |
+| 26 | **Homunculus &amp; Mephit Crate-Rig** *(Construct)* | 290 gp (DC 13) &bull; 1 Slot | +3 Conceal &bull; Disguised as noisy legal bird-coops. |
+| 27 | **Secret Chest Replica Harness** | 1,500 gp &bull; 12 cu. ft. | +6 Ethereal &bull; *Dispel Magic* dumps crate onto pier. |
+| 28 | **Lead-Lined Bag of Holding Sleeve** | 550 gp &bull; 4 Slots | +4 Conceal &bull; Tears if shoved into extradimensional sacks. |
+| 29 | **Portable Hole Under-Rug Vault** | 8,000 gp &bull; 8 Slots | +6 Conceal &bull; Exposed instantly if cabin rugs lifted. |
+| 30 | **Shrink-Item Figurine Tray** | 400 gp (3rd) &bull; 4 Slots | +4 Conceal &bull; Fire/Dispel pops full crates mid-customs. |
+| 31 | **Nystul’s Masked Reliquary Chest** | 300 gp + Spell &bull; 3 Slots | +4 vs. Clerics &bull; Temple guards ask to bless lid. |
+| 32 | **Phase-Spool Pocket Rift Harness** | 2,200 gp &bull; 6 Slots | +5 Conceal &bull; Emits +2 Arcane Ping unless Lead-draped. |
+
 ### Solo &amp; Small-Time Smuggling (Single-Character Rules)
 Full 5-phase operations require ships, Lead-Silk cargo bays, and a coordinated crew. When a single party member slips out during a tavern evening, camp watch, or downtime day to move pocket-sized wares without alerting the rest of the party, use the fast **3-Roll Solo Hustle**.
 
-#### Personal Hiding Slots (No Ship Needed)
-| Hiding Spot | Capacity &amp; Concealment | Vulnerability |
-| :--- | :--- | :--- |
-| **Hollow Boot Heel** | 1 Tiny parcel (&le;0.5 lb) &bull; +3 Conceal | Detected if boots removed |
-| **Sewn Cloak Hem** | 2 Micro parcels (&le;2 lbs) &bull; +2 Conceal | Pats down on physical frisk |
-| **Hollow Staff / Lute** | 2 Light parcels (&le;4 lbs) &bull; +2 Conceal | Rattles if dropped or struck |
-| **Breadloaf / Keglet** | 3 Parcels (&le;8 lbs) &bull; Fools hounds 1&times; | Spoils if pierced by pike |
+#### 32 Solo Hiding Options (Garments, Gear &amp; Construct Chassis Mods)
+| # | Solo Hiding Spot / Construct Mod | Cost &amp; Capacity | Conceal Bonus &amp; Tell / Vulnerability |
+| :---: | :--- | :---: | :--- |
+| 01 | **Hollow Boot Heel** | 15 gp &bull; 1 Tiny (&le;0.5 lb) | +3 Conceal &bull; Detected if boots removed at checkpoint. |
+| 02 | **Sewn Cloak Hem** | 10 gp &bull; 2 Micro (&le;2 lbs) | +2 Conceal &bull; Found during firm full-body pat-down. |
+| 03 | **Hollow Staff / Lute** | 35 gp &bull; 2 Light (&le;4 lbs) | +2 Conceal &bull; Rattles loudly if dropped or tapped. |
+| 04 | **Breadloaf / Keglet** | 5 gp &bull; 3 Parcels (&le;8 lbs) | Fools hounds 1&times; &bull; Ruins goods if pierced by pike. |
+| 05 | **False Scabbard Chape** | 25 gp &bull; 1 Slim (&le;1 lb) | +3 Conceal &bull; Sword blade stops 2 inches short of hilt. |
+| 06 | **Nested Scroll-Case Core** | 30 gp &bull; 1 Tiny (&le;0.5 lb) | +4 Conceal &bull; Fails if inspector unrolls outer vellum. |
+| 07 | **Suspended Alchemy Flask** | 45 gp &bull; 1 Vial (&le;0.5 lb) | +3 Conceal &bull; Faint glass clink if shaken by guard. |
+| 08 | **Brass Lantern Oil-Baffle** | 40 gp &bull; 1 Tiny (&le;1 lb) | +3 Conceal &bull; Wick smokes black if lit over 10 min. |
+| 09 | **Weighted Shield Boss Cavity** | 65 gp &bull; 2 Micro (&le;3 lbs) | +3 Conceal &bull; Shifts parry weight slightly if struck. |
+| 10 | **Hollow Crutch / Peg-Leg Shaft** | 50 gp &bull; 3 Light (&le;5 lbs) | +4 Conceal &bull; Guards skip frisk unless Petty Heat &ge;2. |
+| 11 | **Foul Fisherman’s Eel Basket** | 12 gp &bull; 3 Parcels (&le;8 lbs) | Fools hounds 1&times; &bull; Brine reek gives &minus;1 Persuasion. |
+| 12 | **Padded Wig &amp; Hat Crown Liner** | 20 gp &bull; 1 Tiny (&le;0.5 lb) | +2 Conceal &bull; Drops onto flagstones if hat knocked off. |
+| 13 | **Twin-Bottom Soap &amp; Salve Tin** | 18 gp &bull; 1 Micro (&le;1 lb) | +3 Conceal &bull; Wax seal melts inside hot forge wards. |
+| 14 | **Pack-Mastiff Saddle-Collar** | 30 gp &bull; 2 Micro (&le;2 lbs) | +2 Conceal &bull; Dog sneezes near Caliper smell-salts. |
+| 15 | **Raven / Owl Courier Tube** | 25 gp &bull; 1 Tiny (&le;0.5 lb) | +3 Conceal &bull; Gate archers shoot stray owls after curfew. |
+| 16 | **Wax-Plugged Money-Belt** | 40 gp &bull; 2 Tiny (&le;1 lb) | +3 Conceal &bull; Cutpurses target bulky waistbands first. |
+| 17 | **Recessed Chest-Plate Vault** *(Construct)* | 180 gp &bull; 2 Light (&le;4 lbs) | +4 Conceal &bull; Magnet wands click faintly on sternum. |
+| 18 | **Lead-Lined Core Cavity** *(Construct)* | 350 gp &bull; 2 Micro (&le;2 lbs) | +5 Conceal + blocks &le;3rd Divination &bull; Needs 1 hr tune. |
+| 19 | **Hollow Forearm Oil-Reservoir** *(Construct)* | 140 gp &bull; 2 Vials (&le;1 lb) | +4 Conceal &bull; Leaks mineral oil if arm takes crit hit. |
+| 20 | **False Battery-Cell Cylinder** *(Construct)* | 120 gp &bull; 1 Micro (&le;1.5 lb) | +4 Conceal &bull; Emits soft conjuration hum on scan. |
+| 21 | **Thigh-Piston Smuggler Sleeve** *(Construct)* | 160 gp &bull; 2 Light (&le;3 lbs) | +3 Conceal &bull; &minus;5 ft walking speed while heavy-packed. |
+| 22 | **Acoustic Dampening Gear-Grease** *(Construct)* | 75 gp &bull; Self Stealth Kit | +3 vs. Tremorsense/Hearing &bull; Washes off in Styx water. |
+| 23 | **Replaceable Optical Lens-Cap** *(Construct)* | 95 gp &bull; 1 Tiny (&le;0.2 lb) | +4 Conceal &bull; Inflicts &minus;1 Perception while jewel plugged. |
+| 24 | **Skull-Case Memory Cartridge** *(Construct)* | 220 gp &bull; 2 Slim (&le;0.5 lb) | +5 Conceal &bull; Garbles casual telepathy probes cleanly. |
+| 25 | **Detachable Heel-Spur Safe** *(Construct)* | 110 gp &bull; 1 Tiny (&le;0.5 lb) | +4 Conceal &bull; Pops open if kicked hard into stone stairs. |
+| 26 | **Steam-Vent Scrubber Baffle** *(Construct)* | 150 gp &bull; Scent Filter Mod | +4 vs. Hounds/Alchemists &bull; Clogs after 3 days soot. |
+| 27 | **Spring-Loaded Wrist Wand-Slide** *(Construct)* | 130 gp &bull; 1 Wand (&le;1 lb) | +4 Conceal &bull; Sleight check spots slight forearm plate. |
+| 28 | **Hollow Shield-Arm Buckler Plate** *(Construct)* | 190 gp &bull; 2 Parcels (&le;4 lbs) | +3 Conceal &bull; Rattles once Construct drops below 50% HP. |
+| 29 | **Clockwork Familiar Brass Belly** *(Construct)* | 175 gp &bull; 1 Micro (&le;2 lbs) | +4 Conceal &bull; Pet flies at half fly speed when loaded. |
+| 30 | **Articulated Spine-Plate Slot** *(Construct)* | 260 gp &bull; 2 Slim (&le;2 lbs) | +5 Conceal &bull; Requires an ally’s help to open back-latch. |
+| 31 | **Null-Aura Ceramic Knee-Bushing** *(Construct)* | 280 gp &bull; 1 Fragile (&le;1 lb) | +4 Conceal + Shockproof &bull; Breaks on 20+ falling dmg. |
+| 32 | **Sub-Dermal Living-Flesh Pocket** *(Biotech)* | 300 gp &bull; 1 Tiny (&le;0.5 lb) | +5 Conceal vs. Frisk &bull; DC 15 Medicine detects faint scar. |
 
 #### The Quick 3-Roll Solo Hustle
 1. **Roll 1 — Snag the Parcel:** Choose **Solo Speculation** (buy with personal coin for full resale) or **Street Runner** (0 gp outlay, paid flat **30%–50%** delivery fee). Roll *Investigation / Streetwise / Persuasion* (**DC 10** Petty, **DC 13** Restricted, **DC 15** Prohibited). Beat by 5+ = +2 bonus on Roll 2; Fail by 5+ = Crooked tip (&minus;2 on Roll 2).
-2. **Roll 2 — Slip the Ward Gate:** Roll *Stealth, Sleight of Hand, or Deception* vs. **Watch DC** (Alley Grate **11**, Toll Bridge **13**, Caliper Arch **15**, Threadbearer Gate **17**). Failing triggers one instant **Solo Bust Choice**: pay a *Pocket Bribe* (15–75 gp + DC 12 Persuasion), win an *Alley Dash* (2 of 3 checks vs. DC 13 Acrobatics/Stealth/Athletics), or *Dump &amp; Vanish* cleanly.
-3. **Roll 3 — Street Fence Drop:** Contested *Deception/Persuasion* vs. Fence *Insight (+3 to +5)*. Win = **100%–125%** street resale (see the 30-item catalog below); Lose = **&minus;20% cut** or owe an underworld favor!
+2. **Roll 2 — Slip the Ward Gate:** Roll *Stealth, Sleight of Hand, or Deception* vs. **Watch DC** (Alley Grate **11**, Toll Bridge **13**, Caliper Arch **15**, Threadbearer Gate **17**). Apply your chosen Solo Hiding Slot bonus. Failing triggers one instant **Solo Bust Choice**: pay a *Pocket Bribe* (15–75 gp + DC 12 Persuasion), win an *Alley Dash* (2 of 3 checks vs. DC 13 Acrobatics/Stealth/Athletics), or *Dump &amp; Vanish* cleanly.
+3. **Roll 3 — Street Fence Drop:** Contested *Deception/Persuasion* vs. Fence *Insight (+3 to +5)*. Win = **100%–125%** street resale (Items 01–60 below); Lose = **&minus;20% cut** or owe an underworld favor!
 
 #### Personal Petty Heat (Local District Track 0–3)
 Petty offenses shouldn’t summon Mechanus Maruts onto a sleeping adventuring party. Solo busts track **Petty Heat (0–3)** inside that *specific city ward only*:
@@ -186,8 +282,8 @@ Petty offenses shouldn’t summon Mechanus Maruts onto a sleeping adventuring pa
 | 9 | **Wet Cobble Slip:** Hollow lute/staff clatters down alley steps (+1 Petty Heat). |
 | 10 | **Double-Booked Dead Drop:** Rival runner reaches the hollow brick at dusk. |
 
-### 30 Small-Time Contraband Items (Pocket &amp; Boot Catalog)
-*Lightweight wares (0.2 to 4 lbs) scaled for solo downtime runs. A single runner may conceal up to **3 small-time parcels** per downtime hustle (up to **6** for a *Weft-Runner Rogue* or bearer of a *False-Bottom Astral Chest*), earning ~75–600 gp side profit cleanly between major crew contracts.*
+### 60 Small-Time Contraband Items (Pocket &amp; Boot Catalog)
+*Lightweight wares (0.2 to 4 lbs) scaled for solo downtime runs. A single runner may conceal up to **3 small-time parcels** per downtime hustle (up to **6** for a *Weft-Runner Rogue*, a Construct with chest/core mods, or bearer of a *False-Bottom Astral Chest*), earning ~75–600 gp side profit cleanly between major crew contracts.*
 
 #### Street Wares (Items 01–15)
 | # | Small-Time Contraband Item | Weight / Hide Slot | Wholesale &rarr; Street Sell | Detection Tell / Micro-Hazard |
@@ -227,11 +323,45 @@ Petty offenses shouldn’t summon Mechanus Maruts onto a sleeping adventuring pa
 | 29 | **Bottled Displacer Whisker-Oil (2 oz)** | 0.4 lb &bull; Lamp Flask | 180 gp &rarr; 420 gp (Void-Side) | Coats cloak hem (+1 Stealth 1 hr); refracts bright torchlight oddly. |
 | 30 | **Pinched Mind-Leech Stinger Tips (4)** | 0.3 lb &bull; Toothpick Box | 220 gp &rarr; 550 gp (Morwen / Jax) | Faint psychic hum; pricking finger inflicts &minus;1d4 Lucidity drain. |
 
+#### Construct Bits, Guild Scrap &amp; Forbidden Curios (Items 31–60)
+| # | Small-Time Contraband Item | Weight / Hide Slot | Wholesale &rarr; Street Sell | Detection Tell / Micro-Hazard |
+| :---: | :--- | :--- | :---: | :--- |
+| 31 | **Pinched Autognome Eye-Gears (4)** | 0.3 lb &bull; Lens-Cap Slot | 55 gp &rarr; 130 gp (Tinkers) | Reflects faint sapphire glints under bullseye lanterns. |
+| 32 | **Caliper Counterfeit Lead Washers (30)** | 1 lb &bull; Money-Belt | 40 gp &rarr; 95 gp (Frayed End) | Soft metal bends easily under an Auditor’s bite test. |
+| 33 | **Rust-Monster Antenna Oil (1 oz Vial)** | 0.3 lb &bull; Suspended Flask | 75 gp &rarr; 175 gp (Burglars) | Corrodes tin pocket-watches if vial threads weep. |
+| 34 | **Scrubbed Silvered Dagger Hilts (2)** | 1 lb &bull; Hollow Staff | 60 gp &rarr; 145 gp (Pit Arms) | Fresh file-grooves draw suspicion under magnifying glass. |
+| 35 | **Untaxed Goblin-Pepper Snuff (Tin)** | 0.5 lb &bull; Salve Tin | 25 gp &rarr; 60 gp (Dis Docks) | Unsealed whiff triggers DC 11 Con or loud coughing fits. |
+| 36 | **Feywild Sugar-Glass Shards (6)** | 0.4 lb &bull; Breadloaf | 65 gp &rarr; 155 gp (Apothecary) | Melts into pink syrup at 95&deg;F unless kept cooled. |
+| 37 | **Dried Stirge Venom Sacs (8)** | 0.5 lb &bull; Eel Basket | 50 gp &rarr; 120 gp (Alchemists) | Metallic blood odor lures wharf strays (+1 Hound PP). |
+| 38 | **Purloined Metallos Key-Blanks (5)** | 0.5 lb &bull; Scabbard Chape | 80 gp &rarr; 190 gp (Lock &amp; Shroud) | Numbered tangs match Consortium forge inventory logs. |
+| 39 | **Smuggled Mimic-Leather Bootlaces (3)** | 0.2 lb &bull; Sewn Cloak Hem | 70 gp &rarr; 165 gp (Burglars) | Grip boots tightly; wiggle softly when fed blood drops. |
+| 40 | **Bottled Modron Lubricant-Tallow (4 oz)** | 0.5 lb &bull; Forearm Tube | 60 gp &rarr; 140 gp (Slag-Gutter) | Smells unmistakably of Mechanus ozone on warm skin. |
+| 41 | **Hollowed Quartz Arcane Fuses (3)** | 0.3 lb &bull; Battery Cylinder | 90 gp &rarr; 210 gp (Siphon Tinkers) | Hums lightly if carried within 20 ft of active wards. |
+| 42 | **Forged Avarice Dock-Pass Ribbons (6)** | 0.2 lb &bull; Hat Crown Liner | 85 gp &rarr; 195 gp (Pier Runners) | Gilt thread tarnishes green after 5 days in salt fog. |
+| 43 | **Powdered Medusa Chalk-Dust (2 oz)** | 0.4 lb &bull; Heel-Spur Safe | 95 gp &rarr; 225 gp (Chop-Shops) | Turns spilled rainwater stiff grey mud instantly. |
+| 44 | **Fire-Beetle Biolume Glands (4)** | 0.5 lb &bull; Oil-Baffle | 45 gp &rarr; 105 gp (Night Divers) | Emits amber pulse every 10 seconds inside thin pouches. |
+| 45 | **Stamped Blank Warforged Dog-Tags (10)** | 0.5 lb &bull; Chest-Plate Vault | 105 gp &rarr; 245 gp (Timberforge) | Clinks loudly during Alley Dash tumbles without wool wrap. |
+| 46 | **Siphoned Memory-Wax Earplugs (Pr)** | 0.2 lb &bull; Skull-Case Slot | 115 gp &rarr; 270 gp (Amnesia) | Wearer forgets loud noises heard in the past minute. |
+| 47 | **Githyanki Boot-Knife Whetstone** | 0.5 lb &bull; Crutch Shaft | 110 gp &rarr; 260 gp (Astral) | Silvered dust sparkles faintly along dull blade edges. |
+| 48 | **Compressed Stygian Fog-Beads (3)** | 0.3 lb &bull; Knee-Bushing | 135 gp &rarr; 320 gp (Heist Crew) | Crush to cast 10-ft fog; leaks chill mist if damp. |
+| 49 | **Contraband Fey Song-Cricket Cage** | 1 lb &bull; Brass Belly | 90 gp &rarr; 215 gp (High Salons) | Chirps angelic harmony whenever anyone lies nearby. |
+| 50 | **Unbound Homunculus Spark-Filament** | 0.2 lb &bull; Battery Cylinder | 150 gp &rarr; 355 gp (Riggers) | Zaps bare fingers (1 lightning) unless rubber-sheathed. |
+| 51 | **Micro-Sliver of Abyssal Cold Iron** | 0.5 lb &bull; Shield Boss | 125 gp &rarr; 295 gp (Fey Exiles) | Fey creatures within 15 ft flinch instinctively on sight. |
+| 52 | **Bootleg Chronometer Balance-Springs (2)** | 0.2 lb &bull; Lens-Cap Slot | 165 gp &rarr; 390 gp (Void-Side) | Ticks out of sync with true city clocktowers nearby. |
+| 53 | **Illicit Threadbearer Cypher Lens** | 0.3 lb &bull; Scroll-Case Core | 190 gp &rarr; 450 gp (Spies) | Exposes invisible ink; pings Divination DC 14. |
+| 54 | **Whispering Skull-Tooth Dominoes (Set)** | 0.6 lb &bull; Wig Liner | 120 gp &rarr; 280 gp (Spindle Ring) | Pieces tap themselves softly when tossed near undeath. |
+| 55 | **Scentless Shadow-Pelt Glove Liners** | 0.3 lb &bull; Sub-Dermal Slot | 175 gp &rarr; 410 gp (Pickpockets) | +1 Sleight of Hand; leaves frost prints on warm brass. |
+| 56 | **Smuggled Hellfire Brimstone Matches (12)** | 0.2 lb &bull; Wrist Wand-Slide | 85 gp &rarr; 200 gp (Avernus) | Ignite underwater! Sulfur tang alerts hounds within 20 ft. |
+| 57 | **Null-Aura Waxed Letter-Tubes (4)** | 0.4 lb &bull; Spine-Plate Slot | 145 gp &rarr; 340 gp (Brokers) | Blocks 1st-lvl scry on notes; empty weight arouses doubts. |
+| 58 | **Chop-Shop Nerve-Stitch Gold Spools (2)** | 0.4 lb &bull; Lead Core Cavity | 210 gp &rarr; 490 gp (Varkus) | Twitches subtly near open wounds or healing magic. |
+| 59 | **Aboleth Mucus Breathing-Lozenge (3)** | 0.2 lb &bull; Heel-Spur Safe | 130 gp &rarr; 305 gp (Ry’leh Divers) | Blue tongue stain persists 24 hours after dissolving. |
+| 60 | **Unmarked Weft-Syndicate Signet Coin** | 0.2 lb &bull; Boot Heel | 240 gp &rarr; 580 gp (Kingpins) | Passes dead-drop locks; execution warrant if Calipered. |
+
 ---
 
 ## 4. Apparatuses, Serial-Scrubbing & Illicit Spelljammer Mods
 
-See the full catalog, serial-grinding rules (Vitriol Stripping + Necrotic Quench vs. **DC 13–22** tracking marks), Void/Infernal Tempering, Chop-Shop Grafts, Apothecary Poisons, and all 8 Illegal Spelljammer Stealth Hull Upgrades in **[[Magic/Shadow Weft Contraband Gear & Illicit Relics|Shadow Weft Contraband Gear & Illicit Relics]]**.
+See the full catalog, serial-grinding rules (Vitriol Stripping + Necrotic Quench vs. **DC 13–22** tracking marks), Void/Infernal Tempering, **30 Illicit Relics**, **30 Chop-Shop Grafts & Construct Augmentations**, Apothecary Poisons, and all 8 Illegal Spelljammer Stealth Hull Upgrades in **[[Magic/Shadow Weft Contraband Gear & Illicit Relics|Shadow Weft Contraband Gear & Illicit Relics]]**.
 
 ---
 
