@@ -1,6 +1,6 @@
 ---
 title: "The Interplanar Black Market & Smuggling Ruleset"
-description: "Complete D&D 5e (2014 & 2024) master compendium for The Ledger of the Shadow Weft: contraband classification, 90 cargo manifests & 60 small-time pocket items, 32 team & 32 solo hiding options including Construct mods, Custom Party Manifest Builder, full five-phase crew runs & 3-roll solo smuggling rules, blockade chases, serial-scrubbing, 30 illicit relics, 30 chop-shop grafts, 3 subclasses, 6 spells, multi-planar heat, 7 expanded Shadow Bazaars with shops and taverns, Reef-Lock Vault delve, and drop-in heists."
+description: "Complete D&D 5e (2014 & 2024) master compendium & step-by-step run guide for The Ledger of the Shadow Weft: contraband classification, 90 cargo manifests & 60 small-time pocket items, 32 team & 32 solo hiding options (including Construct mods), Custom Party Manifest Builder, Planar Shock & laundering tables, complete 5-phase team & 3-roll solo step-by-step guides, 6-round blockade chases, serial-scrubbing DCs, 30 relics & 30 chop-shop grafts, 3 subclasses, 6 spells, multi-planar heat, 7 expanded Shadow Bazaars, 1d20 complications, Reef-Lock Vault delve, and drop-in heists."
 category: Custom Rules
 tags:
   - rules
@@ -148,35 +148,84 @@ Savvy parties speculate on hungry planar markets by assembling their own custom 
 4. **Resolve Mixed Hazard Holds:** Customs penalties and Heat spikes follow the **highest Hazard Class** found inside the bay. Compartmentalizing inside individual *Lead-Silk Bags* or *Null-Aura Casks* isolates rolls; loose unsealed crates share the **lowest** Phase 2 stabilization roll!
 5. **Budget Operating Gear:** Tally containment upfront (1 *Null-Aura Cask* per volatile Class III/IV pod; 1 jar *Scent-Baffle Paste* per 4 pelt/meat slots). Example 4-slot self-funded run (2&times; Winter-Wolf Pelts [320 gp] + 1&times; Displacer Pelts [650 gp] + 1&times; Void-Panther Pelts [900 gp] + 238 gp gear = 2,108 gp outlay → **8,235 gp gross / 6,127 gp net profit**!).
 
-### Module III & IV Salvage Crosswalk & Illicit Currencies
-Excess hides, pelts, and dissected Void organs harvested by **[[Factions/The Grand Guild of the Iron Spoor|Iron Spoor Hunters]]** ([[Custom Rules/The Interplanar Hunting, Harvesting & Trophy-Crafting Ruleset|Module III]]) and **[[Factions/The Order of the Severed Eye|Severed Eye Surgeons]]** ([[Custom Rules/The Eldritch Horror Hunting & Sanity-Harvesting Ruleset|Module IV]]) fence at **1.5&times;–50&times;** across the Shadow Weft, settling in **Unmarked Nexus Platinum (UNP)**, **Soul Bullion (500 gp/bar)**, **Iron Spoor Marks**, **Memory Bearer Vials (150–1,000 gp)**, or **Astral Diamonds (1,000 gp)**. Acid-washing royal gold in Slag-Gutter (5% fee, DC 14 Smith's) or quenching cursed bullion in Cold Wake brine (10% fee, DC 16 Arcana) strips tracking sigils—always bite-test Avarice bullion (**DC 15 Investigation**) against melt-to-lead counterfeits!
+### Planar Shock Physics &amp; Containment Failure (Table 1-4)
+Without a pressurized *Null-Aura Specimen Cask* or passing Phase 2 Stabilization checks, hostile destination physics degrade unshielded cargo within **1d4 rounds** of border transit:
+
+| Origin Plane | Destination Shard | Exposure Failure (1d4 Rounds After Transit) |
+| :--- | :--- | :--- |
+| **Elemental Fire / Brass** | **Plane of Water / Stygia** | Thermal shatter: brittle metal fractures; market value drops 50% (DC 15 Con or 3d6 cold/steam burst). |
+| **Abyss / Nine Hells** | **Radiant / Spire Ward** | Holy combustion: smokes violently and shrieks; deafens crew in 20 ft (DC 15 Con) &amp; triggers +2 Arcane Ping. |
+| **Shadowfell / Gloom** | **Feywild / Aurous Grasp** | Chromatic bleaching: necrotic magic neutralizes into inert gray dust unless wrapped in lead-greased velvet. |
+| **Vorzath / Far Realm** | **Any Ordered Plane** | Reality unknitting: eats 1 ft of hull/crate per round; touching exposed matter inflicts 2d10 force + &minus;1d6 Lucidity. |
+| **Plane of Memories** | **River Styx / Dis** | Mnemonic dissolution: bottled secrets evaporate on contact with Stygian mist; DC 16 Arcana check required to re-cork. |
+| **Limbo / Chaotic Drift** | **Shards of Shattered Law** | Axiomatic crystallization: volatile fluids freeze into dull lead bricks; loses all magical resonance permanently. |
+
+### Module III &amp; IV Salvage Crosswalk (Table 1-5) &amp; Illicit Currencies
+Excess hides, pelts, and dissected Void organs harvested by **[[Factions/The Grand Guild of the Iron Spoor|Iron Spoor Hunters]]** ([[Custom Rules/The Interplanar Hunting, Harvesting & Trophy-Crafting Ruleset|Module III]]) and **[[Factions/The Order of the Severed Eye|Severed Eye Surgeons]]** ([[Custom Rules/The Eldritch Horror Hunting & Sanity-Harvesting Ruleset|Module IV]]) fence at **1.5&times;–50&times;** across the Shadow Weft. *Malakor* and *Quick-Fingers Jax* pay **+25% above baseline** for pelts cured in *Quick-Flay Brine* or chilled glands:
+
+| Harvested Specimen (Modules III–IV) | Class | Concealment Requirement | Standard Guild Price | Shadow Weft Payout |
+| :--- | :---: | :--- | :--- | :--- |
+| **Manticore / Basilisk / Yeti Pelts &amp; Hides** | I–II | Planar Scent-Baffle Paste | 160–450 gp (Raw Bale) | 320–1,800 gp (Avarice/Brass) |
+| **Void-Panther Pelt / Leech-Pelt / Chuul Lens** | II–III | Lead-Silk Weft Bag | 450–700 gp (Trophy) | 2,100–4,200 gp (Void-Side) |
+| **Loom-Drake Pelt / Octopod Hide / Weft Core** | III | Resonant Muffling Blanket | 850–1,200 gp (Banned) | 5,100–7,200 gp (Sunless Dock) |
+| **Elder Mind-Leviathan Brain / Sleeper Organ** | III–IV | Null-Aura Specimen Cask | 1,800–2,500 gp (Bounty) | 12,000–25,000 gp (Aurous Grasp) |
+| **Sleeper Egg-Sac / Star-Spawn Mycelial Heart** | IV | Euclidean Containment Seal | Immediate Destruction Order | 35,000–50,000+ gp (Unravelers) |
+
+* **Accepted Shadow Weft Tenders:** **Unmarked Nexus Platinum (UNP)** (weightless up to 500 coins in Lead-Silk), **Unminted Soul Bullion (500 gp/bar)** (Class III if caught by Threadbearers), **Iron Spoor Marks (100 gp)** &amp; **Severed Chits (250 gp)**, **Memory Bearer Vials (150–1,000 gp)**, and **Astral Diamonds (1,000 gp)**.
+* **Escrow Dead-Drops &amp; Blind Splits:** Standard escrow brokers take **20%–30%** (50% if fronting Lead-Silk kits and getaway skiffs) using **Split-Key Copper Tallies** redeemed in *Stitch’s* or *The Silvered Pawn’s* vault once both halves lock together.
+
+#### Assay Laundering &amp; Scrubbing (Table 1-6)
+| Asset State | Wash Method &amp; Bazaar | Check / Cost | Time &amp; Outcome |
+| :--- | :--- | :--- | :--- |
+| **Stamped Royal Gold** | Acid-melt &amp; recast (Slag-Gutter) | 5% fee, DC 14 Smith's | 1 day; untraceable bullion. |
+| **Cursed Avarice Coin** | Stygian brine bath (Cold Wake) | 10% fee, DC 16 Arcana | 2 days; strips greed-curse. |
+| **Soul-Tainted Bullion** | Necrotic quench (Severed Spool) | 75 gp/bar, DC 17 Tools | 4 hrs; removes Mammon sigil. |
+| **Stolen Guild Relics** | Patent-grind &amp; re-enameled lacquer | 15% value, DC 18 Forgery | 3 days; passes Class I–II scan. |
+
+> **Warning — Counterfeit Avarice Lead-Sludge:** Low-tier fences in the Siphon Sump occasionally slip alchemically plated gold-froth bars that melt into gray lead sludge **1d4 hours** after leaving Avarice’s thermal aura. Always run a **DC 15 Investigation / Guild Artisan’s Tools** bite-test before relinquishing crate keys!
 
 ---
 
-## 3. The Five-Phase Smuggling Run (Edges, Compromises & Blockades)
+## 3. Step-by-Step Guide to Running a Complete Smuggling Run
 
-![[smuggler_ch2_blockade_skiff.jpg]]
+Use **Part A** when a crew or party runs a multi-slot caravan, flatboat, or Spelljammer operation across planes; use **Part B** when a single rogue or construct slips out for a fast downtime pocket hustle.
 
-### Preparation Edges & Operational Compromises
-Smuggling momentum runs on two pooled party counters tracked across Phases 1–5:
-* **Preparation Edges (0–5+ Pool):** Earned by beating Phase 1 DC by 5+ (**+1 Edge**), beating Phase 2 fronts by 5+ (**+1 Edge each**, max +2), completing Route B/D/E cleanly without Mishaps (**+1 Edge**), or pre-scrubbing serials with a *Master Rigging Case* (**+1 Edge**). Spend **1 Edge** anytime in Phases 3–5 to: add **+2** to a d20 check *after* rolling, discard 1 active Operational Compromise, reroll a failed Stage check, or negate +1 Heat on exit. Unspent Edges convert **1:1 into +1 bonuses** on Phase 5 Haggling!
-* **Operational Compromises (0–5 Strike Track):** Accumulated from Phase 1 skim failures 1–4 (**+1**), Undercover Stings 5+ (**+2**), failed Phase 2 checks (**+1**), Drift Mishaps (**+1**), or Chase Zone 0 hits (**+2**). At **1–2 Compromises**, the DM spends 1 to inflict **&minus;2** on a customs roll or spawn a Blink-Hound sweep; at **3–4 Compromises**, gain **+1 Heat** + a Rival Siphon ambush at Phase 5; at **5 Compromises**, checkpoint begins in **Automatic Lockdown** (Disadvantage on Stage 3 Interrogation & Bribe DCs +5).
+### Preparation Edges &amp; Operational Compromises (Pooled Party Trackers)
+Smuggling momentum runs on two pooled party counters tracked from Phase 1 through Phase 5:
+* **Preparation Edges (0–5+ Pool):** Spend **1 Edge** anytime during Phases 3–5 to: **Grease the Roll** (+2 to any Navigation, Chase, Customs, or Haggling d20 check *after* rolling), **Scrub a Compromise** (discard 1 active Operational Compromise), **Second Chance Bluff** (reroll a failed Stage 1–3 Customs or Sting check), or **Quiet Extraction** (negate +1 Heat gained on a messy dockside exit). Unspent Edges remaining after clearing Phase 4 convert **1:1 into +1 bonuses** on your final Phase 5 Haggling roll (or +2 if applied as full tactic aids per house agreement—check Table 2-8 below)!
+* **Operational Compromises (0–5 Strike Track):** Sloppy rolls don't instantly end an adventure off-screen—instead they stack friction:
+  * **At 1–2 Compromises:** The DM spends 1 Compromise during Phase 4 to impose **&minus;2** on a crew defense check OR spawn 1 Blink-Hound sweep on the pier.
+  * **At 3–4 Compromises:** Port word leaks ahead—gain **+1 Multi-Planar Heat** on arrival and 1 Rival Siphon squad awaits Phase 5 drop.
+  * **At 5 Compromises (Automatic Lockdown):** Destination checkpoint starts Phase 4 on High Alert (**Disadvantage** on Stage 3 Interrogation &amp; Bribe DCs **+5**).
 
-### The Five Sequential Operational Phases
-1. **Phase 1 — Procurement & Sting Escapes:** Lead face rolls Investigation, Deception, or Insight (**DC 10** Class I [1d4 hrs], **DC 15** II [1 day], **DC 20** III [1d3 days], **DC 25** IV [1 week]; *Thieves' Cant* or Renown 1+ grants Help Advantage). Failing by 5+ triggers an **Undercover Sting (+2 Compromises, +1 Heat)**—escape via *Snap-Bribe Hush* (DC 15 Persuasion + 15% gold), *Burn &amp; Scatter* (*Smoke Bomb* + DC 14 Athletics), or *Flip the Mole* (contested Intimidation vs. Insight to win +1 Edge!).
-2. **Phase 2 — Packing, Stacking &amp; 4-Round Leak Repair:** Assign up to three party specialists simultaneously (2 hrs prep):
-   * *Physical Concealment:* **Dexterity (Thieves’ Tools / Sleight of Hand)** sets **Passive Concealment DC** (stack at most 1 container bonus [+4 Astral Chest OR +5 False-Keel] + 1 tarp [+3 Chameleon Shroud]; *Master Rigging Case* adds Advantage).
-   * *Arcane Masking:* **Intelligence (Arcana)** / *Muffle Resonance* — 14+ blocks &le;2nd scans; 18+ fakes mundane aura 48 hrs; **22+** scrubs harmonic ping completely (+1 Edge).
-   * *Stabilization &amp; 4-Round Leak Escalation:* **Tinker’s Tools / Survival** vs. **DC 12 + (2 &times; Class)**. Failing adds +1 Compromise and starts a **4-Round Hold Leak** upon entering hostile air (Rd 1 warning hiss/frost → Rd 2 1d6 acid/burn spill → Rd 3 +4 Arcane Ping → Rd 4 Full Table 1-4 Planar Shock). Spending an Action + **DC 15 Tinker’s Tools** (or moving into a *Null-Aura Cask*) seals the leak for 24 hrs.
-3. **Phase 3 — Routes (A–E), Dark-Running &amp; 6-Round Blockade Chases:**
-   * **Route A (Toll-Gate, 1–4 hrs):** 100% Customs, 0% transit risk. **Route B (Shatterpoint, 6–12 hrs):** DC 16 Survival/Arcana, 0% Customs, fail 5+ = d12 Mishap. **Route C (Slipstream, 1d3 days):** DC 14 Vehicles (Space), 35% Cutter risk. **Route D (Stygian Bleed, 1d4 days):** DC 15 Con/Wis, 15% river patrol. **Route E (Void Dead-Drift, 2d4 days):** DC 18 Arcana/Stealth, 5% detection; crew seals inside bilge with cargo bolted inverted beneath the ship's **Gravity Plane**.
-   * *Sensor Ranges:* 1,200 ft Ping (DC 14; DC 19 w/ *Muffling Blankets*), 600 ft Searchlight (Disadv. w/ *Radar Tar*), 120 ft Vented-Deck Asteroid Masquerade (DC 17 Inv.). Assign Deck Battle Stations (*Pilot*, *Arcane Screener*, *Bilge Rigger*, *Gunner/Lookout*).
-   * *Blockade Chase Track (Zones 0–5, Start Zone 2):* 6-round simultaneous maneuvers (*Full Burn* +1 Zone [DC 15 Veh.], *Thread-Cut Dive* +2 Zones [DC 17 Arcana/Keystone], *Stygian Chaff*, *Decoy Ballast Drop*, *Kill-Lights*). Reaching **Zone 5** breaks lock; hitting **Zone 0** incurs Magnetic Clamps (AC 16, 40 HP to cut) and boarding!
-4. **Phase 4 — Three-Stage Scrutiny, Bribes &amp; Bailouts:**
-   * *Strikes (0–2):* Stage 1 Investigation vs. Passive Concealment DC → Stage 2 Ping vs. Arcana Masking (+2/Heat) → Stage 3 Insight vs. Deception (*Counterfeit Seals* +5, *Projector* Adv.). **0 Strikes** = Clean + Trusted Carrier (+10% speed). **1 Strike** = Bribe/Gambit window (**DC 13 + 2&times;Heat** Persuasion: 10% Nexus / 15% Avarice / Forgeflame patent / Dis chit; **Maruts reject all bribes +1 Heat**; *Harmonic Detuning* pulls guards `2d4 min`; *Stygian Silt Flash* erases 30 sec memory!). **2+ Strikes** = Bust—escape via *Bilge Jettison*, *Phase-Bypass Bolt*, or *Hostage Waybill Bluff + Keystone* (+1 Heat instead of capture!).
-5. **Phase 5 — Assay Audits &amp; Haggling Payout:**
-   * $$\text{Net Payout} = \Sigma(\text{Slot Base} \times \text{Class Mult} \times \text{Scarcity}) \times \text{Haggling Mod} - \text{Charter Split}$$
-   * Add +1 per Renown rank &amp; leftover Preparation Edges (+2 each) to Haggling Persuasion vs. Fence Insight: Win 5+ (**1.2&times;**), Tie/Win &le;4 (**1.0&times;**), Lose &le;4 (**0.8&times;**), **Lose 5+ (Double-Cross / Fake Sludge / Ambush)**. Always run the **DC 15 Lead-Sludge Bite Test** before relinquishing Null-Aura keys!
+| Table 2-1: Earning Preparation Edges | Edge Gain | | Table 2-2: Compromise Triggers | Strike Gain |
+| :--- | :---: | :---: | :--- | :---: |
+| Beat Phase 1 Broker check by 5+ (or Renown 2+) | **+1 Edge** | | Fail Phase 1 by 1–4 (skimmed contract / tailing spy) | **+1 Compromise** |
+| Beat any Phase 2 Security Front by 5+ (max +2) | **+1 Edge** each | | Fail Phase 1 by 5+ (Undercover Sting encountered) | **+2 Compromises** |
+| Complete Phase 3 Route B/D/E with zero Mishaps | **+1 Edge** | | Fail Phase 2 Physical or Arcane Masking check | **+1 Compromise** |
+| Pre-scrubbed serials &amp; used *Master Rigging Case* | **+1 Edge** | | Fail Phase 2 Stabilization (cargo leaks mid-flight) | **+1 Compromise** |
+| — | — | | Suffer a Phase 3 Drift Mishap or Chase Zone 0 | **+1–2 Compromises** |
+
+---
+
+### Part A: Complete Crew Smuggling Run (Step-by-Step Guide: Steps 1–5)
+
+#### Step 1 (Phase 1) — Choose Your Cargo, Funding &amp; Procure Suppliers
+1. **Select Cargo &amp; Budget Gear (Section 2):** Pick items from the **90 Master Contraband Manifests** (or harvested Modules III–IV trophies), verify your Carry/Vessel Slots, check highest Hazard Class liability, and buy containment (`1 Null-Aura Cask` per volatile Class III/IV slot, `1 Scent-Baffle Paste` per 4 pelt/flesh slots).
+2. **Choose Funding Model:** Pay full wholesale *Base Cost* upfront (**Self-Funded Arbitrage**, keeping **100%** gross payout) OR sign a **Syndicate Charter** with a **Split-Key Copper Tally** (**0 gp** upfront outlay, netting **50%–70%** post-sale profit via Stitch’s or Silvered Pawn’s escrow).
+3. **Roll Procurement:** Lead face rolls **Charisma (Investigation or Deception)** or **Wisdom (Insight)** (1 ally fluent in *Thieves' Cant* or holding **Renown 1+** grants Help Advantage):
+   * **Class I (DC 10, 1d4 hrs)** • **Class II (DC 15, 1 day)** • **Class III (DC 20, 1d3 days)** • **Class IV (DC 25, 1 week, requires Renown 3+ or Unraveler intro)**.
+4. **Resolve Table 2-3 Outcome:**
+   * **Beat DC by 5+:** Gain **+1 Edge**, plus 15% wholesale discount OR 1 free *Lead-Silk Weft Bag*.
+   * **Meet DC (0–4):** Clean Contract—exact tonnage loaded and passphrases verified.
+   * **Fail by 1–4:** Gain **+1 Compromise**; broker demands 20% refundable bond OR cuts deadline to 48 hrs.
+   * **Fail by 5+ (Undercover Sting — +2 Compromises, +1 Heat):** Resolve the warehouse trap via **Snap-Bribe Hush** (`DC 15 Persuasion + 15% gold`, reduces Compromise to +1), **Burn &amp; Scatter** (*Phase-Bypass Smoke Bomb* or *Stygian Silt Flash* + `DC 14 Athletics` to grab half the crates, `+1 Heat`), or **Flip the Mole** (contested *Intimidation vs. Insight* to steal checkpoint shift codes = **+1 Edge** for Phase 4!).
+
+#### Step 2 (Phase 2) — Rig Hiding Compartments, Masking &amp; Stabilization
+Assign up to three specialists simultaneously to finish packing in **2 hours** (cutting 6 hrs down so dockwardens miss loading lanterns). Beating any Front by **5+** awards **+1 Edge** (max **+2**):
+1. **Front 1 — Physical Concealment &amp; Picking a Team Hiding Bay:** Select compartments from the **32 Team Hiding Options** table below (stacking at most 1 container/hull mod + 1 disguise tarp such as *Chameleon Shroud* `+3`; *Master Rigging Case* grants Advantage). Roll **Dexterity (Thieves’ Tools / Sleight of Hand)** or **Carpenter’s Tools** + compartment bonus to lock your **Passive Concealment DC** (minimum equal to cargo's Table 1-1 Base DC unless sabotaged).
+2. **Front 2 — Arcane &amp; Divination Masking:** Roll **Intelligence (Arcana)**, cast *Nystul’s Magic Aura / Muffle Resonance*, or pack inside *Lead-Silk Weft Bags*: **14+** blocks *Detect Magic* &amp; divinations &le;2nd level (&le;4th in Lead-Silk); **18+** spoofs mundane preservation aura for 48 hrs; **22+** scrubs all Harmonic Residual against Caliper beacons (**+1 Edge**).
+3. **Front 3 — Environmental Stabilization &amp; 4-Round Leak Repair:** Roll **Tinker’s Tools / Alchemist’s Supplies / Survival** vs. **DC 12 + (2 &times; Hazard Class)**. Failing adds **+1 Compromise** and triggers a **4-Round Containment Leak** upon entering hostile planar air (*Rd 1:* warning hiss/frost alerts handlers → *Rd 2:* 1d6 elemental/acid damage → *Rd 3:* +4 Beacon Ping to patrols → *Rd 4:* Full Table 1-4 Planar Shock failure, ruining 50% value or rupturing!). Spending an Action + **DC 15 Tinker’s Tools** (or moving leaky cargo into a spare *Null-Aura Cask*) seals the leak for 24 hrs.
 
 #### 32 Team Contraband Hiding Options (Caravan, Ship, Construct &amp; Arcane)
 Stack at most one Hull/Wagon/Construct compartment bonus with one disguise tarp per cargo bay.
@@ -216,8 +265,68 @@ Stack at most one Hull/Wagon/Construct compartment bonus with one disguise tarp 
 | 31 | **Nystul’s Masked Reliquary Chest** | 300 gp + Spell &bull; 3 Slots | +4 vs. Clerics &bull; Temple guards ask to bless lid. |
 | 32 | **Phase-Spool Pocket Rift Harness** | 2,200 gp &bull; 6 Slots | +5 Conceal &bull; Emits +2 Arcane Ping unless Lead-draped. |
 
-### Solo &amp; Small-Time Smuggling (Single-Character Rules)
-Full 5-phase operations require ships, Lead-Silk cargo bays, and a coordinated crew. When a single party member slips out during a tavern evening, camp watch, or downtime day to move pocket-sized wares without alerting the rest of the party, use the fast **3-Roll Solo Hustle**.
+#### Step 3 (Phase 3) — Pick a Route, Run Dark, Survive Drift Mishaps &amp; Blockade Chases
+1. **Select Your Interplanar Route (Table 2-4):** Weigh shelf-life timers (72-hr *Gloom-Weft* tears, 7-day hungry *Dream-Leeches*, 48-hr *Counterfeit Seals*) against customs scrutiny. Passing Route B, D, or E cleanly with zero Mishaps earns **+1 Preparation Edge**!
+
+| Route Type | Navigation Check &amp; Transit Time | Customs Risk | Operational Hazards &amp; Edge Bonus |
+| :--- | :--- | :---: | :--- |
+| **A. Toll-Gate** | None &bull; **1–4 hours** | **100%** | Zero travel peril; guaranteed Phase 4 Scrutiny. |
+| **B. Shatterpoint** | DC 16 Survival/Arcana &bull; **6–12 hrs** | **0%** | Frayed rifts; fail by 5+ = d12 Mishap. Clean pass = **+1 Edge**. |
+| **C. Slipstream** | DC 14 Vehicles (Space) &bull; **1d3 days** | **35%** | Astral wind lane; hunted by Cutters &amp; Githyanki raiders. |
+| **D. Stygian Bleed** | DC 15 Con or Wis &bull; **1d4 days** | **15%** | Memory spray, soul-larvae swirls, Merrenoloth pilots. Clean = **+1 Edge**. |
+| **E. Void Dead-Drift** | DC 18 Arcana/Stealth &bull; **2d4 days** | **5%** | Zero engine heat; breathes bottled air. Clean pass = **+1 Edge**. |
+
+2. **Running Dark Through Patrol Sensor Bands &amp; Gravity-Plane Rigging:**
+   * *1,200 ft (Harmonic Ping):* Sweeps engine frequencies (**DC 14**; wrapping helm in *Resonant Muffling Blankets* + passing Stealth raises detection to **DC 19**).
+   * *600 ft (Searchlight Arc):* *Radar-Dampening Tar* imposes **Disadvantage** on visual lookouts.
+   * *120 ft (Vented-Deck Masquerade):* Extinguishing lanterns and sealing crew inside gravity-plane bilges masks the vessel as dead rock (**DC 17 Investigation**). Crates bolted inverted beneath a Spelljammer's keel require a **DC 14 Vehicles** check or snap a strap (crew has **1d4 rounds** to harpoon them back!).
+   * *Assign Deck Crew Battle Stations:* **Helmsman** (*Vehicles/Arcana*, steers Pursuit Zones &amp; evades reefs), **Arcane Screener** (*Arcana/Dispel*, +2 stealth AC or illusion chaff), **Bilge Rigger** (*Tinker/Sleight*, +2d8 temp hull HP &amp; Smokescreen/Decoy levers), **Crow’s-Nest / Gunner** (*Perception/Ranged*, grants Adv. to Pilot or fires harpoons).
+3. **If Navigation Fails by 5+ — Roll Table 2-5: Planar Drift Mishaps (1d12):** *(Each adds +1 Compromise unless prevented)*
+   * **1. Harmonic Inversion Vortex:** Gravity flips; 4d10 force hull dmg, +1d4 days transit.
+   * **2. Stygian Memory Spray:** Crew passes DC 15 Wis save or forgets drop passphrases.
+   * **3. Calcified Ether-Reef:** Tactical speed halved until 4 hrs carpentry repairs.
+   * **4. Temporal Desynchronization:** Arrive 1d6 days early/late; buyer dock window shifts.
+   * **5. Githyanki Raider Skiff:** Immediate combat vs. Raider Skiff.
+   * **6. Planar Condensation Storm:** Cargo sweats acid/sparks; DC 14 Dex or 3d6 dmg.
+   * **7. The Screaming Veil:** Casters lose highest spell slot on failed DC 15 Wis save.
+   * **8. False Destination Drift:** Emerge at wrong shard (e.g., Shadowfell instead of Avarice).
+   * **9. Cargo Anchor Fracture:** 1 crate ruptures, triggering Table 1-4 Planar Shock.
+   * **10. The Inevitable’s Beacon:** Broadcasts ship coordinates (**+2 Multi-Planar Heat**).
+   * **11. Soul-Larva Swell:** Latches onto hull; &minus;20 ft speed until scraped clean.
+   * **12. Rival Distress Decoy:** Lures vessel into Gilded Siphon ambush inside dead fog.
+4. **If Spotted by Cutters — Resolve the 6-Round Blockade Chase (Zones 0–5):**
+   * Start at **Zone 2**. Both Smuggler Crew and Pursuer secretly pick one *Ship Maneuver* per round (revealed simultaneously) across 6 rounds while gunners/casters support. Reaching **Zone 5** breaks lock (+0 Heat); hitting **Zone 0** lets Cutters fire Magnetic Boarding Clamps (**AC 16, 40 HP** to sever)!
+   * *Pursuer Counter-Actions:* **All-Ahead Intercept** (`DC 14 Vehicles`, +1 Zone closer), **Arcane Spotlight Lock** (`-2` stealth moves next rd), **Grappling Ram (Zone 0–1)** (`+7` vs Ship AC, `3d10` piercing + pull 1 Zone).
+   * *Table 2-6 Smuggler Chase Maneuvers:* **Full Burn** (`DC 15 Vehicles/Arcana` &rarr; **+1 Zone**, fail 5+ deals 2d6 fire), **Thread-Cut Dive** (`DC 17 Arcana` or spend *Keystone* &rarr; **+2 Zones**), **Vent Stygian Chaff** (1 Stern Vent charge &rarr; Pursuer rolls at **Disadvantage** next rd), **Decoy Ballast Drop** (dump 1 Class I/decoy crate &rarr; Corsairs pause, **+1 Zone free**; fails vs. Maruts), **Emergency Kill-Lights** (`DC 16 Group Stealth` at Zone 3+ &rarr; instant **+2 Zones** if Cutter fails Perception). At Zone 0 under heavy fire, trigger a *Pocket Shatterpoint Keystone* or *Shatterpoint Fold* to blink crew and coffers onto an asteroid dock!
+
+#### Step 4 (Phase 4) — Pass Three-Stage Customs Scrutiny, Bribes &amp; Bailouts
+1. **Run the Three-Stage Checkpoint Sweep:** Track inspection failures via **Strikes (0–2)**:
+   * *Stage 1 (Physical Sweep):* Lead Inspector rolls **Investigation** vs. your Phase 2 **Passive Concealment DC** (Compromises lower DC or allow re-checks).
+   * *Stage 2 (Arcane Ping):* Customs arcanist rolls *Detect Magic* / tuning-forks vs. your Phase 2 **Arcana Masking Result** (inspector gains **+2 per Heat tier**).
+   * *Stage 3 (Interrogation &amp; Manifest Audit):* Inspector rolls **Insight** vs. Crew **Deception / Persuasion** (*Counterfeit Caliper Seal* +5; *Holographic Projector* Adv.).
+2. **Table 2-7 Inspector Archetypes to Prepare For:** **Consortium Calipers** (Tare-Rod +7 Inv; pack lead balance weights), **Coinbound Wardens** (Greed-Sense PP 16 bullion; use lead-greased eel cloth), **Threadbearer Wardens** (Harmonic Forks +4 Ping; cast *Muffle Resonance*), **Dis Tax-Reapers** (Hell Hounds +5 Perc; smear *Scent-Baffle Paste* 1 hr pre-dock), **Inevitable Auditors** (Truesight 60 ft, +9 Insight; **Immune to Bribes**—never bluff, use Route B/E or decoy hulls).
+3. **Resolve Strikes (0–2):**
+   * **0 Strikes:** Clean passage! **+0 Heat** + *Trusted Carrier* (+10% turnaround speed next visit).
+   * **1 Strike (Bribe / Gambit Window):** Offer a local bribe with **DC 13 + (Heat &times; 2) Persuasion** (Nexus: 10% UNP / Spire-Lord secret; Avarice: 15% Unmarked Gold; Forgeflame: alloy shard / 300 gp orphan donation to Jaxen / rival blueprint; Dis/Styx: Soul-Debt Chit / Blood War lead; **Lawful/Marut: Zero Bribes—triggers +1 Heat &amp; combat!**) OR play a **Tactical Checkpoint Gambit**: *Paperwork Forgery* (pre-crafted `DC 16 Dex` seal = Adv. Stage 3), *Harmonic Detuning* (`DC 15 Arcana/Sleight` pulls `1d4` guards away for `2d4 min`; spotted = +1 Compromise), or *Stygian Silt Flash* (Reaction `20 ft`, `DC 14 Con` or blinded 1 rd &amp; **forgets last 30 seconds**).
+   * **2+ Strikes (Bust — Choose Combat or Bailout):** Limit Heat to **+1** (instead of full Class III/IV penalty) via **Detachable Bilge Jettison** (dump decoy crates while sprinting), **Phase-Bypass Bolt** (*Phase-Bypass Smoke Bomb* through 2 ft stone/steel), or **Hostage Waybill Bluff + Pocket Shatterpoint Keystone** (`500 ft` fold into neutral alleys).
+
+#### Step 5 (Phase 5) — Assay Audits, Haggling Settlement &amp; Heat Cool-Off
+1. **Run Defensive Assay Checks First:** Execute a **DC 15 Investigation / Smith’s Tools Bite-Test** on Avarice bullion before handing over *Null-Aura Cask* keys (rig casks with a dead-man hostage latch so smashing ruins cargo).
+2. **Calculate Payout &amp; Roll Haggling (Table 2-8):**
+   * $$\text{Net Payout} = \Sigma(\text{Slot Base} \times \text{Class Mult} \times \text{Scarcity}) \times \text{Haggling Mod} - \text{Charter Split}$$
+   * Add **+1 per Syndicate Renown Rank** and convert leftover **Preparation Edges (+1 or +2 each per tactic agreed)** onto your **Persuasion vs. Fence Insight** check: **Win by 5+** = **1.2&times; (+20% bonus, +1 Renown)**; **Tie / Win &le;4** = **1.0&times; (clean UNP payout)**; **Lose 1–4** = **0.8&times; (&minus;20% haircut)**; **Lose 5+** = **Double-Cross (Fake Lead-Sludge / Siphon Ambush — drag their signet back to Stitch or Vespera!)**.
+3. **Post-Run Housekeeping:** Spend profits on **Serial-Scrubbing**, **Ship Mods**, **Chop-Shop Grafts**, or **Heat Cool-Offs** (Section 6) before plotting your next Charter!
+
+---
+
+### Part B: Solo &amp; Small-Time Smuggling (Step-by-Step Guide for One Character)
+Full 5-phase operations require ships, Lead-Silk cargo bays, and a coordinated crew. When a single party member slips out during a tavern evening, camp watch, or downtime day to move pocket-sized wares without alerting the rest of the party, follow these 5 fast steps:
+
+1. **Step 1 — Pick Parcels &amp; Personal Hiding Slots:** Select up to **3 small-time parcels** (`Items 01–60` below; up to **6 parcels** for a *Weft-Runner Rogue*, a Construct with chest/core mods, or bearer of a *False-Bottom Astral Chest*), and stow each inside one of the **32 Solo Hiding Options** (including Construct/Prosthetic mods).
+2. **Step 2 — Roll 1 (Snag the Parcel):** Choose **Solo Speculation** (buy with personal coin for full resale) or **Street Runner** (0 gp outlay, paid flat **30%–50%** delivery fee). Roll *Investigation / Streetwise / Persuasion* (**DC 10** Petty, **DC 13** Restricted, **DC 15** Prohibited). Beat by 5+ = +2 bonus on Roll 2; Fail by 5+ = Crooked tip (&minus;2 on Roll 2).
+3. **Step 3 — Roll 2 (Slip the Ward Gate):** Roll *Stealth, Sleight of Hand, or Deception* + your chosen Solo Hiding Slot bonus vs. **Watch DC** (Alley Grate **11**, Toll Bridge **13**, Caliper Arch **15**, Threadbearer Gate **17**). Failing triggers one instant **Solo Bust Choice**: pay a *Pocket Bribe* (15–75 gp + DC 12 Persuasion), win an *Alley Dash* (2 of 3 checks vs. DC 13 Acrobatics/Stealth/Athletics), or *Dump &amp; Vanish* cleanly.
+4. **Step 4 — Roll 3 (Street Fence Drop):** Contested *Deception/Persuasion* vs. Fence *Insight (+3 to +5)*. Win = **100%–125%** street resale; Lose = **&minus;20% cut** or owe an underworld favor!
+5. **Step 5 — Manage Personal Petty Heat (Local District Track 0–3):** Solo busts track **Petty Heat (0–3)** inside that *specific city ward only* (**0:** normal; **1:** Gate DCs +2; **2:** Informer tails—spend 1 night laying low or bribe 50 gp; **3:** Ward Warrant—a second capture converts into **+1 Party Multi-Planar Heat**!). Petty Heat cools **&minus;1 per 2 quiet downtime nights** elsewhere or a 150 gp clerk bribe.
 
 #### 32 Solo Hiding Options (Garments, Gear &amp; Construct Chassis Mods)
 | # | Solo Hiding Spot / Construct Mod | Cost &amp; Capacity | Conceal Bonus &amp; Tell / Vulnerability |
@@ -255,18 +364,7 @@ Full 5-phase operations require ships, Lead-Silk cargo bays, and a coordinated c
 | 31 | **Null-Aura Ceramic Knee-Bushing** *(Construct)* | 280 gp &bull; 1 Fragile (&le;1 lb) | +4 Conceal + Shockproof &bull; Breaks on 20+ falling dmg. |
 | 32 | **Sub-Dermal Living-Flesh Pocket** *(Biotech)* | 300 gp &bull; 1 Tiny (&le;0.5 lb) | +5 Conceal vs. Frisk &bull; DC 15 Medicine detects faint scar. |
 
-#### The Quick 3-Roll Solo Hustle
-1. **Roll 1 — Snag the Parcel:** Choose **Solo Speculation** (buy with personal coin for full resale) or **Street Runner** (0 gp outlay, paid flat **30%–50%** delivery fee). Roll *Investigation / Streetwise / Persuasion* (**DC 10** Petty, **DC 13** Restricted, **DC 15** Prohibited). Beat by 5+ = +2 bonus on Roll 2; Fail by 5+ = Crooked tip (&minus;2 on Roll 2).
-2. **Roll 2 — Slip the Ward Gate:** Roll *Stealth, Sleight of Hand, or Deception* vs. **Watch DC** (Alley Grate **11**, Toll Bridge **13**, Caliper Arch **15**, Threadbearer Gate **17**). Apply your chosen Solo Hiding Slot bonus. Failing triggers one instant **Solo Bust Choice**: pay a *Pocket Bribe* (15–75 gp + DC 12 Persuasion), win an *Alley Dash* (2 of 3 checks vs. DC 13 Acrobatics/Stealth/Athletics), or *Dump &amp; Vanish* cleanly.
-3. **Roll 3 — Street Fence Drop:** Contested *Deception/Persuasion* vs. Fence *Insight (+3 to +5)*. Win = **100%–125%** street resale (Items 01–60 below); Lose = **&minus;20% cut** or owe an underworld favor!
-
-#### Personal Petty Heat (Local District Track 0–3)
-Petty offenses shouldn’t summon Mechanus Maruts onto a sleeping adventuring party. Solo busts track **Petty Heat (0–3)** inside that *specific city ward only*:
-* **Petty 0 (Face in the Crowd):** Standard alley Watch DCs.
-* **Petty 1 (Known Mug):** Gate DCs in that district increase by **+2**.
-* **Petty 2 (Informer Tail):** Cutpurses or Watch spies tail your solo drops; spend 1 night laying low or bribe 50 gp to shake them.
-* **Petty 3 (Ward Warrant):** Cannot cross district toll arches un-disguised; a second capture converts into **+1 Party Multi-Planar Heat**!
-* **Cool Off:** Petty Heat drops **&minus;1 per 2 quiet downtime nights** in another ward or by slipping a Watch clerk 150 gp.
+<!-- Solo Hiding Slots table kept directly below as Step 1 reference -->
 
 #### Table 2-9: Solo Street Complications (1d10)
 | d10 | Solo Hustle Complication |
@@ -359,9 +457,19 @@ Petty offenses shouldn’t summon Mechanus Maruts onto a sleeping adventuring pa
 
 ---
 
-## 4. Apparatuses, Serial-Scrubbing & Illicit Spelljammer Mods
+## 4. Apparatuses, Serial-Scrubbing &amp; Illicit Spelljammer Mods
 
-See the full catalog, serial-grinding rules (Vitriol Stripping + Necrotic Quench vs. **DC 13–22** tracking marks), Void/Infernal Tempering, **30 Illicit Relics**, **30 Chop-Shop Grafts & Construct Augmentations**, Apothecary Poisons, and all 8 Illegal Spelljammer Stealth Hull Upgrades in **[[Magic/Shadow Weft Contraband Gear & Illicit Relics|Shadow Weft Contraband Gear & Illicit Relics]]**.
+### Serial-Scrubbing Workshop Rules (Table 3-2) &amp; Void Tempering (Table 3-3)
+Every branded blade from Metallos, crystal lens from Crystalis, or bar from the Council of Chains rings with microscopic maker’s chords under *Locate Object* or Caliper Audit Rods. **The Severed Spool** (*Kaelen*, 75 gp Common/Uncommon, 250 gp Rare, 600 gp Very Rare+) or proficient PCs (*Smith’s Tools* / *Arcana*, 50 gp acid reagents, 1 long rest) erase marks in three steps: **(1) Vitriol Stripping**, **(2) Necrotic Quench**, and **(3) Counterfeit Re-Stamping**.
+
+| Origin / Seal (Table 3-2) | Scrub DC | Time | Failure by 5+ | | Void / Infernal Tempering (Table 3-3) | Fee | Effect |
+| :--- | :---: | :---: | :--- | :---: | :--- | :---: | :--- |
+| Merchant Guild / House | **DC 13** | 2 hrs | Acid scars item (&minus;20% value) | | **Void Slag Quench** | 200 gp | Ignores radiant &amp; force res. 24 hrs |
+| Consortium Caliper Patent | **DC 16** | 4 hrs | Latent chime ping (**+1 Heat**) | | **Silent-Veneer Etching** | 350 gp | Zero metal ring; +2 Stealth drawn |
+| Threadbearer Reliquary | **DC 19** | 8 hrs | 3d8 radiant burst in 10 ft | | **Soul-Ash Inlay** | 600 gp | Perm: crits +1d6 nec &amp; block heal 1 rd |
+| Infernal / Marut Warranty | **DC 22** | 1 day | Alert Beacon to Avernus | | **False Provenance Lacquer** | 150 gp | Pings mundane brass (&le;2nd div.) |
+
+See the complete tables for all **13 Smuggling Apparatuses**, **30 Illicit Relics &amp; Contraband Magic Items**, **30 Chop-Shop Grafts &amp; Construct Augmentations**, **8 Apothecary Poisons**, and **8 Illegal Spelljammer Stealth Hull Upgrades** in **[[Magic/Shadow Weft Contraband Gear & Illicit Relics|Shadow Weft Contraband Gear & Illicit Relics]]**.
 
 ---
 
@@ -445,10 +553,37 @@ graph TD
 
 ---
 
-## 8. Mapped Delve, Regulators & Drop-In Heist Contracts
+## 8. Mapped Delve, Regulators, Master 1d20 Complications &amp; Heist Contracts
 
 * **4-Sector Mapped Dungeon Delve:** Explore **[[Planes of Existence/Outer Planes; Divine Shards/Plane of Avarice/The Siphon Sump & Reef-Lock Vaults|The Siphon Sump & Reef-Lock Vaults (Levels 6–10)]]** featuring 4 battle maps, Vault Lockdown Alerts 0–6, Sector 2 boiling aurum hazards, Sector 3 Escrow Burn (&minus;2 Heat), and Sector 4’s Dao Inquisitor vault showdown.
 * **Bestiary &amp; Ships:** Statblocks &amp; salvage yields for all Checkpoint Regulators, Inevitables, Corsairs, Living Cargo, and Smuggler Vessels live in **[[Custom Rules/Shadow Weft Regulators, Corsairs & Contraband Bestiary|Shadow Weft Regulators, Corsairs & Contraband Bestiary]]**.
+
+### Master Smuggling Complications Table (1d20)
+*Roll whenever a Phase 1–4 check fails by 5+, an Alert tier spikes, or a quiet transit watch needs sudden tension:*
+
+| d20 | Complication | Mechanical Emergency |
+| :---: | :--- | :--- |
+| 1 | **Harmonic Flare** | Portal flickers; DC 14 Dex save or slip into adjacent drift. |
+| 2 | **Stygian Leak** | Vial cracks; DC 15 Wis save or forget the last 24 hours. |
+| 3 | **Undercover Caliper Arbiter** | Port inspector tails crew silently to locate supplier den. |
+| 4 | **Greed-Taint Flare** | DC 15 Wis save or one bearer tries to pocket cargo gold. |
+| 5 | **Dimensional Blink-Hounds** | Patrol arrives with twin hounds (+8 Perc sniffing astral weave). |
+| 6 | **Toll Price Surge** | Crooked gatekeeper demands 3&times; bribe due to Marut flyover. |
+| 7 | **Vorzath Micro-Void** | Eats hull/decking; requires 30 radiant dmg to cauterize. |
+| 8 | **Counterfeit Payment** | Avarice gold-froth bullion melts to lead sludge after 1 hour. |
+| 9 | **Rival Cartel Hijack** | Three Gilded Siphon cutthroats ambush the drop pier. |
+| 10 | **The Screaming Soul** | Soul-larva shriek hits 120 dB alerting guards within 1,000 ft. |
+| 11 | **Harmonic Detune** | Teleport/conjuration magic suffers 50% misdirection for 1 hr. |
+| 12 | **Planar Quarantine** | Legal portals snap shut for 1d4 days over void-plague fears. |
+| 13 | **Expired Waybill Code** | Forged cipher is yesterday’s; instant DC 16 Deception bluff. |
+| 14 | **Collapsing Shatterpoint** | Rift narrows to razors; DC 16 Arcana w/ *Thread-Cutter’s Needle*. |
+| 15 | **The Sentient Cargo** | Awakened Soulcore begs for asylum and threatens to hail guards. |
+| 16 | **Githyanki Corsair Skiff** | Astral hunters spot running lights and fire grappling harpoons. |
+| 17 | **The Inevitable’s Shadow** | Marut patrol passes nearby—every checkpoint DC increases by +5. |
+| 18 | **Blood War Conscription** | Infernal press-gang demands 2 recruits unless bribed/bluffed. |
+| 19 | **Thermal Sweat** | Crate leaks acid/brimstone (DC 14 Dex or 3d6 dmg to handlers). |
+| 20 | **Double-Cross Auction** | Client hired two crews for the same drop—rivals wait with steel. |
+
 * **Four Drop-In Multi-Act Heists:**
   1. *Contract I (Lv 3–5): The Patent-Theft of Metallos* — Scrub stolen blueprints in Slag-Gutter and bluff/bribe **[[NPCs/Warden-Captain Jaxen Vance|Jaxen Vance]]** (2,400 gp UNP).
   2. *Contract II (Lv 5–8): The Stygian Soul-Bullion Run* — Run 3 soul bullion casks from Cold Wake to the Reef-Lock three-way standoff (`Battle_Map_Upper_Reef_Lock_Standoff.svg`, 4,500 gp net): ![[Battle_Map_Upper_Reef_Lock_Standoff.svg]]
