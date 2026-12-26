@@ -50,31 +50,28 @@ Hauling Class II–IV goods past **Consortium Caliper Wardens**, **Coinbound Enf
 * **06. Chronometer of Alternate Fates** *(Wondrous Item, Rare [Attune], 2,000 gp)*: 1/long rest, reroll any failed attack, saving throw, or ability check d20.
 * **07. Serrated Shard-Dagger** *(Weapon, Uncommon, 350 gp)*: Planar glass blade. Hit forces **DC 13 Con save** or target bleeds 1d4 necrotic damage at start of turns until treated (DC 12 Medicine).
 * **08. Caliper-Blinder Spectacles** *(Wondrous Item, Uncommon [Attune], 550 gp)*: Lead-latticed lenses see cleanly through 30 ft of fog, Stygian mist, and magical darkness (60 ft), granting Advantage on saves vs. illusions and gaze attacks.
-* **09. Lead-Veined Smuggler's Greatcoat** *(Wondrous Item, Rare [Attune], 2,400 gp)*: Grants +1 AC, Advantage on Stealth in dim/dark light, and shields up to 15 lbs of pockets from &le;4th-level divination scans.
-
-| # | Illicit Relic / Magic Item | Rarity &amp; Cost / Hub | 5e Mechanical Utility |
-| :---: | :--- | :--- | :--- |
-| 10 | **Thread-Hook Grapnel Pistol** | Uncommon &bull; 480 gp &bull; Sunless Dock | 60-ft silent tether bolt; Bonus Action pulls wearer without Opp. Attacks (3/short rest). |
-| 11 | **Null-Echo Crossbow (+1)** | Rare (Attune) &bull; 2,100 gp &bull; Spool | Silent bolts leave zero flash; attacking from Hidden keeps you hidden on a miss. |
-| 12 | **Keystone Decoy Signet** | Uncommon &bull; 380 gp &bull; Lock &amp; Shroud | 1/short rest stamps authentic-looking Caliper or Avarice seal for 1 hr (+4 Deception). |
-| 13 | **Styx-Quenched Boarding Sabre (+1)** | Rare (Attune) &bull; 2,600 gp &bull; Cold Wake | 1/turn hit forces DC 14 Int save or target loses reactions &amp; forgets attacker for 1 rd. |
-| 14 | **Vespera’s Velvet Garrote** | Rare (Attune) &bull; 2,200 gp &bull; Spindle | +1 finesse cord (1d6 slash); grapple hit restrains target &amp; blocks verbal spells. |
-| 15 | **Mirror-Maze Escapade Cloister** | Very Rare (Att.) &bull; 6,500 gp &bull; Amnesia | 1/long rest fold brass mirror to cast *Dimension Door* leaving 1-min illusion decoy. |
-| 16 | **Smokepowder Flash-Flask** | Uncommon &bull; 320 gp &bull; Pyre-Bellows | Thrown 30 ft: 15-ft lead-flake smoke blocks both Darkvision and Truesight 3 rds. |
-| 17 | **Shadow-Fold Scabbard** | Uncommon &bull; 450 gp &bull; Veil Tailors | Hides 1-handed blade from metal wands; draw grants Adv. on opening Strike. |
-| 18 | **Bribe-Master’s Twin Purse** | Uncommon (Att.) &bull; 600 gp &bull; Siphon | Legal copper pouch hides a 5,000 gp extradimensional bullion chamber invisible to frisk. |
-| 19 | **Clockwork Mimic-Lockpick** | Rare &bull; 1,150 gp &bull; Slag-Gutter | Tiny brass spider unlocks DC &le;20 locks autonomously in 1 min (+6 Sleight of Hand). |
-| 20 | **Abyssal Ink Ledger-Quill** | Uncommon &bull; 500 gp &bull; Silvered Pawn | Writing fades invisibly until warmed over brimstone smoke or touched by cipher coin. |
-| 21 | **Construct Dampener Collar** | Uncommon (Construct) &bull; 520 gp &bull; Metallos | Silences Defender/Autognome pings; +4 Stealth &amp; hides Core aura 4 hrs (2/day). |
-| 22 | **Modron Logic-Spoof Rod** | Rare &bull; 1,850 gp &bull; Slag-Gutter | 3/day Action: 30-ft cone forces DC 15 Int save or Watch constructs obey for 1 min. |
-| 23 | **Warforged Phantom Core** | Very Rare (Construct) &bull; 5,400 gp &bull; Void | 1/long rest cast *Gaseous Form* or *Passwall* silently while hiding 20 lbs inside frame. |
-| 24 | **Frayed-Loom Compass** | Rare &bull; 1,400 gp &bull; Sunless Dock | Points to nearest planar Shatterpoint within 5 miles; Adv. on Route B/E navigation. |
-| 25 | **Leech-Skin Mask of Zero Faces** | Rare (Attune) &bull; 1,750 gp &bull; Stitch-Ripper | Reshapes face/voice at will (*Alter Self* visual) and leaves zero fingerprints on glass. |
-| 26 | **Soul-Scale Counterweight Coin** | Uncommon &bull; 420 gp &bull; Mammon’s | Spoofs Assay balance beams by &plusmn;50% purity weight (+5 Deception on gold audits). |
-| 27 | **Void-Lantern of Unseen Shrouds** | Rare (Attune) &bull; 2,300 gp &bull; Cold Wake | 30-ft blacklight reveals secret floor hatches, invisible ink traps, and Ward wires. |
-| 28 | **Bell of Deferred Alarms** | Uncommon &bull; 650 gp &bull; Lock &amp; Shroud | 1/short rest Reaction: stalls triggered *Alarm* or glyph chimes by 1d4 minutes. |
-| 29 | **Githyanki Astral Skiff Tether** | Rare &bull; 1,600 gp &bull; Weightless Cup | Silver cord links 4 allies in zero-G; swap places cleanly 1/short rest (Bonus Action). |
-| 30 | **Unraveler’s Thread-Shears** | Very Rare (Att.) &bull; 7,200 gp &bull; Unravelers | +2 shortsword; 1/short rest snip &le;5th spell or portal tether (+6 Check; +3d8 force vs. summons). |
+* **09. Lead-Veined Smuggler's Greatcoat** *(Wondrous Item, Rare [Attune], 2,400 gp — Undercroft)*: Void-panther wool and lead-silk coat granting +1 AC, Advantage on Stealth in dim/dark light, and shields up to 15 lbs of pockets from &le;4th-level divination scans.
+* **10. Thread-Hook Grapnel Pistol** *(Wondrous Item, Uncommon, 480 gp — Sunless Dock)*: Fires a 60-ft silent tether bolt into stone or ship hulls. Use a Bonus Action to reel yourself to the anchor without provoking Opportunity Attacks from anchored foes (3/short rest).
+* **11. Null-Echo Crossbow (+1)** *(Weapon [hand crossbow], Rare [Attune], 2,100 gp — The Severed Spool)*: Phase-baffled limbs fire bolts in absolute silence with zero muzzle flash; attacking while Hidden does not reveal your position on a miss.
+* **12. Keystone Decoy Signet** *(Wondrous Item, Uncommon, 380 gp — Lock &amp; Shroud)*: Twist the bezel (1/short rest) to stamp an authentic-looking Consortium Caliper or Avarice wax seal onto manifests or crates for 1 hour (+4 Deception vs. clerks).
+* **13. Styx-Quenched Boarding Sabre (+1)** *(Weapon [scimitar], Rare [Attune], 2,600 gp — Cold Wake)*: Once per turn on a hit, the target must pass a **DC 14 Int save** or lose its reactions and forget who struck it until the start of its next turn.
+* **14. Vespera’s Velvet Garrote** *(Weapon [whip], Rare [Attune], 2,200 gp — Broken Spindle)*: +1 finesse steel-silk cord dealing 1d6 slashing damage. Hitting a grappled target restrains it and stifles all speech and verbal spell components until it escapes.
+* **15. Mirror-Maze Escapade Cloister** *(Wondrous Item, Very Rare [Attune], 6,500 gp — Amnesia Vaults)*: Action (1/long rest): unfold this cracked brass hand-mirror to cast *Dimension Door* up to 500 ft, leaving behind a silent 1-minute illusory decoy of yourself.
+* **16. Smokepowder Flash-Flask** *(Wondrous Item, Uncommon, 320 gp — Pyre-Bellows)*: Thrown up to 30 ft as an action: bursts into a 15-ft sphere of lead-flake haze that blocks normal sight, Darkvision, and *Truesight* for 3 rounds.
+* **17. Shadow-Fold Scabbard** *(Wondrous Item, Uncommon, 450 gp — Veil Tailors)*: Conceals any one-handed melee weapon completely invisible and undetectable to mundane pat-downs and Caliper metal wands; drawing grants Advantage on your opening strike.
+* **18. Bribe-Master’s Twin Purse** *(Wondrous Item, Uncommon [Attune], 600 gp — Siphon Pawn)*: Twin extradimensional pouch: the outer fold holds 500 mundane coppers, while an invisible inner pocket conceals up to 5,000 gp in bullion or contraband ingots from touch-searches.
+* **19. Clockwork Mimic-Lockpick** *(Wondrous Item, Rare, 1,150 gp — Slag-Gutter)*: Tiny brass spider latches onto any non-arcane lock (**DC &le;20**) and opens it silently over 1 minute on its own (+6 Sleight of Hand).
+* **20. Abyssal Ink Ledger-Quill** *(Wondrous Item, Uncommon, 500 gp — Silvered Pawn)*: Notes inscribed with this bone quill vanish cleanly to un-attuned readers until heated over brimstone smoke or tapped with a paired cipher coin.
+* **21. Construct Dampener Collar** *(Wondrous Item, Uncommon [Construct], 520 gp — Metallos Docks)*: Brass collar clipped to a Steel Defender, Homunculus, or Autognome; suppresses Arcane Pings, masks its Core aura, and grants +4 Stealth for 4 hours (2/day).
+* **22. Modron Logic-Spoof Rod** *(Wondrous Item, Rare, 1,850 gp — Slag-Gutter)*: Action (3 charges/day): beams forged lawful serial checksums in a 30-ft cone. Inevitables and Watch constructs must pass a **DC 15 Int save** or treat targets as Authorized Couriers for 1 minute.
+* **23. Warforged Phantom Core** *(Wondrous Item, Very Rare [Attune, Construct], 5,400 gp — Dead God’s)*: Installs inside chest housing; 1/long rest cast *Gaseous Form* or *Passwall* without verbal components while keeping 20 lbs of hidden cargo phased cleanly inside your frame.
+* **24. Frayed-Loom Compass** *(Wondrous Item, Rare, 1,400 gp — Sunless Dock)*: Brass needle locks onto the nearest unpatrolled planar Shatterpoint within 5 miles, granting Advantage on Route B (Shatterpoint) and Route E (Dead-Drift) navigation checks.
+* **25. Leech-Skin Mask of Zero Faces** *(Wondrous Item, Rare [Attune], 1,750 gp — Stitch-Ripper)*: Smooth translucent mask reshaping facial bone profile and voice at will (*Alter Self* visual) while wiping all fingerprints from touched locks and glass.
+* **26. Soul-Scale Counterweight Coin** *(Wondrous Item, Uncommon, 420 gp — Mammon’s Pawn)*: Drops silently onto Avarice balance beams to falsify bullion purity and weight by &plusmn;50% (+5 Deception on Assay Audits).
+* **27. Void-Lantern of Unseen Shrouds** *(Wondrous Item, Rare [Attune], 2,300 gp — Cold Wake)*: Hooded bullseye lantern shedding 30-ft blacklight visible only to attuned allies; automatically reveals secret compartment seams, invisible ink traps, and Ward tripwires.
+* **28. Bell of Deferred Alarms** *(Wondrous Item, Uncommon, 650 gp — Lock &amp; Shroud)*: Reaction (1/short rest) when a glyph, *Alarm* spell, or toll-arch triggers: absorbs the chime and delays the security alert cleanly by 1d4 minutes.
+* **29. Githyanki Astral Skiff Tether** *(Wondrous Item, Rare, 1,600 gp — Weightless Cup)*: Silver filament linking up to 4 creatures in Astral or zero-G space; prevents drifting and lets linked allies swap positions once as a Bonus Action (1/short rest).
+* **30. Unraveler’s Thread-Shears** *(Weapon [shortsword], Very Rare [Attune], 7,200 gp — Unravelers)*: +2 magic weapon; 1/short rest cut an active &le;5th-level spell effect or portal tether (*Dispel Magic* +6 check) and deal +3d8 force damage against summoned foes.
 
 ---
 
